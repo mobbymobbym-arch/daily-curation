@@ -1,68 +1,244 @@
 {
-  "fetch_date": "2026-12-12",
+  "fetch_date": "2026-12-13",
   "techmeme": [
     {
-      "title_en": "OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "summary_en": "We're introducing GPT-6.3 Astra, our new flagship model for your hardest work. It's smarter, faster, and a better collaborator.",
-      "source": "OpenAI",
-      "media_source": "OpenAI",
+      "title_en": "Survey: time spent on Instagram, TikTok, Facebook, gambling is most regretted; 36% of 18-29 year-olds wish they'd spent a lot or all their free time differently",
+      "url": "https://www.derekthompson.org/p/the-regret-economy",
+      "summary_en": "Several months ago, an executive at Spotify told me something I couldn't shake out of my head.",
+      "source": "Derek Thompson",
+      "media_source": "Derek Thompson",
       "techmeme_source": "homepage_main_column",
       "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261211/i29.jpg",
+      "thumbnail_url": "https://www.techmeme.com/261212/i20.jpg",
       "thumbnail_source": "techmeme_rss_thumbnail",
       "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement",
-      "image_url": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg",
+      "thumbnail_alt": "Survey: time spent on Instagram, TikTok, Facebook, gambling is most regretted; 36% of 18-29 year-olds wish they'd spent a lot or all their free time differently",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!uvry!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3841cd02-2cef-42a5-b0c1-b0a9a9b0bbd3_1832x1218.png",
       "image_source": "article_meta_fallback",
-      "image_alt": "OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement",
-      "title_zh": "OpenAI 發佈 GPT-6.3 Astra，宣稱達到網路安全「關鍵」門檻及 AI 自我改進「高」門檻",
-      "summary_zh": "我們推出了 GPT-6.3 Astra，這是專為處理最艱鉅任務而設計的新一代旗艦模型。它更智慧、更快速，且是更出色的協作夥伴。"
+      "image_alt": "Survey: time spent on Instagram, TikTok, Facebook, gambling is most regretted; 36% of 18-29 year-olds wish they'd spent a lot or all their free time differently",
+      "title_zh": "調查：在 Instagram、TikTok、Facebook 和賭博上花費的時間最令人後悔；36% 的 18-29 歲年輕人希望當初能以不同方式度過大部分或全部的空閒時間",
+      "summary_zh": "幾個月前，一位 Spotify 的高階主管告訴我一些令我至今難以忘懷的事情。"
     },
     {
-      "title_en": "Artificial Analysis says GPT-6.3 Astra ranks second on its Intelligence Index, a single point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-      "summary_en": "OpenAI's GPT-6.3 Astra is the #2 model in the Artificial Analysis Intelligence Index, 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task",
-      "source": "Artificial Analysis",
-      "media_source": "Artificial Analysis",
+      "title_en": "Deep dive on the online gambling boom's effects on New Jersey, a state that pushed hard for legalization; in Oct. NJ's AG unveiled rules to flag at-risk bettors",
+      "url": "https://www.nbcnews.com/news/us-news/sports-betting-online-gambling-new-jersey-addiction-rcna612631",
+      "summary_en": "An NBC News investigation based on exclusively obtained data revealed a wave of debt and despair in New Jersey since online betting took off.",
+      "source": "NBC News",
+      "media_source": "NBC News",
       "techmeme_source": "homepage_main_column",
       "techmeme_cluster_role": "related",
-      "thumbnail_url": "https://www.techmeme.com/261211/i28.jpg",
+      "thumbnail_url": "https://www.techmeme.com/261212/i19.jpg",
       "thumbnail_source": "techmeme_story_block",
       "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "Artificial Analysis says GPT-6.3 Astra ranks second on its Intelligence Index, a single point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "title_zh": "Artificial Analysis 指出 GPT-6.3 Astra 在智慧指數中排名第二，僅次於 Claude Fable 5.2，但單次任務成本低約 4 倍",
-      "summary_zh": "OpenAI 的 GPT-6.3 Astra 在 Artificial Analysis 的智慧指數中位居第二，落後 Claude Fable 5.2 僅一分，但每項任務的成本卻僅約其四分之一。"
+      "thumbnail_alt": "Deep dive on the online gambling boom's effects on New Jersey, a state that pushed hard for legalization; in Oct. NJ's AG unveiled rules to flag at-risk bettors",
+      "title_zh": "深度探討線上賭博熱潮對紐澤西州的影響：該州曾大力推動合法化；紐澤西州檢察總長於 10 月發布新規以識別高風險博弈者",
+      "summary_zh": "NBC News 根據獨家取得的數據進行調查，揭露了自線上投注興起以來，紐澤西州湧現的一波債務與絕望浪潮。"
     },
     {
-      "title_en": "Leaked financials: OpenAI trailed Q4 revenue targets in nearly every segment in November and was behind on a Q4 revenue goal for its business product by 42%",
-      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98?st=fxR5WM&reflink=desktopwebshare_permalink",
-      "summary_en": "Executives acknowledge poor reception to GPT-6.2 Astra, and hope sales growth will reaccelerate with the launch of a new model",
+      "title_en": "Virgin Atlantic, Ryanair, Jet2 say customer data was affected by a breach at payment processor Apexx; Ryanair says about 500K customer details were taken",
+      "url": "https://www.ft.com/content/bf4f5eb7-5827-43ec-bcb6-9d2088050674",
+      "summary_en": "Carrier says some of its data was affected during the attack on aviation payment processor Apexx that also hit Ryanair and Jet2",
+      "source": "Financial Times",
+      "media_source": "Financial Times",
+      "techmeme_source": "homepage_main_column",
+      "techmeme_cluster_role": "main",
+      "thumbnail_url": "https://www.techmeme.com/261212/i14.jpg",
+      "thumbnail_source": "techmeme_story_block",
+      "thumbnail_credit": "Techmeme",
+      "thumbnail_alt": "Virgin Atlantic, Ryanair, Jet2 say customer data was affected by a breach at payment processor Apexx; Ryanair says about 500K customer details were taken",
+      "title_zh": "維珍航空、瑞安航空與 Jet2 表示，支付處理商 Apexx 遭入侵導致客戶數據受影響；瑞安航空稱約有 50 萬名客戶資料外洩",
+      "summary_zh": "航空公司表示，在針對航空支付處理商 Apexx 的攻擊中，部分數據受到影響，此次攻擊也波及了瑞安航空與 Jet2。"
+    },
+    {
+      "title_en": "Texas' grid operator: 286 of 429 data center projects seeking grid connections don't yet have a customer; it is delaying 18 projects totaling 11GW of demand",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/most-data-centers-planned-for-texas-don-t-yet-have-customers",
+      "summary_en": "Two-thirds of the data center projects seeking to hook up to Texas' power supplies don't yet have a customer …",
+      "source": "Bloomberg",
+      "media_source": "Bloomberg",
+      "techmeme_source": "homepage_main_column",
+      "techmeme_cluster_role": "main",
+      "thumbnail_url": "https://www.techmeme.com/261212/i10.jpg",
+      "thumbnail_source": "techmeme_story_block",
+      "thumbnail_credit": "Techmeme",
+      "thumbnail_alt": "Texas' grid operator: 286 of 429 data center projects seeking grid connections don't yet have a customer; it is delaying 18 projects totaling 11GW of demand",
+      "title_zh": "德州電網營運商：429 個申請併網的資料中心項目中，有 286 個尚未找到客戶；目前正延後 18 個總需求達 11GW 的項目",
+      "summary_zh": "在尋求連接德州電力供應的資料中心項目中，有三分之二目前還沒有客戶…"
+    },
+    {
+      "title_en": "A look at the elderly companion robot market, projected to 3x in size to $16.7B by 2034, and popular sellers like Groove X's Lovot, Sharp's Poketomo, and more",
+      "url": "https://www.bloomberg.com/news/features/2026-12-11/japan-s-elderly-are-turning-to-robot-companions-for-love-and-comfort?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njk5MzM5MywiZXhwIjoxNzk3NTk4MTkzLCJhcnRpY2xlSWQiOiJUUFVXNFRLSVVQU08wMCIsImJjb25uZWN0SWQiOiJEMzU0MUJFQjhBQUY0QkUwQkFBOUQzNkI3QjlCRjI4OCJ9.6wEfi0tVaWzEyNe8_8oH2U3NZB7S9efMvISKmth_D1s&utm_source=reddit&utm_medium=social&utm_content=business&utm_campaign=giftlink",
+      "summary_en": "Facing old age alone, people are dressing, cuddling and caring for robots — offering a glimpse of how humans might increasingly live and love alongside machines.",
+      "source": "Bloomberg",
+      "media_source": "Bloomberg",
+      "techmeme_source": "homepage_main_column",
+      "techmeme_cluster_role": "main",
+      "thumbnail_url": "https://www.techmeme.com/261212/i18.jpg",
+      "thumbnail_source": "techmeme_story_block",
+      "thumbnail_credit": "Techmeme",
+      "thumbnail_alt": "A look at the elderly companion robot market, projected to 3x in size to $16.7B by 2034, and popular sellers like Groove X's Lovot, Sharp's Poketomo, and more",
+      "title_zh": "探討高齡陪伴機器人市場：預計到 2034 年規模將翻三倍達 167 億美元，熱門產品包括 Groove X 的 Lovot、夏普的 Poketomo 等",
+      "summary_zh": "面對孤獨的晚年，人們開始為機器人打扮、擁抱並照顧它們，讓人們一窺人類未來可能如何日益與機器共同生活並建立情感。"
+    },
+    {
+      "title_en": "Sources: Google, one of Mercor's largest customers, has suspended work with the company; a source adds the decision was not related to Mercor's China business",
+      "url": "http://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/",
+      "summary_en": "The search giant is a major customer, making the move a blow to the startup, which was most recently valued at $20 billion.",
+      "source": "Forbes",
+      "media_source": "Forbes",
+      "techmeme_source": "homepage_main_column",
+      "techmeme_cluster_role": "main",
+      "thumbnail_url": "https://www.techmeme.com/261212/i5.jpg",
+      "thumbnail_source": "techmeme_story_block",
+      "thumbnail_credit": "Techmeme",
+      "thumbnail_alt": "Sources: Google, one of Mercor's largest customers, has suspended work with the company; a source adds the decision was not related to Mercor's China business",
+      "title_zh": "消息人士：Google 已暫停與 Mercor 的合作；消息補充此決定與 Mercor 的中國業務無關",
+      "summary_zh": "這家搜尋巨頭是其主要客戶，此舉對這家近期估值達 200 億美元的新創公司來說無疑是一記重擊。"
+    },
+    {
+      "title_en": "Mercor denies selling reasoning “traces” of frontier US models to Chinese labs, and says it's winding down its China business, which is <1% of its revenue",
+      "url": "http://www.economist.com/business/2026/12/10/china-may-have-found-a-new-way-to-steal-american-ai",
+      "summary_en": "The race to develop artificial intelligence is, in part, one giant test-taking operation.",
+      "source": "The Economist",
+      "media_source": "The Economist",
+      "techmeme_source": "homepage_main_column",
+      "techmeme_cluster_role": "related",
+      "thumbnail_url": "https://www.techmeme.com/261212/i4.jpg",
+      "thumbnail_source": "techmeme_story_block",
+      "thumbnail_credit": "Techmeme",
+      "thumbnail_alt": "Mercor denies selling reasoning “traces” of frontier US models to Chinese labs, and says it's winding down its China business, which is <1% of its revenue",
+      "title_zh": "Mercor 否認向中國實驗室出售美國前沿模型的推理「痕跡」，並表示正逐步結束其中國業務，該業務營收佔比不足 1%",
+      "summary_zh": "人工智慧發展的競爭，在某種程度上就像是一場巨大的考試行動。"
+    },
+    {
+      "title_en": "The UK Atomic Energy Authority says it was hit by a cyber incident on Wednesday and has contained it; operational sites “remain safe and secure”",
+      "url": "https://www.ft.com/content/e989ebf2-345b-4849-97f2-9a3574c38ccc",
+      "summary_en": "The organisation spearheading British nuclear fusion efforts is the latest victim of suspected attack",
+      "source": "Financial Times",
+      "media_source": "Financial Times",
+      "techmeme_source": "homepage_main_column",
+      "techmeme_cluster_role": "main",
+      "thumbnail_url": "https://www.techmeme.com/261212/i13.jpg",
+      "thumbnail_source": "techmeme_story_block",
+      "thumbnail_credit": "Techmeme",
+      "thumbnail_alt": "The UK Atomic Energy Authority says it was hit by a cyber incident on Wednesday and has contained it; operational sites “remain safe and secure”",
+      "title_zh": "英國原子能管理局表示週三遭受網路事件攻擊並已成功控制；營運場地「維持安全無虞」",
+      "summary_zh": "這家帶領英國核融合研究工作的機構，成為最近一波疑似攻擊的受害者。"
+    },
+    {
+      "title_en": "Character.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog",
+      "url": "https://www.reuters.com/legal/litigation/characterai-may-have-chat-data-over-100-million-young-users-watchdog-says-2026-12-11/",
+      "summary_en": "Bankrupt Character.AI may have collected data from more than 100 million users under the age of 18, but uncertainty about the ages …",
+      "source": "Reuters",
+      "media_source": "Reuters",
+      "techmeme_source": "homepage_main_column",
+      "techmeme_cluster_role": "main",
+      "thumbnail_url": "https://www.techmeme.com/261212/i17.jpg",
+      "thumbnail_source": "techmeme_story_block",
+      "thumbnail_credit": "Techmeme",
+      "thumbnail_alt": "Character.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog",
+      "title_zh": "破產法院指定的隱私監督機構：Character.AI 自 2021 年以來收集了 1.9 億用戶數據，其中逾 1 億用戶可能未成年",
+      "summary_zh": "已破產的 Character.AI 可能收集了超過 1 億名 18 歲以下用戶的數據，但關於年齡的不確定性…"
+    },
+    {
+      "title_en": "Zoomlogi, which develops AI agents for managing biopharma logistics, raised a $23M Series A led by Flare Capital Partners and a $5M seed led by General Catalyst",
+      "url": "https://www.axios.com/pro/health-tech-deals/2026/12/10/zoomlogi-series-a-28m",
+      "summary_en": "Zoomlogi raised $28 million in seed and Series A funding to scale its AI-powered biopharma logistics platform …",
+      "source": "Axios",
+      "media_source": "Axios",
+      "techmeme_source": "homepage_main_column",
+      "techmeme_cluster_role": "main",
+      "thumbnail_url": "https://www.techmeme.com/261212/i16.jpg",
+      "thumbnail_source": "techmeme_story_block",
+      "thumbnail_credit": "Techmeme",
+      "thumbnail_alt": "Zoomlogi, which develops AI agents for managing biopharma logistics, raised a $23M Series A led by Flare Capital Partners and a $5M seed led by General Catalyst",
+      "title_zh": "開發生物製藥物流管理 AI Agent 的 Zoomlogi 完成 2,300 萬美元 A 輪融資，由 Flare Capital Partners 領投",
+      "summary_zh": "Zoomlogi 籌集了 2,800 萬美元的種子輪與 A 輪資金，用以擴大其 AI 驅動的生物製藥物流平台規模…"
+    },
+    {
+      "title_en": "Some US farmers see AI tools and robots as a way out of a debt-fueled crisis; agriculture software company Bushel says only 14% of farmers use AI in their work",
+      "url": "https://www.nytimes.com/2026/12/08/technology/ai-farming.html?unlocked_article_code=1.XVE.yaI1.wJgh3bL3Ttuf&smid=url-share",
+      "summary_en": "As the agriculture world muddles through a debt-fueled crisis, some farmers now see agents, robots and other A.I. tools as potential ways to get them out of it.",
+      "source": "New York Times",
+      "media_source": "New York Times",
+      "techmeme_source": "homepage_main_column",
+      "techmeme_cluster_role": "main",
+      "thumbnail_url": "https://www.techmeme.com/261212/i15.jpg",
+      "thumbnail_source": "techmeme_story_block",
+      "thumbnail_credit": "Techmeme",
+      "thumbnail_alt": "Some US farmers see AI tools and robots as a way out of a debt-fueled crisis; agriculture software company Bushel says only 14% of farmers use AI in their work",
+      "title_zh": "部分美國農民將 AI 工具與機器人視為擺脫債務危機的出路；農業軟體公司 Bushel 稱僅 14% 的農民在工作中使用 AI",
+      "summary_zh": "隨著農業領域正努力應對債務引發的危機，部分農民現在將 Agent、機器人與其他 AI 工具視為幫助他們脫困的潛在方式。"
+    },
+    {
+      "title_en": "Brain mapping startup Kaon, which aims to develop AI models that decode human brain activity, raised $265M led by Andreessen Horowitz and UC Investments",
+      "url": "https://www.axios.com/pro/health-tech-deals/2026/12/09/kaon-debut-265m-brain-mapping",
+      "summary_en": "Brain tech startup Kaon launched Wednesday with $265 million to develop AI models that decode human brain activity.",
+      "source": "Axios",
+      "media_source": "Axios",
+      "techmeme_source": "homepage_main_column",
+      "techmeme_cluster_role": "main",
+      "thumbnail_url": "https://www.techmeme.com/261212/i12.jpg",
+      "thumbnail_source": "techmeme_story_block",
+      "thumbnail_credit": "Techmeme",
+      "thumbnail_alt": "Brain mapping startup Kaon, which aims to develop AI models that decode human brain activity, raised $265M led by Andreessen Horowitz and UC Investments",
+      "title_zh": "致力於開發解碼人類大腦活動 AI 模型的腦圖譜新創公司 Kaon 完成 2.65 億美元融資，由 Andreessen Horowitz 領投",
+      "summary_zh": "腦科學技術新創公司 Kaon 於週三正式成立，並獲得 2.65 億美元資金，用於開發解碼人類大腦活動的 AI 模型。"
+    },
+    {
+      "title_en": "Q&A with Anthropic Chief Scientist Jared Kaplan on the company's focus on biomedical research, choosing which scientific problems to work on, and more",
+      "url": "https://www.nature.com/articles/d41586-026-04061-4",
+      "summary_en": "Nisha Gaind — Search author on: — PubMed Google Scholar — Davide Castelvecchi — Search author on: — PubMed Google Scholar",
+      "source": "Nature",
+      "media_source": "Nature",
+      "techmeme_source": "homepage_main_column",
+      "techmeme_cluster_role": "main",
+      "thumbnail_url": "https://www.techmeme.com/261212/i11.jpg",
+      "thumbnail_source": "techmeme_story_block",
+      "thumbnail_credit": "Techmeme",
+      "thumbnail_alt": "Q&A with Anthropic Chief Scientist Jared Kaplan on the company's focus on biomedical research, choosing which scientific problems to work on, and more",
+      "title_zh": "專訪 Anthropic 首席科學家 Jared Kaplan：談公司對生物醫學研究的關注、如何挑選科學難題等",
+      "summary_zh": "Nisha Gaind — 搜尋作者：PubMed, Google Scholar — Davide Castelvecchi — 搜尋作者：PubMed, Google Scholar"
+    },
+    {
+      "title_en": "Huawei expects its 2026 business scale to exceed a record ~$150B, and says its Ascend AI chip shipments have topped 1M this year, beating expectations",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations",
+      "summary_en": "Huawei Technologies Co.'s shipments of its Ascend AI computing products exceeded 1 million in 2026, beating expectations …",
+      "source": "Bloomberg",
+      "media_source": "Bloomberg",
+      "techmeme_source": "homepage_main_column",
+      "techmeme_cluster_role": "main",
+      "thumbnail_url": "https://www.techmeme.com/261212/i3.jpg",
+      "thumbnail_source": "techmeme_story_block",
+      "thumbnail_credit": "Techmeme",
+      "thumbnail_alt": "Huawei expects its 2026 business scale to exceed a record ~$150B, and says its Ascend AI chip shipments have topped 1M this year, beating expectations",
+      "title_zh": "華為預計 2026 年業務規模將超過創紀錄的 1,500 億美元，其 Ascend AI 晶片今年出貨量已突破 100 萬顆",
+      "summary_zh": "華為技術有限公司的 Ascend AI 計算產品在 2026 年的出貨量超過 100 萬件，超出了市場預期…"
+    },
+    {
+      "title_en": "Counterpoint: Huawei's HiSilicon doubled its global smartphone chipset share YoY to 6% in Q3, driven by flagship models like the Kirin 9050 Pro-powered Mate 90",
+      "url": "https://www.scmp.com/tech/big-tech/article/3377558/huawei-chip-unit-hisilicon-doubles-smartphone-market-share-defying-dip",
+      "summary_en": "",
+      "source": "South China Morning Post",
+      "media_source": "South China Morning Post",
+      "techmeme_source": "homepage_main_column",
+      "techmeme_cluster_role": "related",
+      "title_zh": "Counterpoint：在旗艦機型 Mate 90 系列帶動下，華為海思第三季全球智慧型手機晶片市佔率翻倍至 6%",
+      "summary_zh": ""
+    },
+    {
+      "title_en": "A look at SkyVault, which sources say SoftBank sold over concerns about possible Megaspeed ties; Jensen Huang had talked up the data center startup to SoftBank",
+      "url": "https://www.wsj.com/tech/softbank-sold-data-center-startup-over-possible-alice-huang-link-17683e1e?st=osGdHS&reflink=desktopwebshare_permalink",
+      "summary_en": "Nvidia CEO Jensen Huang had talked up the firm, SkyVault, to SoftBank's Masayoshi Son — SoftBank bought and then quickly sold …",
       "source": "Wall Street Journal",
       "media_source": "Wall Street Journal",
       "techmeme_source": "homepage_main_column",
       "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261211/i38.jpg",
+      "thumbnail_url": "https://www.techmeme.com/261212/i2.jpg",
       "thumbnail_source": "techmeme_story_block",
       "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "Leaked financials: OpenAI trailed Q4 revenue targets in nearly every segment in November and was behind on a Q4 revenue goal for its business product by 42%",
-      "title_zh": "財務資料外流：OpenAI 11 月幾乎所有部門的營收皆未達 Q4 目標，其商業產品營收目標落後達 42%",
-      "summary_zh": "高層坦言市場對 GPT-6.2 Astra 反應不佳，並寄望新模型的推出能帶動銷售成長重新加速。"
-    },
-    {
-      "title_en": "Source: OpenAI is telling people in the IPO industry that it is optimistic it can go public in H1 2027, using Anthropic's market cap as a “comparable”",
-      "url": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12",
-      "summary_en": "On the heels of Anthropic's public debut last month, ChatGPT-maker OpenAI is now telling people in the IPO industry …",
-      "source": "Business Insider",
-      "media_source": "Business Insider",
-      "techmeme_source": "homepage_main_column",
-      "techmeme_cluster_role": "related",
-      "thumbnail_url": "https://www.techmeme.com/261211/i33.jpg",
-      "thumbnail_source": "techmeme_story_block",
-      "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "Source: OpenAI is telling people in the IPO industry that it is optimistic it can go public in H1 2027, using Anthropic's market cap as a “comparable”",
-      "title_zh": "消息來源：OpenAI 向 IPO 產業人士表示，樂觀預期將於 2027 年上半年上市，並將 Anthropic 的市值視為「參考指標」",
-      "summary_zh": "繼 Anthropic 上個月公開亮相後，ChatGPT 開發商 OpenAI 目前正告知 IPO 產業人士……"
+      "thumbnail_alt": "A look at SkyVault, which sources say SoftBank sold over concerns about possible Megaspeed ties; Jensen Huang had talked up the data center startup to SoftBank",
+      "title_zh": "深入了解 SkyVault：消息稱軟銀因擔心其與 Megaspeed 的潛在關聯而將其出售；黃仁勳曾向軟銀推薦該公司",
+      "summary_zh": "NVIDIA 執行長黃仁勳曾向軟銀的孫正義推崇 SkyVault 這家公司——軟銀買下後隨即迅速將其出售…"
     },
     {
       "title_en": "Anthropic study that includes “Model 7” data: absent more pacing, AI will likely far surpass the best humans at most cognitive tasks by the end of 2028",
@@ -76,266 +252,44 @@
       "thumbnail_source": "techmeme_story_block",
       "thumbnail_credit": "Techmeme",
       "thumbnail_alt": "Anthropic study that includes “Model 7” data: absent more pacing, AI will likely far surpass the best humans at most cognitive tasks by the end of 2028",
-      "title_zh": "Anthropic 研究（含「Model 7」數據）：若不加強控管，AI 有望在 2028 年底前於多數認知任務中遠超人類菁英",
-      "summary_zh": "Demis Hassabis 近期主張人類正處於「奇點的前哨站」——我們可能距離奇點僅剩幾年之遙……"
+      "title_zh": "Anthropic 包含「Model 7」數據的研究：若不放慢進度，AI 可能在 2028 年底前於大多數認知任務上遠超人類頂尖水準",
+      "summary_zh": "Demis Hassabis 最近主張人類正處於「奇點的腳下」——我們距離奇點可能僅剩幾年之遙…"
     },
     {
       "title_en": "Anthropic's Risk Report update: misalignment risk is still “low” but has risen as its more capable “Model 7” is harder to assess, AI R&D risk is now “uncertain”",
       "url": "https://www.anthropic.com/news/risk-report-updates",
-      "summary_en": "In August 2026, we published our most recent Risk Report, a regular assessment of the level …",
+      "summary_en": "",
       "source": "Anthropic",
       "media_source": "Anthropic",
       "techmeme_source": "homepage_main_column",
-      "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261211/i12.jpg",
-      "thumbnail_source": "techmeme_story_block",
-      "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "Anthropic's Risk Report update: misalignment risk is still “low” but has risen as its more capable “Model 7” is harder to assess, AI R&D risk is now “uncertain”",
-      "title_zh": "Anthropic 風險報告更新：對齊不良風險仍屬「低」但有所上升，主因是能力更強的「Model 7」更難評估，AI 研發風險目前為「不確定」",
-      "summary_zh": "我們在 2026 年 8 月發佈了最新的風險報告，這是一份針對當前風險水平的定期評估……"
-    },
-    {
-      "title_en": "Maryland Governor Wes Moore declares a state of emergency, saying a “coordinated, AI driven” cyberattack had caused outages in its unemployment benefits system",
-      "url": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html?unlocked_article_code=1.XFE.f0pE.HMkkMHHJzV-A&smid=url-share",
-      "summary_en": "The number of states affected grew to at least 25 and some attributed the attacks to artificial intelligence.",
-      "source": "New York Times",
-      "media_source": "New York Times",
-      "techmeme_source": "homepage_main_column",
-      "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261211/i35.jpg",
-      "thumbnail_source": "techmeme_story_block",
-      "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "Maryland Governor Wes Moore declares a state of emergency, saying a “coordinated, AI driven” cyberattack had caused outages in its unemployment benefits system",
-      "title_zh": "馬里蘭州州長 Wes Moore 宣佈進入緊急狀態，稱「協同式 AI 驅動」的網路攻擊導致失業補助系統停擺",
-      "summary_zh": "受影響的州份增加到至少 25 個，部分人士將攻擊歸咎於人工智慧。"
-    },
-    {
-      "title_en": "Trump signs a memorandum directing federal agencies to use AI to bolster cybersecurity and the NSC to improve the government's approach to incident response",
-      "url": "https://www.cybersecuritydive.com/news/trump-cybersecurity-memorandum-ai-networks-grants-incident-response/877160/",
-      "summary_en": "Many efforts outlined in Trump's directive are already underway and remain mostly unfulfilled. — President Donald Trump wants …",
-      "source": "Cybersecurity Dive",
-      "media_source": "Cybersecurity Dive",
-      "techmeme_source": "homepage_main_column",
-      "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261211/i39.jpg",
-      "thumbnail_source": "techmeme_story_block",
-      "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "Trump signs a memorandum directing federal agencies to use AI to bolster cybersecurity and the NSC to improve the government's approach to incident response",
-      "title_zh": "川普簽署備忘錄，指示聯邦機構利用 AI 強化網路安全，並要求國家安全會議（NSC）改善政府的事件應變機制",
-      "summary_zh": "川普指令中所列的多項努力已在進行中，但大多尚未完成。——川普總統希望……"
-    },
-    {
-      "title_en": "Anthropic co-founder and Chief Compute Officer Tom Brown says he and his wife will give their personal Anthropic shares to ~20M US children via Trump Accounts",
-      "url": "https://www.axios.com/2026/12/11/anthropic-shares-trump-announts",
-      "summary_en": "Anthropic co-founder and chief compute officer Tom Brown and his wife will gift their personal Anthropic shares to some 20 million American children via Trump Accounts.",
-      "source": "Axios",
-      "media_source": "Axios",
-      "techmeme_source": "homepage_main_column",
-      "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261211/i25.jpg",
-      "thumbnail_source": "techmeme_story_block",
-      "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "Anthropic co-founder and Chief Compute Officer Tom Brown says he and his wife will give their personal Anthropic shares to ~20M US children via Trump Accounts",
-      "title_zh": "Anthropic 共同創辦人暨首席算力長 Tom Brown 表示，他與妻子將透過「川普帳戶」將其個人 Anthropic 股份贈予約 2,000 萬名美國孩童",
-      "summary_zh": "Anthropic 共同創辦人暨首席算力長 Tom Brown 及其妻子，將透過川普帳戶（Trump Accounts）將個人持有的 Anthropic 股份贈送給約 2,000 萬名美國兒童。"
-    },
-    {
-      "title_en": "Sources: US officials and AI labs discuss “soft nationalization”, like classifying frontier research, but many top researchers would struggle to get clearances",
-      "url": "https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance",
-      "summary_en": "Many of America's top AI researchers would face significant hurdles to obtaining the most sensitive level …",
-      "source": "Axios",
-      "media_source": "Axios",
-      "techmeme_source": "homepage_main_column",
-      "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261211/i18.jpg",
-      "thumbnail_source": "techmeme_story_block",
-      "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "Sources: US officials and AI labs discuss “soft nationalization”, like classifying frontier research, but many top researchers would struggle to get clearances",
-      "title_zh": "消息來源：美國官員與 AI 實驗室討論「軟國有化」，如將前沿研究列為機密，但許多頂尖研究人員恐難取得安全許可",
-      "summary_zh": "美國許多頂尖的 AI 研究人員在取得最敏感等級的安全許可時，將面臨重大障礙……"
-    },
-    {
-      "title_en": "Source: Howard Lutnick privately told senators to blame Scott Bessent for oversight lapses that let Nvidia chips reach China, ahead of next week's hearing",
-      "url": "https://www.wsj.com/politics/national-security/lutnick-slams-bessent-to-senators-ahead-of-nvidia-hearing-next-week-6d0a52cc?st=71S93R",
-      "summary_en": "Commerce secretary has hired outside advisers and told lawmakers to scrutinize Treasury secretary as he prepares for tough questions from committee",
-      "source": "Wall Street Journal",
-      "media_source": "Wall Street Journal",
-      "techmeme_source": "homepage_main_column",
-      "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261211/i34.jpg",
-      "thumbnail_source": "techmeme_story_block",
-      "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "Source: Howard Lutnick privately told senators to blame Scott Bessent for oversight lapses that let Nvidia chips reach China, ahead of next week's hearing",
-      "title_zh": "消息來源：下週聽證會前，Howard Lutnick 私下告知參議員，應將 NVIDIA 晶片流入中國的監管疏失歸咎於 Scott Bessent",
-      "summary_zh": "商務部長已聘請外部顧問，並告知立法者在準備接受委員會嚴厲質詢時，應審查財政部長。"
-    },
-    {
-      "title_en": "Cryptography researchers urge Anthropic and OpenAI to provide the cryptography community with access to advanced models under narrow safeguards against misuse",
-      "url": "https://www.scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term/",
-      "summary_en": "A group of cryptography experts say preventing researchers from using models such as Claude to crack codes makes it harder to find new vulnerabilities",
-      "source": "Scientific American",
-      "media_source": "Scientific American",
-      "techmeme_source": "homepage_main_column",
-      "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261211/i32.jpg",
-      "thumbnail_source": "techmeme_story_block",
-      "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "Cryptography researchers urge Anthropic and OpenAI to provide the cryptography community with access to advanced models under narrow safeguards against misuse",
-      "title_zh": "密碼學研究人員敦促 Anthropic 和 OpenAI 在有限的安全保護下，向密碼學界開放進階模型使用權",
-      "summary_zh": "一組密碼學專家表示，阻止研究人員使用 Claude 等模型來破解代碼，會讓發現新漏洞變得更加困難。"
-    },
-    {
-      "title_en": "GitHub confirms hackers took limited enterprise customer data in a May breach and says they copied ~4,300 internal repos, ~500 more than first reported",
-      "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
-      "summary_en": "A third-party review found names, business contacts and account details in some of the 4,300 internal repositories copied by hackers.",
-      "source": "SecurityWeek",
-      "media_source": "SecurityWeek",
-      "techmeme_source": "homepage_main_column",
-      "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261211/i26.jpg",
-      "thumbnail_source": "techmeme_story_block",
-      "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "GitHub confirms hackers took limited enterprise customer data in a May breach and says they copied ~4,300 internal repos, ~500 more than first reported",
-      "title_zh": "GitHub 確認駭客在 5 月的入侵中獲取了部分企業客戶數據，並表示被複製的內部儲存庫約為 4,300 個，比最初報告多出約 500 個",
-      "summary_zh": "第三方審查發現，在駭客複製的 4,300 個內部儲存庫中，包含了一些姓名、商務聯絡資訊及帳戶詳細資料。"
-    },
-    {
-      "title_en": "The US Commerce Department imposes export restrictions on quantum computing software and equipment, including large-scale helium refrigeration systems",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/us-to-impose-export-curbs-on-technology-for-quantum-computing",
-      "summary_en": "The Trump administration is imposing export restrictions on software and other equipment needed for quantum computing …",
-      "source": "Bloomberg",
-      "media_source": "Bloomberg",
-      "techmeme_source": "homepage_main_column",
-      "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261211/i30.jpg",
-      "thumbnail_source": "techmeme_story_block",
-      "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "The US Commerce Department imposes export restrictions on quantum computing software and equipment, including large-scale helium refrigeration systems",
-      "title_zh": "美國商務部對量子運算軟體與設備實施出口限制，包括大規模氦製冷系統",
-      "summary_zh": "川普政府正對量子運算所需的軟體及其他設備實施出口限制……"
-    },
-    {
-      "title_en": "Source: Netflix won the US rights to the 2030 and 2034 men's World Cups in a $3.75B-$4B deal, topping the next highest bid by $700M; Fox paid $485M for 2026",
-      "url": "https://nypost.com/2026/12/11/business/netflix-wins-rights-to-fifa-world-cup-as-rival-says-deal-puts-us-soccer-momentum-in-jeopardy/",
-      "summary_en": "Netflix has won the rights to stream the FIFA World Cup, sources told The Post - in a deal that rival Fox said puts soccer's momentum in the US in “jeopardy.”",
-      "source": "New York Post",
-      "media_source": "New York Post",
-      "techmeme_source": "homepage_main_column",
-      "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261211/i17.jpg",
-      "thumbnail_source": "techmeme_story_block",
-      "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "Source: Netflix won the US rights to the 2030 and 2034 men's World Cups in a $3.75B-$4B deal, topping the next highest bid by $700M; Fox paid $485M for 2026",
-      "title_zh": "消息來源：Netflix 以 37.5 億至 40 億美元的合約取得 2030 及 2034 年男足世界盃美國轉播權，比次高標價多出 7 億美元",
-      "summary_zh": "消息人士告訴《郵報》，Netflix 已贏得 FIFA 世界盃的串流媒體轉播權——競爭對手 Fox 表示，此交易讓足球在美國的發展勢頭陷入「危機」。"
-    },
-    {
-      "title_en": "Sources: lawmakers sought billions for the NSA after AI and encryption briefings rattled them; the House's stopgap bill gives DOD $2B for cybersecurity and AI",
-      "url": "https://www.politico.com/news/2026/12/10/nsa-congress-briefings-ai-encryption-billions-01206043",
-      "summary_en": "Lawmakers on Capitol Hill left classified briefings on artificial intelligence and its ability to crack encryption so rattled …",
-      "source": "Politico",
-      "media_source": "Politico",
-      "techmeme_source": "homepage_main_column",
-      "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261211/i27.jpg",
-      "thumbnail_source": "techmeme_story_block",
-      "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "Sources: lawmakers sought billions for the NSA after AI and encryption briefings rattled them; the House's stopgap bill gives DOD $2B for cybersecurity and AI",
-      "title_zh": "消息來源：立法者在聽取關於 AI 與加密技術的簡報後感到不安，尋求為 NSA 提供數十億美元資金；眾議院臨時撥款法案將撥給國防部 20 億美元用於網安與 AI",
-      "summary_zh": "國會山的立法者在結束關於人工智慧及其破解加密能力的機密簡報後感到非常不安……"
-    },
-    {
-      "title_en": "HashiCorp suspends its HCP Terraform cloud service after unauthorized access, days after restricting new releases over malicious activity in its build systems",
-      "url": "https://www.helpnetsecurity.com/2026/12/10/hashicorp-hcp-terraform-breach-service-suspended/",
-      "summary_en": "Unauthorized access inside HCP Terraform has led IBM subsidiary HashiCorp to suspend the cloud service, days …",
-      "source": "Help Net Security",
-      "media_source": "Help Net Security",
-      "techmeme_source": "homepage_main_column",
-      "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261211/i14.jpg",
-      "thumbnail_source": "techmeme_story_block",
-      "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "HashiCorp suspends its HCP Terraform cloud service after unauthorized access, days after restricting new releases over malicious activity in its build systems",
-      "title_zh": "HashiCorp 在發生未經授權存取後暫停其 HCP Terraform 雲端服務，數日前剛因建置系統中的惡意活動限制新版本發佈",
-      "summary_zh": "HCP Terraform 內部的未經授權存取導致 IBM 子公司 HashiCorp 暫停了該雲端服務，而就在幾天前……"
-    },
-    {
-      "title_en": "The UK is investigating after a researcher says now-fixed flaws across immigration systems in six countries exposed passports of millions, including Sam Altman",
-      "url": "https://www.reuters.com/legal/litigation/immigration-system-flaws-expose-passport-data-royals-business-leaders-researcher-2026-12-11/",
-      "summary_en": "Britain said on Friday it was urgently investigating a potential breach of British nationals' data after security flaws …",
-      "source": "Reuters",
-      "media_source": "Reuters",
-      "techmeme_source": "homepage_main_column",
-      "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261211/i5.jpg",
-      "thumbnail_source": "techmeme_story_block",
-      "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "The UK is investigating after a researcher says now-fixed flaws across immigration systems in six countries exposed passports of millions, including Sam Altman",
-      "title_zh": "研究人員稱六國移民系統漏洞（現已修復）洩露數百萬人護照資訊，包括 Sam Altman，英國政府正展開調查",
-      "summary_zh": "英國週五表示，在安全漏洞傳出後，正緊急調查英國國民數據可能遭外洩的事件……"
-    },
-    {
-      "title_en": "Gavin Newsom signs his fifth AI EO this year on his way out of office, ordering emergency AI shutoff guidance, RSI monitoring metrics, and stronger encryption",
-      "url": "https://www.politico.com/news/2026/12/11/newsom-new-ai-safety-measures-01206254",
-      "summary_en": "SAN FRANCISCO — California Gov. Gavin Newsom is using his final weeks in office to fast-track the state's efforts to expand …",
-      "source": "Politico",
-      "media_source": "Politico",
-      "techmeme_source": "homepage_main_column",
-      "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261211/i19.jpg",
-      "thumbnail_source": "techmeme_story_block",
-      "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "Gavin Newsom signs his fifth AI EO this year on his way out of office, ordering emergency AI shutoff guidance, RSI monitoring metrics, and stronger encryption",
-      "title_zh": "加州州長 Gavin Newsom 在卸任前簽署今年第五份 AI 行政命令，指示緊急 AI 關閉指南、RSI 監測指標及強化加密技術",
-      "summary_zh": "舊金山訊——加州州長 Gavin Newsom 正利用任期最後幾週，加速州政府擴大……的努力。"
-    },
-    {
-      "title_en": "Perfect, which lets users scroll personalized AI shopping videos generated in real time, faces backlash; it raised a $70M seed from Index, Sequoia, and others",
-      "url": "https://www.businessinsider.com/ai-shopping-app-perfect-sparks-online-hate-tech-investors-defend-2026-12",
-      "summary_en": "It's called Perfect. The internet seems to think it's anything but. — A fledgling startup debuted its new AI video shopping app …",
-      "source": "Business Insider",
-      "media_source": "Business Insider",
-      "techmeme_source": "homepage_main_column",
-      "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261211/i15.jpg",
-      "thumbnail_source": "techmeme_story_block",
-      "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "Perfect, which lets users scroll personalized AI shopping videos generated in real time, faces backlash; it raised a $70M seed from Index, Sequoia, and others",
-      "title_zh": "提供即時生成個人化 AI 購物影片的 Perfect 面臨輿論反彈；該公司剛從 Index 與 Sequoia 等機構籌得 7,000 萬美元種子輪資金",
-      "summary_zh": "它被稱為 Perfect（完美）。但網際網路似乎認為它一點也不完美。——一家初創公司推出了其全新的 AI 影片購物 App……"
-    },
-    {
-      "title_en": "DHS inspector general finds CISA didn't do required testing on tools that it made available to 96 federal agencies, potentially leaving systems vulnerable",
-      "url": "https://fedscoop.com/cisa-cyber-testing-fail-inspector-general-report/",
-      "summary_en": "Its Continuous Diagnostics and Mitigation program supports 96 federal agencies by providing asset management, identity management and network security management tools.",
-      "source": "FedScoop",
-      "media_source": "FedScoop",
-      "techmeme_source": "homepage_main_column",
-      "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261211/i37.jpg",
-      "thumbnail_source": "techmeme_story_block",
-      "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "DHS inspector general finds CISA didn't do required testing on tools that it made available to 96 federal agencies, potentially leaving systems vulnerable",
-      "title_zh": "美國國土安全部監察長發現 CISA 未對提供給 96 個聯邦機構的工具進行必要測試，可能導致系統面臨風險",
-      "summary_zh": "其持續診斷與緩解（Continuous Diagnostics and Mitigation）計畫透過提供資產管理、身分管理及網路安全管理工具，支援 96 個聯邦機構。"
-    },
-    {
-      "title_en": "A stopgap funding bill has a provision giving Trump the power to appoint the US Copyright Office director, paving the way for an AI-friendly copyright policy",
-      "url": "https://www.reuters.com/legal/litigation/potential-boon-ai-firms-funding-bill-would-give-trump-control-over-us-copyright-2026-12-11/",
-      "summary_en": "A provision in the government funding bill being rushed through the US Congress could pave the way for a more AI-friendly copyright policy …",
-      "source": "Reuters",
-      "media_source": "Reuters",
-      "techmeme_source": "homepage_main_column",
-      "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261211/i31.jpg",
-      "thumbnail_source": "techmeme_story_block",
-      "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "A stopgap funding bill has a provision giving Trump the power to appoint the US Copyright Office director, paving the way for an AI-friendly copyright policy",
-      "title_zh": "臨時撥款法案條款授權川普任命美國版權局局長，為親 AI 的版權政策鋪路",
-      "summary_zh": "美國國會正趕工通過的政府撥款法案中有一項條款，可能為更傾向 AI 發展的版權政策掃清障礙……"
+      "techmeme_cluster_role": "related",
+      "title_zh": "Anthropic 風險報告更新：對齊失當風險仍為「低」但已上升，AI 研發風險目前為「不確定」",
+      "summary_zh": ""
     }
   ],
   "wsj": [
+    {
+      "title_en": "After SpaceX-Tesla Merger Talks Fail, Musk’s Biggest Fans Are Feeling Betrayed",
+      "url": "https://www.wsj.com/business/autos/tesla-spacex-merger-elon-musk-investors-3e7b8f0a?mod=rss_Technology",
+      "summary_en": "Everyday Tesla shareholders are expressing frustration about being left out of the AI boom....",
+      "image_url": "https://images.wsj.net/im-38841299",
+      "image_source": "rss_media_content",
+      "image_credit": "Emil Lendof/WSJ, Getty Images",
+      "image_alt": "After SpaceX-Tesla Merger Talks Fail, Musk’s Biggest Fans Are Feeling Betrayed",
+      "title_zh": "在 SpaceX 與 Tesla 合併談判失敗後，馬斯克的忠實粉絲感到被背叛",
+      "summary_zh": "許多 Tesla 的普通股東對於被排除在 AI 熱潮之外感到挫折…"
+    },
+    {
+      "title_en": "SoftBank Sold Data-Center Startup Over Possible Alice Huang Link",
+      "url": "https://www.wsj.com/tech/softbank-sold-data-center-startup-over-possible-alice-huang-link-17683e1e?mod=rss_Technology",
+      "summary_en": "Nvidia CEO Jensen Huang had talked up the firm, SkyVault, to SoftBank’s Masayoshi Son....",
+      "image_url": "https://images.wsj.net/im-99603823",
+      "image_source": "rss_media_content",
+      "image_credit": "Kyle Grillot/Bloomberg News",
+      "image_alt": "SoftBank Sold Data-Center Startup Over Possible Alice Huang Link",
+      "title_zh": "軟銀因潛在的 Alice Huang 關聯而出售資料中心新創公司 SkyVault",
+      "summary_zh": "NVIDIA 執行長黃仁勳曾向軟銀的孫正義推崇 SkyVault 這家資料中心新創公司…"
+    },
     {
       "title_en": "OpenAI Financials Show Just How Much It Has Riding on New Model Launches",
       "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98?mod=rss_Technology",
@@ -344,8 +298,8 @@
       "image_source": "rss_media_content",
       "image_credit": "Heather Diehl/Getty Images",
       "image_alt": "OpenAI Financials Show Just How Much It Has Riding on New Model Launches",
-      "title_zh": "OpenAI 財務數據揭示新模型發布對其發展至關重要",
-      "summary_zh": "高層坦承 GPT-6.2 Astra 反應不如預期，並寄望於透過發布新模型來重新加速銷售成長。"
+      "title_zh": "OpenAI 財報揭示新模型發布對其營運的重要性",
+      "summary_zh": "高層承認 GPT-6.2 Astra 市場反應不佳，並希望隨著新模型的推出，營收成長能再次加速。"
     },
     {
       "title_en": "What Mamdani’s Amazon Bill Means for America’s Largest Company—and Its Customers",
@@ -355,8 +309,8 @@
       "image_source": "rss_media_content",
       "image_credit": "Michael Nagle/Bloomberg News",
       "image_alt": "What Mamdani’s Amazon Bill Means for America’s Largest Company—and Its Customers",
-      "title_zh": "Mamdani 的亞馬遜法案對這家美國最大企業及其客戶意味著什麼",
-      "summary_zh": "《配送保護法》（Delivery Protection Act）旨在擴大勞工保障，但批評者指出消費者將為此付出代價。"
+      "title_zh": "Mamdani 的 Amazon 法案對美國最大公司及其客戶的影響",
+      "summary_zh": "《快遞保護法》（Delivery Protection Act）旨在擴大勞工保護，但批評者認為消費者將為此付出代價。"
     },
     {
       "title_en": "The Meta Executive Who Has to Make Zuckerberg’s Huge AI Bets Add Up",
@@ -366,19 +320,8 @@
       "image_source": "rss_media_content",
       "image_credit": "Cheeky Pint",
       "image_alt": "The Meta Executive Who Has to Make Zuckerberg’s Huge AI Bets Add Up",
-      "title_zh": "負責讓祖克柏的巨額 AI 投資轉化為收益的 Meta 高層",
-      "summary_zh": "Susan Li 多年來致力於建立公司的自由現金流，如今她正正面對截然不同的資產負債表挑戰。"
-    },
-    {
-      "title_en": "The Rigged Fights at the Center of the UFC Fixing Scandal",
-      "url": "https://www.wsj.com/sports/the-rigged-fights-at-the-center-of-the-ufc-fixing-scandal-6445f60f?mod=rss_Technology",
-      "summary_en": "Fixed bouts three years apart have one thing in common, prosecutors say: a suburban Kansas City gym....",
-      "image_url": "https://images.wsj.net/im-63647596",
-      "image_source": "rss_media_content",
-      "image_credit": "Carmen Mandato/Getty Images",
-      "image_alt": "The Rigged Fights at the Center of the UFC Fixing Scandal",
-      "title_zh": "UFC 假球醜聞核心的賽事操縱內幕",
-      "summary_zh": "檢察官表示，相隔三年的兩場操縱賽事都有一個共同點：堪薩斯城郊區的一家健身房。"
+      "title_zh": "Meta 幕後推手：負責讓祖克柏 AI 豪賭兌現的高層",
+      "summary_zh": "Susan Li 多年來致力於累積公司的自由現金流，現在她面臨著截然不同的資產負債表考驗。"
     },
     {
       "title_en": "Booz Allen Is Building a Coding Agent You Can Talk To",
@@ -388,19 +331,8 @@
       "image_source": "rss_media_content",
       "image_credit": "Mike Blake/REUTERS",
       "image_alt": "Booz Allen Is Building a Coding Agent You Can Talk To",
-      "title_zh": "Booz Allen 正開發可互動溝通的 Coding Agent",
-      "summary_zh": "此外，還包括 IBM 的量子運算預測以及 WSJ Executive Edge 峰會的亮點回顧。"
-    },
-    {
-      "title_en": "Here’s One Place Where Data Centers Are Lowering Residents’ Electric Bills",
-      "url": "https://www.wsj.com/business/energy-oil/heres-one-place-where-data-centers-are-lowering-residents-electric-bills-8ea28754?mod=rss_Technology",
-      "summary_en": "The Trump administration hopes a plan in Indiana to cut electric rates for consumers will serve as a model for the rest of the country....",
-      "image_url": "https://images.wsj.net/im-55145929",
-      "image_source": "rss_media_content",
-      "image_credit": "Jim Vondruska/Reuters",
-      "image_alt": "Here’s One Place Where Data Centers Are Lowering Residents’ Electric Bills",
-      "title_zh": "資料中心成功降低當地居民電費的案例",
-      "summary_zh": "川普政府希望印第安納州調降消費者電價的計畫能成為全美其他地區的典範。"
+      "title_zh": "Booz Allen 正在開發可對話的編碼代理人 (Coding Agent)",
+      "summary_zh": "此外還有 IBM 的量子預測以及《華爾街日報》Executive Edge 峰會的重點內容。"
     },
     {
       "title_en": "OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push",
@@ -410,8 +342,8 @@
       "image_source": "rss_media_content",
       "image_credit": "Carlos Barria/Reuters",
       "image_alt": "OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push",
-      "title_zh": "OpenAI 趕在年底營收衝刺期發布新 GPT-6.3 Astra AI 模型",
-      "summary_zh": "該公司表示，這款新模型是 OpenAI 首個能直接感知運動與聲音的模型，且與前代相比具備更強的協作與溝通能力。"
+      "title_zh": "OpenAI 在年終營收衝刺之際發布新一代 GPT-6.3 Astra AI 模型",
+      "summary_zh": "該公司表示，這款新模型是 OpenAI 首個能直接感知動作與聲音的模型，且與前代相比，其協作與溝通能力更強。"
     },
     {
       "title_en": "Readers Clash Over the Use of AI in Literature",
@@ -421,8 +353,19 @@
       "image_source": "rss_media_content",
       "image_credit": "Getty Images",
       "image_alt": "Readers Clash Over the Use of AI in Literature",
-      "title_zh": "讀者對文學創作中使用 AI 產生分歧",
-      "summary_zh": "一篇關於 AI 生成小說的文章引發了讀者的激烈辯論。"
+      "title_zh": "讀者對文學中使用 AI 的觀點產生分歧",
+      "summary_zh": "一篇關於 AI 生成小說的文章引發了讀者間的熱烈辯論。"
+    },
+    {
+      "title_en": "Here’s One Place Where Data Centers Are Lowering Residents’ Electric Bills",
+      "url": "https://www.wsj.com/business/energy-oil/heres-one-place-where-data-centers-are-lowering-residents-electric-bills-8ea28754?mod=rss_Technology",
+      "summary_en": "The Trump administration hopes a plan in Indiana to cut electric rates for consumers will serve as a model for the rest of the country....",
+      "image_url": "https://images.wsj.net/im-55145929",
+      "image_source": "rss_media_content",
+      "image_credit": "Jim Vondruska/Reuters",
+      "image_alt": "Here’s One Place Where Data Centers Are Lowering Residents’ Electric Bills",
+      "title_zh": "數據中心降低居民電費的實例",
+      "summary_zh": "川普政府希望印第安納州調降消費者電價的計劃，能成為全國其他地區的參考典範。"
     },
     {
       "title_en": "Daily Use of AI For Work Is Limited, OECD Survey Finds",
@@ -432,19 +375,8 @@
       "image_source": "rss_media_content",
       "image_credit": "oswaldo rivas/Reuters",
       "image_alt": "Daily Use of AI For Work Is Limited, OECD Survey Finds",
-      "title_zh": "OECD 調查發現，日常工作中使用 AI 的比例仍然有限",
-      "summary_zh": "日常工作中使用生成式 AI 的比例仍侷限於全球極少數人口，且主要集中在先進經濟體。"
-    },
-    {
-      "title_en": "The AI Boom Hits a Wall of Rising Rates, Stalled Projects and Debt Fears",
-      "url": "https://www.wsj.com/tech/ai/the-ai-boom-hits-a-wall-of-rising-rates-stalled-projects-and-debt-fears-04279b51?mod=rss_Technology",
-      "summary_en": "Plus, the mystery surrounding Kim Jong Un’s hidden offspring, and how a few moments on a subway platform led to a painful reckoning for New York City....",
-      "image_url": "https://images.wsj.net/im-34326307",
-      "image_source": "rss_media_content",
-      "image_credit": "Emil Lendof/WSJ, Getty Images",
-      "image_alt": "The AI Boom Hits a Wall of Rising Rates, Stalled Projects and Debt Fears",
-      "title_zh": "AI 熱潮遭遇利率上升、項目停滯與債務擔憂等多重阻礙",
-      "summary_zh": "此外，還報導了金正恩隱藏後代的謎團，以及地鐵月台上的片刻如何導致紐約市面臨痛苦的教訓。"
+      "title_zh": "OECD 調查顯示，職場中每日使用 AI 的比例仍然有限",
+      "summary_zh": "每日在工作中使用生成式 AI 的人僅佔全球人口極小部分，且主要集中在先進經濟體。"
     }
   ],
   "deep_analysis": {
@@ -488,15 +420,15 @@
       "content_mode": "ai_analysis"
     },
     "SemiAnalysis": {
-      "title": "VLSI 2026: TSMC A16, Intel 18A-P, CFETs and High-NA EUV / VLSI 2026：台積電 A16、Intel 18A-P 與先進製程技術演進深度解析",
+      "title": "Is the US Running Out of People to Build Datacenters? / 美國蓋資料中心的人力快不夠了嗎？",
       "source": "SemiAnalysis",
-      "article_date": "2026-12-09",
-      "url": "https://newsletter.semianalysis.com/p/vlsi2026",
-      "analysis_zh": "### 全文大意摘要：邏輯製程邁向埃米世代與記憶體結構全面 3D 化的技術對決\n\n這份由知名科技分析機構 SemiAnalysis 發布的報告，詳細彙整了 2026 年 VLSI 國際研討會的關鍵技術進展。文章指出，隨著台積電（TSMC）、Intel 與三星（Samsung）全面進入閘極全環（GAA）奈米片世代，競爭焦點已轉向「背面供電技術（BSPDN）」與製程優化。台積電首度公開埃米等級 A16 製程細節，並展示其獨特的「超級電軌（Super Power Rail）」技術；Intel 則推出 18A-P 製程，試圖透過改良 PowerVia 吸引外部代工客戶。除了邏輯晶片，研討會也探討了 CFET 堆疊電晶體、High-NA EUV 拼接技術，以及儲存產業如何透過 3D DRAM 與千層 NAND 突破物理極限。\n\n### 戰略背景與脈絡：從閘極全環電晶體到背面供電的效能保衛戰\n\n半導體產業目前正處於從 FinFET 轉換到 GAA 奈米片結構後的技術穩定期。傳統的「正面供電」因為訊號線與電源線互相干擾，導致佈線擁擠與電壓降問題，嚴重限制了電晶體密度的進一步提升。在這樣的背景下，背面供電技術被視為解開封印的關鍵，它將複雜的電源網路搬移到晶圓背面，騰出正面空間給資料訊號線，這不僅能提高邏輯密度，還能顯著改善能源效率。此外，隨著 2 奈米以下製程的微縮成本急遽上升，廠商不再單純追求更小的閘極間距，而是轉向設計技術協同優化（DTCO），透過更聰明的電路佈局來維持摩爾定律的經濟效益。\n\n### 作者的核心推論與觀點：台積電在背面供電的領先優勢與 Intel 的追趕策略\n\n作者認為台積電在 A16 製程中採用的「直接背面接觸（DBC）」方案比 Intel 18A 的 PowerVia 更具戰略意義。台積電跳過間接接觸階段，直接讓電源接觸電晶體源極，這讓 A16 在不縮小電路面積的前提下，就能獲得 8% 到 10% 的效能提升與 20% 的功耗降低。相較之下，Intel 18A-P 選擇保留 PowerVia 以維持與 18A 的佈局相容性，雖然新增了 PowerBoost 接觸技術來提升高效能運算能力，但在佈線優化空間上略遜一籌。三星則走了一條不同的路，在 SF2P 世代暫時堅守正面供電，改採「Hyper Cells」雙倍高度電路單元，利用增加奈米片寬度來維持效能競爭力。\n\n報告也特別關注了 High-NA EUV 的實務進展。ASML 與 imec 展示的「拼接技術（Stitching）」解決了 High-NA 曝光場減半的問題，證明大尺寸晶片仍能透過先進光刻製程生產。同時，在記憶體領域，三星展示的 16 層 3D DRAM 與 Kioxia 的千層 NAND 技術雖然在技術上令人驚嘆，但作者冷靜地指出，這些技術面臨嚴重的成本挑戰。特別是 NAND 的「多晶圓鍵合」方案，雖然增加了儲存層數，但重複的晶圓處理程序與邊緣切割損耗，可能讓每位元的生產成本不降反升，這顯示儲存產業正撞向一堵嚴峻的成本牆。\n\n### 對市場、技術與政策環境的長期影響：製程複雜度增加與技術路線分化將重塑代工格局\n\n這場技術競賽將對未來的資料中心與 AI 加速器市場產生深遠影響。台積電 A16 預計在 2026 年底量產，這意味著蘋果與輝達（Nvidia）等頂級客戶將能獲得更強大的晶片動能。背面供電技術的普及也意味著封裝技術必須同步演進，因為更薄的晶圓與複雜的雙面互連會帶來熱傳導挑戰。未來幾年，封裝廠與 EDA 工具開發商的角色將變得更加吃重，因為他們必須協助晶片設計者解決背面供電帶來的自發熱與訊號完整性問題。\n\n在記憶體與光子學領域，Intel 展示的 800 Gbps 矽光子整合技術，以及 PSMC 與 Intel 合作的 Z-Angle 3D DRAM，顯示高效能運算正在往「光學 I/O」與「垂直儲存」的方向轉型。長期來看，這將推動電腦架構從傳統的匯流排模式，轉向更緊密的 3D 整合。雖然 IBM 與各大學研發機構仍在推動 2D 材料與碳奈米管等次世代電晶體，但從目前的商業藍圖來看，傳統矽基材料透過 CFET 與 3D 堆疊，仍將是未來十年半導體產業的主戰場。",
+      "article_date": "2026-12-12",
+      "url": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
+      "analysis_zh": "### 全文大意摘要：勞動力短缺本質上是區域物流與技術分配的挑戰\n\nSemiAnalysis 在這篇深度報告中探討了資料中心建設熱潮背後的關鍵瓶頸：勞動力。隨著美國資料中心容量預計從 2025 年底的 39 GW 飆升至 2030 年的 269 GW，市場最關心的問題是「到底有沒有足夠的人手來蓋這些設施」。作者指出，雖然全國總量看來足夠，但真正的挑戰在於如何將熟練技工轉移到偏遠的工地。如果建商只靠加薪解決問題，2029 年可能會出現年薪百萬美元的電工；但若能結合模組化施工（LEGO Datacenters）與完善的勞工物流，目前的工資水準其實已經足夠支撐這波建設潮。\n\n### 戰略背景與脈絡：AI 基礎設施需求推升營建規模與技術門檻\n\n美國目前正處於資料中心建設的爆發期，2027 年將是建設活動轉折的關鍵年，而 2028 到 2029 年則會迎來史上最大規模的營造浪潮。這不只是量的增加，更是質的改變。從傳統氣冷設計升級到 AI 時代的液冷設計，每兆瓦（MW）的建置成本從 1,000 萬美元跳升至 1,500 萬美元，而這 500 萬美元的增幅中，有將近 37% 是由勞動力成本推升的。\n\n這反映出 AI 資料中心的複雜度遠高於以往，需要更多具備高階技術的電工（Electricians）、機械技師與測試工程師。然而，勞動力短缺是一個高度區域化、甚至極度局部化的問題。即便全美技工總量足夠，但若工作機會集中在維吉尼亞州或俄亥俄州，而工人卻分散在其他州，且缺乏配套的住宿與交通安排，短缺現象就會立即顯現。\n\n### 作者的核心推論與觀點：模組化與物流工具箱是緩解人力壓力的關鍵\n\n作者透過 SemiAnalysis 的勞動力模型推算，建置 1 MW 的 IT 容量約需 2.2 萬個工時。在目前（2026 年底）的市場中，資料中心建商為電工支付的薪資溢價已達該州中位數的 142%。作者推論，若建商唯一的手段只有加薪，到 2028 年底溢價將爬升至 160%，甚至在 2029 年產生極端高薪個案。然而，作者主張「工具箱」裡還有其他比加薪更有效的槓桿。\n\n首先是「模組化施工」，例如 Nvidia 推出的 DSX POD 或是 Vertiv 的預製模組，能將工地工時大幅移轉到環境受控、門檻較低的工廠中。其次是建商必須主動解決工人的物流與住宿問題，興建工地營區（Worker Camps），這能顯著降低招募難度。此外，放寬學徒比例與推行留才計畫，也能有效擴大可用的勞動力池。作者強調，若這些槓桿齊頭並進，目前的薪資溢價其實足以填補所有職缺，不至於造成結構性的建設停滯。\n\n### 對市場、技術與政策環境的長期影響：營造外包商溢價權提升與地方經濟紅利\n\n這場勞動力爭奪戰將直接改變產業的權力結構。具備招募與管理稀缺人力能力的營造外包商（如 Sterling Infrastructure、EMCOR 等）正展現極強的議價能力，其接案量與營業利益率皆顯著提升。未來幾年，這些公司將不再只是單純的施工單位，而是稀缺資源的整合者。這也暗示著資料中心開發商的利潤空間將被營建成本擠壓，進而倒逼技術端加速研發更易於部署、高度預製的模組化硬體。\n\n在社會層面，資料中心建設正在為原本偏遠的社區注入巨大經濟動能。從路易斯安那州的接駁巴士司機到因為稅收增加而領到高額獎金的公立學校老師，這波 AI 基礎設施紅利正從矽谷滲透到基層藍領。然而，長期來看，若 2030 年後的算力需求持續以 50% 的速度加速增長，即便動用所有槓桿，美國仍可能在 2032 年面臨真正的結構性人力枯竭，這將迫使產業考慮更激進的自動化施工或海外轉移策略。",
       "insights": [
-        "背面供電技術（BSPDN）已成為 2 奈米以下製程實質的效能分水嶺，其對電路佈線與電壓降的改善比單純微縮閘極更有感。",
-        "High-NA EUV 的接縫技術（Stitching）驗證成功，消除了大面積 AI 晶片導入先進製程的最後顧慮，確保了巨型單一晶片的延續性。",
-        "NAND 儲存技術雖然向千層邁進，但其背後的「多晶圓鍵合」技術正面臨良率與重複處理帶來的成本負利，單純堆疊層數不再保證獲利。"
+        "人力短缺本質上是「物流」而非「存量」問題：全國技工總量足以支撐目前計畫，但建商必須像經營供應鏈一樣經營勞動力物流（如蓋宿舍、安排接駁），否則局部缺工將拖慢建設時程。",
+        "模組化施工（LEGO化）的核心價值在於「降門檻」：將現場施工轉向工廠預製，不只是為了快，更是為了將需要 5 年訓練的授照電工職缺，轉化為僅需幾個月培訓的工廠組裝工，繞過專業人力的短缺瓶頸。",
+        "「百萬美元電工」並非危言聳聽：若開發商忽視模組化與物流配套，純粹靠現金吸引跨州移動的勞動力，薪資溢價將在 2029 年達到不可持續的極端水準，這將直接推升資料中心的每兆瓦（MW）資本支出。"
       ],
       "content_mode": "ai_analysis"
     },
@@ -527,15 +459,15 @@
       "content_mode": "ai_analysis"
     },
     "Lenny's Newsletter": {
-      "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind. / 我曾討厭 GPT-6.2，但 GPT-6.3 Astra 讓我改觀了",
+      "title": "🧠 社群智慧：晉升總監後的溺水感應對、B2B 研究受訪者招募與裁員後的 LinkedIn 經營策略",
       "source": "Lenny's Newsletter",
-      "article_date": "2026-12-11",
-      "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
-      "analysis_zh": "### 全文大意摘要：OpenAI 靠 Astra 與 Codex 持久模式重回開發者首選\n\n這篇文章由 ChatPRD 創辦人 Claire Vo 分享，她深入評論了 OpenAI 最新推出的 GPT-6.3 Astra 以及 Codex 中的「持久模式」（Persistent Mode）。Claire 坦言自己先前非常討厭 GPT-6.2 的使用體驗，甚至一度轉向使用 Claude 5.5 或 Gemini 4 Neon。但在獲得 Astra 的早期測試權後，她在 72 小時內完成了驚人的成果：利用 70 個子代理（subagents）在一個晚上內清理了三個程式碼庫，刪除了近 25 萬行冗餘程式碼。\n\nClaire 的核心觀點在於，GPT-6.3 Astra 搭配持久模式後，解決了開發者最痛苦的「上下文遺失」與「頻繁中斷」問題。她不僅用這套工具完成大規模重構，還嘗試了前端自動化測試、會計帳務處理，甚至是完全透過程式碼生成的 3D 動畫。這篇文章不僅是工具評測，更展示了當 AI 具備長期記憶與自主執行能力時，軟體開發的生產力上限會如何被徹底推高。\n\n### 戰略背景與脈絡：在 Claude 與 Gemini 強力夾擊下，OpenAI 必須解決工程應用的痛點\n\n目前的 AI 模型市場競爭已進入白熱化。Claire 提到，在 GPT-6.2 時期，OpenAI 的表現顯得有些疲軟，這讓 Anthropic 的 Claude 5.5 和 Google 的 Gemini 4 Neon 有了可乘之機。特別是對於需要處理龐大專案的工程師來說，如果模型無法穩定記住數千行程式碼的架構，或是經常在對話中途發生效能衰退（compaction），開發效率就會大幅下降。OpenAI 此時推出 Astra，顯然是為了奪回專業開發者的話語權。\n\n背景脈絡中最重要的技術亮點是「持久模式」。過去的 AI 輔助開發更像是與一位記憶力短暫的天才合作，每次開新視窗就要重新解釋背景；而現在的模式讓 AI 能像一名正職員工一樣，持續駐留在專案中。這種轉變象徵著 AI 輔助開發正從「單點功能」進化為「系統級代理」，能夠在不需要人類時刻盯著的情況下，自主處理複雜且枯燥的大型任務。\n\n### 作者的核心推論與觀點：強大的工程執行力不等於產品判斷力，人類仍需負責掌舵\n\nClaire 提出了一個非常有判斷力的觀察：Astra 是一名卓越的工程師，卻是一名糟糕的產品經理（PM）。她發現雖然 Astra 執行程式碼清理、重構和自動化測試的速度極快且精確度高，但它缺乏對「為什麼要這樣做」的深度理解。換句話說，如果沒有人類給予清晰的戰略方向，Astra 可能會為了追求程式碼簡潔而刪除重要的商業邏輯。這反映了作者對未來開發模式的判斷：人類開發者的價值將從「寫程式」轉向「定義目標」與「審查決策」。\n\n在具體操作上，Claire 推崇「持久模式」搭配「側邊聊天」（side chats）的組合。她認為這種做法能讓模型一邊處理龐大的系統任務，一邊透過側邊對話與人類討論具體微調，而不必擔心主任務的上下文因為對話過多而模糊。此外，她也指出了 AI 在創意開發上的侷限，例如 Astra 在生成視覺內容時仍有其慣性的「AI 味」（Slop tells），像是過度頻繁地在 3D 場景中放入章魚或燈塔，這顯示出 AI 在缺乏人類審美引導時，仍會落入訓練數據的模式陷阱。\n\n### 對市場、技術與政策環境的長期影響：自動化工程時代正式來臨，開發者角色將全面轉向系統架構與產品定義\n\n這場實驗最震撼的數字是「一夜刪除 25 萬行程式碼」。這對軟體產業的長期影響是巨大的：過去需要數月才能完成的技術債清理或程式碼庫遷移，現在可能縮短到數天甚至數小時。這種效率飛躍將導致市場對初級工程師的需求進一步萎縮，因為這類重複性高、規則明確的任務將完全交由子代理處理。公司將更傾向於聘僱具備強大架構思維、能調度數十個 AI 代理同時運作的高階技術人才。\n\n在技術路線方面，這標誌著「代理式工作流」（Agentic Workflow）的成熟。未來我們可能不再只是對著一個聊天視窗下指令，而是擁有一整支由不同專業子代理組成的虛擬團隊。對於監管與政策而言，當 AI 能自主修改數十萬行程式碼時，軟體資安與責任歸屬將變得更複雜。如果 AI 在重構過程中引入了隱蔽的漏洞，誰該負責？這將促使企業必須建立更嚴格的自動化審查機制，甚至是讓「攻擊型代理」與「防禦型代理」在程式碼上線前進行對抗性測試，這將成為未來軟體開發的新常態。",
+      "article_date": "2026-12-12",
+      "url": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater",
+      "analysis_zh": "### 全文大意摘要：聚焦產品經理與中高階主管在職涯轉型中的核心焦慮\n\n這篇由 Lenny's Newsletter 編輯部整理的「社群智慧」（Community Wisdom）第 309 期，彙整了其付費社群（Slack）中針對產品與技術工作者的最新討論。由於該內容源自於一個匯集全球頂尖 PM 與產品領導者的私密社群，其討論主題通常反映了當前科技產業最真實、也最棘手的實務挑戰。本次討論聚焦在三個主要面向：第一是晉升為總監（Director）職級後，面對責任範圍擴大而產生的「溺水感」與心理壓力；第二是如何在 B2B 環境中精準且有效地招募研究受訪者；第三則是面臨裁員時，如何在 LinkedIn 上透過公開論述維護個人品牌並轉化為新機會。\n\n這些議題顯示出，隨著科技業進入更強調營運效率與精確執行力的時代，工作者的挑戰已從單純的「產品開發」轉向更複雜的「組織影響力」與「職業生涯管理」。\n\n### 戰略背景與脈絡：從單兵作戰到系統化領導的轉型瓶頸\n\n在過去幾年的科技業動盪中，許多產品工作者的職涯路徑發生了顯著變化。隨著企業組織趨於扁平化或進行精簡，晉升至總監職級的門檻變得更高，且該職位所承擔的系統性風險也隨之增加。這不僅是職稱的改變，更是一次從「交付產品」到「管理系統與人才」的劇烈轉型。許多新任總監會發現，過去讓他們成功的專業技能（如精通產品規格或專案管理），在面對更模糊的組織溝通與戰略對齊時，往往顯得力不從心。\n\n同時，在 B2B 領域，隨著市場競爭加劇，獲取精準用戶回饋的難度也同步提升。傳統的招募方式在專業人士日益飽和的資訊環境中效果遞減，這迫使產品團隊必須思考更具策略性的受訪者經營方式。而近期科技業的裁員浪潮，也讓原本被視為「負面事件」的離職經驗，轉化為一種需要在社交平台上精準操作的公關戰場。\n\n### 作者的核心推論與觀點：解決管理超載與市場調研的實務應對法\n\n雖然原文細節隱含在付費社群討論中，但從其彙整的議題可以推導出幾個核心觀點。首先，針對晉升總監後的「溺水感」，核心問題通常在於「優先順序的判斷失效」以及「無法適度授權」。作者群（社群成員）傾向認為，這種感覺是轉型期的必然產物，解決方案不在於加班，而在於建立新的工作模型，將注意力從「解決具體問題」移向「建立能解決問題的團隊」。\n\n在 B2B 受訪者招募方面，社群討論強調了「價值交換」的精準度。對於高階經理人或特定產業專家來說，金錢補償往往不是唯一的誘因，產品團隊需要展現出「你的回饋將如何解決你產業中的痛點」這種層次的對話，才能跨過招募門檻。至於裁員後的 LinkedIn 發文，觀點則轉向了「脆弱的力量」（Vulnerability with Strategy），強調不應只是單純發布求職訊息，而應主動定義這段經歷，展現專業韌性與對下一個挑戰的具體目標，將被動裁員轉為主動的市場行銷。\n\n### 對市場、技術與政策環境的長期影響：社群化知識正取代傳統管理訓練\n\n這種「社群智慧」的盛行，反映了傳統企業內部的培訓體系已難以跟上當前快節奏的科技產業變化。長期來看，這將強化「去中心化專業社群」的地位，像是這類私密 Slack 社群正逐漸成為中高階主管的實際教練（Coach），影響力甚至超越了傳統的 MBA 教育或內部人資課程。\n\n在人才市場端，這代表「專業敘事能力」將成為產品工作者的核心競爭力之一。無論是在公司內部爭取資源（如總監職位），還是在外部市場建立品牌（如裁員後的重新出發），能夠把複雜的狀況簡化為清晰、具說服力的論述，將決定一個人的職業天花板。此外，隨著 B2B 研究變得更加依賴深層的人脈與價值鏈整合，能掌握專屬受訪者管道的團隊，將在產品開發的「準確度」上擁有顯著的競爭優勢，進而影響整個軟體產業的獲客成本與產品生命週期。",
       "insights": [
-        "「持久模式」是 AI 從工具轉變為成員的關鍵，解決了開發大型專案時最嚴重的上下文遺失與效能衰退問題。",
-        "重構與技術債清理是自主代理的「殺手級應用」，能以人類無法企及的速度完成數十萬行程式碼的優化與刪除。",
-        "開發者的核心競爭力已移轉：未來將不再以「產出程式碼量」為榮，而是以「調度代理團隊」與「界定產品目標」的能力作為核心價值。"
+        "晉升總監後的崩潰感往往源於「角色認知延遲」，許多人仍試圖用 IC（個人貢獻者）的思維處理高層級的組織政治與資源分配。",
+        "B2B 產品研究正從「亂槍打鳥」轉向「專業社群深耕」，受訪者參與動機已從金錢補償轉向產業影響力與知識對齊。",
+        "在裁員常態化的新現實下，LinkedIn 上的「失業敘事」已成為職場公關的必修課，能夠在挫折中展現結構化思考的人，反而能吸引到更高品質的職缺。"
       ],
       "content_mode": "ai_analysis"
     },
@@ -549,14 +481,14 @@
       "content_mode": "full_text_import"
     },
     "HackMD：停損王SLKing": {
-      "title": "政變那幾天還能用的電子郵件，起點是一群程式設計師拼出來的蘇聯 UNIX",
+      "title": "做了二十多年創投，他把下一個十五年押在量子上",
       "source": "HackMD：停損王SLKing",
-      "article_date": "2026-12-11",
-      "url": "https://hackmd.io/Byh9kJtxXg",
-      "analysis_zh": "### 蘇聯解體前，一群程式設計師如何用 UNIX 打通國際網路？\n\n原始影片：The Soviet UNIX Connected a Dying Country (https://www.youtube.com/watch?v=82bDdAJ_UnI) | Asianometry | 2026-12-10\n\n1991 年 8 月，蘇聯爆發政變，電視、電台等大眾媒體受到限制，電子郵件卻成了少數仍能正常運作的通訊管道。\n\n當時蘇聯接上國際網路才剛滿一年。建立這套網路的，是一群年輕、有理想的程式設計師。他們原本只是想解決蘇聯電腦軟體的相容性問題，後來成立合作社，意外打通了蘇聯與西方世界的通訊管道。\n\n整個故事，要從 UNIX 作業系統說起。\n\n### 蘇聯電腦產業的困境：每換一次硬體，就得重新移植軟體\n\n當時蘇聯大部分的軟體都使用機器層級的組合語言撰寫，程式與硬體高度綁定。研究機構每購入一台新電腦，就得投入大量資源移植既有軟體。\n\n庫爾恰托夫原子能研究所便面臨這個問題。\n\n這是蘇聯最頂尖的科學研究機構之一，用於約束電漿的托卡馬克設計便出自這裡。由於當時蘇聯大學的程式設計教育品質不佳，研究所內的程式設計師大多靠自學，並為 BESM-6 電腦開發了一套名為 Dubna 的監控系統。\n\n然而，到了 1970 年代，BESM-6 已經逐漸過時。\n\n更換電腦並不困難，真正麻煩的是過去十年間累積的軟體與應用程式該怎麼辦？\n\n如果能開發出一套可攜式作業系統，未來只需要將作業系統移植到新硬體，原有應用程式便能以極低的成本繼續運作。\n\n1980 年代初期，研究所的程式設計師開始研究這個方向，也在此時得知西方已經有一套符合需求的作業系統，叫做 UNIX。\n\n### 裝在磁帶裡的 UNIX，從世界各地流入蘇聯\n\nUNIX 誕生於貝爾實驗室，最初是 AT&T 內部使用的工具。\n\n由於 AT&T 當時受到限制，無法跨足電腦產業，依照與美國政府達成的和解協議，AT&T 以象徵性的價格將 UNIX 原始碼提供給大學，其他機構則須支付較高的費用。\n\n在那個年代，能取得一套作業系統的原始碼相當罕見。\n\n大學生陸續替 UNIX 加入虛擬記憶體、網路通訊等功能，其中包括後來廣泛流傳的 BSD（Berkeley Software Distribution）。\n\n派駐海外的蘇聯研究人員，也開始將 UNIX 的部分程式碼存入磁帶，帶回國內。\n\n根據俄國開發者的回憶，這些磁帶有些來自非洲，有些來自維也納，還有一些直接來自柏克萊。\n\n1982 年冬天，來自蘇聯三個不同部會的科學家，在一場自動化研討會期間聚集於科學家之家宿舍的壁爐室。\n\n他們打算將散落在各個研究機構、甚至由科學家私人收藏的 UNIX 程式碼集中起來，開發出一套全國統一的蘇聯版 UNIX。\n\n### 「他們有，我們也有」：蘇聯版 UNIX 的誕生\n\n將程式碼拼湊起來只是第一步。\n\n這套作業系統還得支援西里爾字母、蘇聯電腦周邊設備，並改善運作速度與可靠度，因此開發團隊必須重寫大量程式碼。\n\n1983 年，團隊使用兩台蘇聯製 SM-1425 迷你電腦，連接 24 個終端機進行展示。結果相當成功，24 個終端機都能正常使用，沒有受到限制。\n\n1984 年，庫爾恰托夫團隊與位於特維爾（Tver）的軟體系統中心合作。該機構經營與蘇聯國家軟體庫 GosFAP 相關的軟體檔案庫，也負責軟體發行，希望將這套系統推廣至更多研究機構。\n\n命名過程中，有位科學家提出一個有趣的名字：Unas。\n\nUNIX 的發音近似俄文的 u nikh，意思是「他們有」；u nas 則是「我們有」。\n\n「UNIX 原本在他們那裡，現在我們這裡也有了。」\n\n這個名字最終沒有被採用，團隊將作業系統命名為 DEMOS，大意是「互動統一可攜作業系統」。\n\nDemos 同時也有「人民」的意思，與 democracy 的字根相同。\n\n當時的庫爾恰托夫團隊相當年輕，充滿理想，也對蘇聯舊有體制感到厭倦。\n\n1984 年秋天，團隊與軟體系統中心舉辦研討會，正式宣布蘇聯已經擁有一套可以使用的 UNIX 作業系統。來自全國各地的研究人員參加了這場活動，據說引起不小的轟動。\n\n### DEMOS 如何擊敗另一套蘇聯版 UNIX？\n\n當時蘇聯還有另一套正在開發的 UNIX，名為 MNOS（機器無關作業系統）。\n\nMNOS 最初由莫斯科國立大學計算數學與控制論系開發，後來由汽車工業部的進修學院接手。\n\n兩套系統最大的差異在於使用的 UNIX 版本。\n\nMNOS 採用 1975 年 5 月發布的 UNIX V6。雖然許多元件已經使用 C 語言撰寫，但仍保留部分針對 PDP-11 電腦設計的硬體假設，限制了作業系統的可攜性。\n\nDEMOS 則採用較新的 UNIX V7，納入 Dennis Ritchie 移除這些硬體限制的成果，在可攜性方面具備先天優勢。\n\n早期兩個團隊經常合作，互相提供與審查程式碼。隨著 DEMOS 吸收大量 MNOS 的開發成果，MNOS 開發者開始感到不滿，認為自己被「擺了一道」。\n\n最後，兩個團隊都被列為作業系統的作者。\n\nDEMOS 結合 MNOS 的程式碼、軟體系統中心的發行管道，以及蘇聯各地對可攜式作業系統的需求，逐漸成為主流。\n\n開發團隊獲得國家級獎項，蘇聯儀器製造、自動化設備與控制系統部甚至要求旗下生產的所有電腦安裝 DEMOS。\n\n從小型 Elektronika 電腦、中型 VAX 電腦，到超級電腦等級的 Elbrus，都有 DEMOS 的移植版本。\n\n### 開發者拿不到錢，乾脆自己成立公司\n\nDEMOS 最初採取免費發行的方式。\n\n軟體系統中心接手發行後開始向使用者收費，卻沒有將收入分給核心開發者。這群程式設計師因此決定甩掉中間人。\n\n1988 年 5 月，蘇聯政府允許成立合作社。這些組織名義上採取社會主義合作社的形式，實際運作方式已經相當接近西方的市場化企業。\n\n1989 年，程式設計師們成立了自己的 DEMOS 合作社。\n\n辦公室位於莫斯科河畔一棟破舊建築的二樓。登記文件不齊全，建築甚至沒有樓梯，還有遊民睡在髒床墊上。\n\n不過，從其中一間辦公室的窗戶望出去，可以直接看到克里姆林宮。\n\n整修完成後，他們搬入區域網路設備、一台 MicroVAX 電腦，接上電話線與數據機，具備了建立撥接通訊節點所需的設備。\n\n這間不起眼的辦公室，日後將成為蘇聯與世界交換資訊的重要據點。\n\n### UNIX 逐漸成熟，開發團隊開始尋找新的商業機會\n\n1989 年，DEMOS 團隊在 Arkhyz 的一場研討會上，開始討論作業系統以外的發展方向。\n\n根據團隊核心人物 Valery Bardin 的回憶，隨著 UNIX System V 等穩定版本出現，將 UNIX 改造成適合蘇聯使用環境的工作已經愈來愈少。\n\n這群程式設計師對自己的技術能力相當自豪，不願淪為只會將現成軟體貼上 DEMOS 名稱再轉賣的人。\n\n當時網際網路的消息已經傳入蘇聯，也有人將國內最早的一批數據機帶到 DEMOS。\n\n團隊成員 Alexey Soldatov 曾在哥本哈根的波耳研究所實習，親眼見過電腦彼此連接的網路。\n\n他們決定從庫爾恰托夫研究所開始，建立自己的電腦通訊網路。\n\n### 用電話線傳電子郵件，一封信要等四到六個小時\n\nUNIX 有一項名為 UUCP（Unix-to-Unix Copy Protocol）的功能，於 1970 年代末期開發，能透過電話線在 UNIX 電腦之間傳送檔案、新聞文章與電子郵件。\n\n運作方式很像早期的撥接上網。\n\n使用者先透過數據機撥號至網路節點，將訊息交給節點暫存，再由節點定期批次轉送至其他地方。\n\n在這套架構下，一封電子郵件平均需要四到六個小時才能送達收件人。\n\n由 Vadim Antonov 開發的第一版郵件網路，最初只服務 DEMOS 使用者，但已經具備一項相當現代化的設計：使用網域名稱。\n\n當時 UUCP 預設使用名為 bangpath 的位址格式，以驚嘆號分隔訊息必須經過的各台電腦。主持人也不確定這個名稱是否源自開發者之間的玩笑。\n\n改用網域名稱之後，使用者不再需要知道訊息經過哪些中繼電腦，路由工作可以直接交由網路處理。\n\n第一條 UUCP 連線建立於莫斯科的庫爾恰托夫研究所，以及約 460 英里外、位於列寧格勒的資訊與自動化研究所之間。\n\n接下來的問題是，如何與蘇聯境外的使用者交換資訊？\n\n### 蘇聯唯一能自動撥接的西方國家：芬蘭\n\n撥接通訊需要不經人工接線生的自動國際電話服務。\n\n當時蘇聯只對一個西方國家開放這項功能，那就是芬蘭。這是 1980 年奧運留下來的通訊設施。\n\nDEMOS 的資深程式設計師之一、當時年僅 26 歲的 Dmitry Volodin，有一位名叫 Leo Tomberg 的朋友，與赫爾辛基大學的電腦系統有所關聯。\n\n至於這層關係究竟是什麼，各方說法並不一致。\n\n主持人形容：「真相已經消失在歷史裡。」\n\n透過 Tomberg 的協助，DEMOS 聯絡上赫爾辛基大學的網路管理員，主持人相信此人應該是 Petri Ojala。\n\nDEMOS 因此取得芬蘭 UNIX 使用者協會（FUUG）的 UUCP 帳號。\n\n從此，蘇聯境內的網路節點可以自動撥號至芬蘭，將電子郵件與 Usenet 新聞等資料送出去，再由芬蘭轉往世界各地。\n\n1990 年 8 月 28 日，蘇聯第一版網際網路正式誕生。\n\n整個蘇聯對外唯一的網路連線，當時只依靠一台 PC-286 電腦作為節點。\n\n這項服務後來取名為 Relcom，代表 Reliable Communications（可靠通訊）。名字是從隨機片語產生器提供的清單中選出來的。\n\n當國外的電子郵件開始湧入，蘇聯使用者感到相當震驚，甚至懷疑這是不是某種玩笑，或者 KGB 正在監聽。\n\n1990 年 9 月，DEMOS 完成蘇聯的 .su 網域設置，並加入歐洲 UNIX 網路 EUnet。\n\n蘇聯研究人員從此能直接與海外研究人員、程式設計師通信，也能參與國際網路上的討論。\n\n### KGB 想監控網路，卻不知道怎麼做\n\n蘇聯的電話、信件與電報長期受到嚴格審查，使用成本也相當高昂。\n\n為什麼 Relcom 卻能相對自由地運作？\n\n1990 年初，負責監督庫爾恰托夫研究所的 KGB 官員曾找上 Bardin 等人，詢問該如何「控制」這個網路。\n\nBardin 帶著幾分嘲諷地建議，乾脆禁止研究所內所有的學術交流。\n\n那名官員回答：「時代變了。」\n\n主持人猜測，這名官員說這句話時或許有些沮喪。\n\nBardin 隨後提出較具建設性的方案，可以比照電話通訊建立一套監聽系統。\n\n但當時還沒有廠商生產這類審查設備，也沒有人願意支付相關費用。\n\n最後，KGB 官員就這樣離開了。\n\nRelcom 因此取得相對自由的發展空間，迅速擴張。\n\n### 一年之內，擴張至 70 個城市、400 多個客戶組織\n\nRelcom 的商業模式有點像網路節點的加盟體系。\n\n各城市的節點由獨立業者持有與經營，透過莫斯科中央節點交換電子郵件，國際訊息再由中央節點轉送出去。\n\n各地業者向當地客戶收費，也透過彼此買賣連線與轉送郵件取得收入。\n\nRelcom 從成立之初便是付費服務，年費約為兩萬盧布。\n\n成立後短短一年，Relcom 已經覆蓋蘇聯 70 個城市，擁有超過 400 個客戶組織，包括：\n\n- 大學與研究機構\n- 證券交易所\n- 商品交易所\n- 高中\n- 政府機關\n\nDEMOS 合作社很快將全部資源投入 Relcom 的建設，安排程式設計師維護軟體，硬體設備則分別設置於莫斯科河畔的總部，以及庫爾恰托夫研究所的計算中心。\n\n這套網路成立還不到一年，就遇上了蘇聯歷史上最關鍵的政治事件之一。\n\n### 1991 年八月政變：電子郵件成為少數可靠的資訊來源\n\n1990 年，蘇聯陷入嚴重的經濟危機，各加盟共和國的民族主義與獨立運動也逐漸升溫。\n\n戈巴契夫希望以一個由獨立共和國組成、設有共同總統的新聯邦取代舊蘇聯，相關條約預定於 1991 年 8 月簽署。\n\n共產黨內的強硬派認為，這項改革將導致蘇聯帝國徹底瓦解，於是策劃政變，希望阻止改革。\n\n1991 年 8 月 18 日，政變發動。強硬派企圖隔離戈巴契夫與俄羅斯總統葉爾欽，宣布新的領導人，並實施緊急狀態。\n\nDEMOS 員工於 8 月 19 日早上得知消息，最早的消息來自蘇聯遠東地區。\n\n當時許多大眾媒體已經受到限制，電話線卻仍然可以使用。\n\n莫斯科市民開始透過 Relcom，將街頭與電視台遭關閉的情況傳往其他地區及海外。\n\nRelcom 也成為葉爾欽的重要通訊管道。他的聲明經由 DEMOS 辦公室傳送至蘇聯各地與國外。\n\nRelcom 員工回憶，當時他們整夜沒有睡覺，不斷將新聞寄給海外的朋友。\n\n光是 8 月 21 日一天，芬蘭與蘇聯之間便交換了超過 13,000 則訊息。\n\n當電視與電台停擺時，Relcom 成為少數仍能持續提供可靠資訊的大眾通訊管道。\n\n主持人對此提出了一個疑問：\n\n「我一直想不通，政變策劃者為什麼從沒試著切斷 Relcom 送信所靠的電話線。」\n\n當時有人推測，政變策劃者根本不知道 Relcom 的存在。\n\n但主持人認為這種可能性極低。Relcom 的辦公室距離克里姆林宮相當近，CNN 也已經在 8 月 20 日報導了它。\n\n另一種可能是，KGB 內部部分人士對政變能否成功並沒有把握。\n\n這段遲疑讓 Relcom 團隊有時間進行網路分散與備援準備。最後，這些備援措施並未派上用場。\n\n### 政變失敗，四個月後蘇聯正式解體\n\n政變剛開始時，讓人想起 1956 年的匈牙利、1968 年的布拉格，以及 1989 年 6 月的中國。\n\n那幾次都沒有成功，人們起初擔心 1991 年也會走上同一條路。\n\n但在主持人看來，這次政變的策劃相當業餘。\n\n通訊沒有被完全封鎖，鎮壓力度不足，安全機關內部的忠誠也出現分裂，政變最終以失敗告終。\n\n戈巴契夫雖然重新出任總統，政治權力卻大幅削弱。共產黨遭到停止活動，資產收歸國有，各加盟共和國也陸續宣布獨立。\n\n1991 年聖誕節，戈巴契夫辭去蘇聯總統職務，將核武發射密碼交給葉爾欽。\n\n隔天，蘇聯正式走入歷史。\n\n### 在政治動盪中崛起的 Relcom，卻難以適應市場競爭\n\n八月政變讓 Relcom 成為蘇聯主要的大眾資訊管道之一，但蘇聯解體後的市場環境，也帶來了新的競爭。\n\n1990 至 1994 年間，俄羅斯出現一批電信新創企業，其中不少獲得外國資本支持，例如 Sprint。\n\n這些企業帶來充足的資金，以及封包交換網路等更先進的通訊技術。\n\n1992 年，DEMOS 團隊嘗試將組織改制為股份公司，主持人推測可能是為了籌措資金。\n\n然而，Relcom 網路究竟屬於 DEMOS 合作社，還是庫爾恰托夫研究所？新公司的控制權又該交給誰？\n\n產權與經營權的爭議，最終導致原本的 DEMOS 合作社分離出去。\n\n此後，Relcom 陸續升級基礎設施，提供電子郵件代管、網域等網路服務，最終成為俄羅斯一家中型網路服務業者。\n\n### 三十多年後，建立這套網路的人卻被判刑\n\n這個故事原本應該到此為止。\n\n但 2024 年 7 月，當年曾在哥本哈根接觸電腦網路、後來參與建立蘇聯網路的 Alexey Soldatov，在 74 歲時因涉嫌將 IP 位址轉讓給外國人而被判刑兩年。\n\n電子前哨基金會（EFF）已呼籲俄羅斯釋放他。\n\n影片最後，主持人表示：\n\n「我不知道他被指控的罪有多嚴重，但一位有這種經歷的老人不該落到這種處境。希望他早日出獄。」\n\n本文根據 YouTube 影片內容由 AI 整理生成，僅供參考。",
+      "article_date": "2026-12-12",
+      "url": "https://hackmd.io/SJzDaM9x7x",
+      "analysis_zh": "### 做了二十多年創投，他把接下來的十五年押在量子運算\n\n原始影片：His Dad Taught at Harvard. $4B Later, He Bet on Quantum. (https://www.youtube.com/watch?v=acT1-9pyRtc)｜How I Invest Podcast｜2026-12-11\n\nSeth Levine 與 Brad Feld 共同創辦了創投公司 Foundry Group。依主持人的介紹，兩人共事 25 年，將資產管理規模做到 40 億美元。如今，Seth 選擇成立一家專注於量子運算的投資公司 Quantum Advantage Capital。\n\n一年前，如果有人問他，量子電腦還要多久才能破解今天保護全球數位經濟的加密機制，他會回答五到七年。\n\n現在，他的答案是兩年，最多三年。\n\n然而，他並沒有因此賣掉手上的比特幣。相較於破解密碼，他更感興趣的是量子電腦模擬自然世界的能力，以及這項技術在未來十到十五年可能創造的經濟價值。\n\n### 一、量子運算究竟在做什麼？\n\n在解釋量子運算之前，Seth 先分享了一段 MIT 教授上課的影片。\n\n這位教授在物理入門課上告訴學生：\n\n「現在，這間教室裡只有我一個人不懂量子。三週後這個單元結束，這間教室裡每個人都不會懂量子。」\n\nSeth 坦言，自己也絕非量子運算的專家。但這正是他對這個領域著迷的原因，許多聽起來像科幻小說的事情，深入研究後才發現竟然是真的。\n\n量子電腦的構想最早來自物理學家 Richard Feynman。Seth 記得大約是 1987 年，當時的出發點很簡單：如果我們想模擬物理世界，就應該使用符合物理世界運作方式的元件來進行運算。\n\n這個構想在很長一段時間裡都停留在理論階段。\n\n傳統電腦的位元只有 0 和 1 兩種狀態。今天的手機、電腦與各種運算設備，都建立在大量電晶體所構成的架構上。\n\n量子位元則具有機率性的特質，可以處於多種狀態。儘管兩種位元無法直接比較，但透過量子位元進行運算，有機會回答傳統電腦難以處理的問題，尤其涉及生物與化學的複雜過程。\n\nSeth 用印象派畫作來比喻量子運算：當你貼得太近，根本看不出畫的是什麼；退後一步，整幅畫才會浮現。\n\n### 二、Q-Day 可能只剩兩到三年\n\n量子電腦之所以威脅現有資安體系，關鍵在於 Shor 演算法。\n\n現代密碼學建立在某些數學問題極難求解的前提上。Seth 用高度簡化的方式介紹 RSA、ECC 等加密機制，並以大數質因數分解說明這類數學問題的難度。\n\n「以現在的 RSA 架構，你就算把已知宇宙裡每一個原子都變成電晶體，還是解不開這道題。」\n\n主持人補充，這涉及大約 2 的一千次方這種指數級的運算規模。\n\n但透過 Shor 演算法，量子電腦恰好擅長處理這類問題。這項能力是後來才被發現的，Feynman 當初提出量子電腦時，並沒有想到這項用途。\n\n至於 AI，目前我們看到 AI 攻破資安防線，多半涉及程式碼中的人為錯誤。即使投入更多 AI 算力，也無法因此解決支撐現有密碼學的數學難題。\n\n所謂 Q-Day，就是第一台具有足夠運算能力、足以破解現有加密機制的量子電腦問世的那一天。\n\n為什麼 Seth 在短短一年內大幅提前了對 Q-Day 的預估？\n\n主要有兩項進展。\n\n### 1. 演算法效率提升\n\n新的演算法研究，大幅降低了破解加密機制所需的邏輯量子位元數量。\n\n量子電腦必須區分實體量子位元與邏輯量子位元。機器擁有多少實體量子位元，與實際能穩定用於運算的邏輯量子位元數量，存在差距。\n\nSeth 粗估，目前需要的邏輯量子位元已經降至約一萬個的量級。\n\n### 2. 量子硬體的進展\n\n中性原子量子運算近期取得了幾項突破。Google 正在投入大型計畫，Harvard 也是這條技術路線的重要研究中心。\n\n依 Seth 的說法，這項方法源自 Harvard 的 Misha Lukin 與其實驗室成員，目前已有多家公司投入開發，最大的中性原子量子電腦已經擁有約 4,000 個量子位元。\n\n綜合演算法與硬體的發展，Seth 認為兩年、最多三年內，就可能出現足以破解 ECC 的量子電腦。他認為 ECC 比 RSA 更容易被破解，也會更早受到威脅。\n\n主持人將這個時間換算到 2029 年底至 2030 年左右。\n\nSeth 還提到，美國國防高等研究計畫署 DARPA 設有量子基準計畫（Quantum Benchmarking Initiative，QBI），用來評估量子技術的發展程度。\n\n一位曾經相當接近這項計畫、已離開數月的人士私下告訴他，依自己的判斷，Q-Day 恐怕更接近兩年。\n\n這是 Seth 轉述的個人看法，並非 DARPA 公布的正式預測。\n\n### 三、第一批量子電腦會用來做什麼？\n\n即使 Q-Day 真的在兩三年內到來，Seth 也不認為一般人的銀行帳戶會立刻面臨危險。\n\n最早具有破解能力的量子電腦將極其龐大且昂貴，政府很可能是最初的買家。\n\n對這些政府而言，其他國家的機密情報具有更高的價值。\n\n因此，各國政府現在同時進行兩件事：\n\n- 先收集、後解密（Harvest Now, Decrypt Later）： 蒐集目前仍無法解密的資訊，等待未來具備破解能力。\n- 加速導入量子安全密碼學： 在其他國家取得破解能力以前，完成自身資訊系統的安全升級。\n\nSeth 提到，大約兩三個月前，川普發布了一系列行政命令，要求政府機關縮短轉向量子安全架構的時程。他私下聽到的消息是，這些機關還被要求進一步加速。\n\n主持人認為 Seth 淡化了問題的嚴重性。\n\n如果各界沒有提前採取行動，銀行帳戶及其他仰賴現有密碼學保護的系統，終究會遭遇威脅。\n\nSeth 同意這項判斷。\n\n主持人也質疑，將最早的量子電腦交由政府掌握視為安全保障，隱含了政府值得信任的危險假設。\n\nSeth 的回答仍然是，最初取得這項能力的政府，主要目標會是彼此的情報。\n\n他預期未來五到十年，現有密碼學面臨的量子威脅將逐步得到處理，銀行也必須完成資安升級。\n\n從創投的角度來看，這本身就是一項商業機會。\n\n密碼學與資安向來是創投能夠賺錢的領域。未來將有一批公司協助企業遷移至量子安全架構。Seth 唯一比較擔心的是，這類系統升級通常沒有外界想像中那麼快，但他認為已有一些新方法可以加速遷移。\n\n### 四、量子運算是美國與中國的國家級競賽\n\n主持人提出另一個問題：恐怖組織有沒有可能比政府更早取得具備破解能力的量子電腦？\n\nSeth 完全不擔心這種情境。\n\n他認為量子運算是一場國家安全等級的競賽，需要投入極其龐大的資金、人才與科學研究資源。即使是北韓，也缺乏足以支撐這類計畫的規模與技術能力。\n\n真正值得擔心的情境，是中國比美國更早取得這項能力。\n\n主持人追問，這裡所謂的規模究竟是人力還是算力？\n\nSeth 強調，關鍵在人才與必須完成的科學研究。即使相關論文大量公開，理解技術原理與真正製造出可用的設備，仍有極大的距離。\n\n他用核武作為比喻，同時承認這個比喻並不完美。理解核武原理的人很多，具備製造能力的人卻極少，而量子電腦在他看來還要困難好幾個數量級。\n\n「某個流氓國家搶在美國或中國之前，做出可用的大型量子電腦，機率是零。」\n\n至少就近期而言，他甚至不看好歐洲、新加坡與其他投入量子研究的亞洲國家能夠搶在美中之前。\n\n### 五、他看好量子運算，卻沒有賣掉比特幣\n\n主持人沒有直接詢問 Seth 對比特幣的看法，他選擇問一個更實際的問題：\n\n兩年前持有多少比特幣，現在又持有多少？\n\nSeth 回答，差不多。可能少了一點，因為他曾經使用比特幣捐款。\n\n但他也明確表示，如果比特幣、以太坊及其他加密貨幣平台始終沒有採取任何防禦措施，未來某個時間點，錢包終究會被量子電腦破解。\n\n這項威脅有一個重要前提：加密貨幣協議沒有進行量子安全升級。\n\n市場過去已經出現過一次恐慌。\n\nSeth 回憶，Google 發表 Willow 量子晶片相關論文時，比特幣當天下跌了 6%。\n\n有趣的是，這篇論文在正式發表前已經流傳數月，量子運算研究圈早就知道相關進展，真正感到意外的是加密貨幣市場。\n\n他認為當時的市場反應有些過度，因為威脅並沒有立即發生。\n\n不過，在所有主要加密貨幣中，Seth 認為比特幣可能更加脆弱，主要原因在於其治理與決策方式。\n\n他預期，當威脅大到無法忽視時，社群終究會採取行動，並以他所描述的 51% 共識方式，分叉至經過修改的新協議。\n\n具有量子韌性的加密貨幣協議已經存在，但依他的印象，只有約 0.01% 的加密資產採用這些協議。\n\n未來這個比例會改變。大型加密貨幣協議可能自行完成升級，資產持有人也可能選擇將資產轉移到其他協議。\n\n他特別提到 Ethereum 對這個問題相當重視，幾個月前 Google 發表的一篇論文，Ethereum 方面也是共同作者之一。\n\n因此，即使 Seth 認為 Q-Day 正在逼近，他依然沒有因此出售手上的比特幣。\n\n主持人表示，自己的比特幣持有量也沒有改變，同時坦言自己對量子領域的理解仍然相當有限。\n\n### 六、量子運算真正吸引他的，是數兆美元的實體產業\n\n相較於密碼學，Seth 更感興趣的是量子電腦模擬自然世界的能力。\n\n### 電池與能源\n\n電池本質上是化學工程問題。\n\nSeth 以電動飛機為例，粗估現有電池可能只能支撐約 100 公里的飛行距離。我們仍然不知道如何製造能量更高、更穩定、續航更久的電池。\n\n如果能更精確地模擬材料與化學反應，就有機會找到更好的電池設計。\n\n### 藥物開發\n\n目前 AI 可以分析大量臨床試驗與既有研究資料，提出新的分子與研究方向，加快藥物發現的速度。\n\n主持人指出，這件事已經正在發生，Seth 也同意。\n\n他提到 Anthropic 已經擁有濕實驗室，並猜測 OpenAI 也在進行類似的工作。\n\n然而，AI 的研究仍受到現有資料的限制。\n\nSeth 以盤尼西林為例。他認為，即使是這種相對簡單的分子，要用傳統電腦完整模擬其物理狀態，也需要難以想像的運算資源。\n\n目前的 AI 能夠提供近似結果，卻無法因此消除完整模擬所需的運算成本。\n\n如果進一步考慮更複雜的藥物，以及藥物進入人體後與生物系統之間的交互作用，模擬難度還會以指數級提高。\n\n這是大型量子電腦未來可能處理的問題，但 Seth 認為需要十到十五年，因為我們仍需要更大、更穩定的量子電腦。\n\n他想像，未來某一天，人們走進診所，提供一份唾液樣本，透過量子電腦分析身體狀況，再製造針對個人體質設計的藥物。\n\n他並未宣稱這會終結老化或消滅所有疾病，但認為這項技術有機會讓醫學更接近這個目標。\n\n### 材料科學與半導體\n\n除了電池與藥物，Seth 也看好量子運算在材料科學上的應用。\n\n例如，更耐腐蝕的材料可以降低航運成本。這些看似不起眼的技術改善，背後可能涉及數兆美元規模的市場。\n\n半導體同樣存在應用機會。\n\n依 Seth 的說法，Intel 剛以 20 億美元收購以色列量子軟體公司 Classiq，並將量子列為三大支柱之一。\n\n他認為 Intel 的目的是掌握量子運算技術，藉此設計更好的傳統晶片。\n\n他也特別提醒，量子電腦不會全面取代傳統電腦。\n\n「就像火箭沒有取代腳踏車。我們能上太空，不代表每一趟路都得坐火箭。」\n\n主持人補了一句：並非每一份 Excel 試算表都需要科學突破。\n\n### 七、AI 與量子運算會互相加速\n\n主持人提到，依他的說法，Anthropic 不到一個月前才完成 IPO，估值規模達數兆美元。既然市場普遍相信 AI 將改變世界，量子運算又會扮演什麼角色？\n\nSeth 認為兩項技術具有高度互補性。\n\n### AI 加速量子電腦的開發\n\n量子位元極不穩定，必須進行大量調校、糾錯及讀出工作。\n\n過去，這些工作需要物理博士花上數個月才能完成。\n\nSeth 提到，目前已有量子公司利用 AI 改善這個流程，其中一家公司將原本需要數個月的工作，縮短至數週到一個月，甚至只需要一名技術員就能完成。\n\nAI 也能協助開發適用於量子電腦的軟體，降低程式開發的難度。\n\n這些進展都有助於加速量子技術的成熟。\n\n### 量子運算替 AI 創造新的訓練資料\n\nSeth 認為，當大型語言模型逐漸吸收現有資料後，能力仍會繼續改善，也能發現過去未被注意的關聯，但進步幅度可能逐漸受到資料限制。\n\n量子電腦則有機會從物理世界的底層開始模擬，產生大量過去無法取得的資料。\n\n主持人將這個概念整理為：量子電腦提供資料，大型語言模型負責推論與外推。\n\nSeth 同意這項描述。\n\n不過，主持人隨即提出質疑：這是否意味著 AI 無法做出真正的新發現，只能重新包裝既有知識？\n\nSeth 不認同這個結論。\n\n他以 OpenAI 近期公布的數學成果為例，認為 AI 已經展現真正的發現能力。它尤其擅長處理超出人腦負荷的資訊，找出不同研究之間原本未被注意的關聯。\n\n人類的許多發明，本來也是將既有知識重新組合。他以燈泡為例，指出當年有五個實驗室在相近的時間做出類似的發明。\n\n但 AI 最終仍然會受到資料的限制。它可以推論、提出假設，如果希望真正理解某個物理或生物過程，就需要具備模擬該過程的能力。\n\n在 Seth 看來，這正是量子運算的價值。\n\n他透露，各家前沿 AI 實驗室都曾主動找上他們，希望了解量子運算的發展、參與投資，以及這項技術未來能如何改善自己的模型。\n\n### 八、為什麼選擇量子運算，而不繼續做綜合型創投？\n\nFoundry Group 宣布不再繼續發展後，Seth 曾經考慮三條路。\n\n第一條是退休。\n\n他認真思考了幾個月，想像自己能不能找一些事情填滿時間，但很快就知道自己無法適應這種生活。\n\n第二條是加入其他創投公司。\n\n不少創投圈的朋友主動邀請他擔任合夥人，其中也有幾位他相當期待能夠一起工作的朋友。\n\n第三條是專注於量子運算。\n\n深入研究量子之後，他發現自己會在凌晨三點醒來，開始記錄腦中浮現的問題。他已經很久沒有對一件事產生這種程度的興趣。\n\n主持人形容他已經著迷了。\n\nSeth 承認，自己之所以如此投入，恰恰是因為量子運算太難理解。\n\n他用一張圓餅圖描述自己的知識範圍：\n\n「有一小片是我知道的，一大塊是我不知道的，然後大部分是我連自己不知道都不知道的。」\n\n主持人也分享自己的觀察。許多人談起量子運算時充滿自信，但深入追問後，才發現對方的理解可能比自己還淺。\n\nSeth 笑稱，現在只要看幾個小時的 YouTube，就有人覺得自己什麼都能講了。\n\n對他而言，還有如此龐大的未知領域可以探索，本身就足以讓他興奮。\n\n當他問自己接下來十五年想做什麼時，答案就是量子運算。\n\n與此同時，他仍然深度參與 Foundry Group 的後續管理。創投基金的收尾工作不可能一夕完成。\n\n他也依然熱愛創投，甚至認為現在的創投工作比過去任何時候都更有趣。\n\n### 九、從學術家庭走向創投\n\nSeth 在波士頓長大，父母都是學者。\n\n父親是物理博士，曾在 Harvard 教書；母親是教育博士，原本是一名九年級老師，後來在 Harvard 成立培訓校長與學校主管的機構。\n\n他從小就有機會接觸電腦。\n\nHarvard 當時有一台 VAX 電腦，他家裡則有一台可以撥接至伺服器的終端機，讓他玩遊戲及撰寫 BASIC 程式。\n\n父親後來因為學術界薪資不高，轉往科技產業發展，先後任職於 Wang 等公司，最後加入 Digital Equipment Corporation（DEC）。\n\nDEC 曾安排員工子女參加電腦課程，讓他們親手拆解與組裝 PDP-11 電腦。這種被視為個人電腦前身的機器，當時仍有整個機櫃那麼大。\n\n主持人提到，那是波士頓 Route 128 科技產業蓬勃發展的年代。直到 1990 年代，科技產業的中心究竟會落在矽谷或波士頓，仍然存在變數。\n\nSeth 補充，早期創投活動其實有許多發生在波士頓。Fairchild Semiconductor 經常被視為第一筆創投投資，但 DEC 在差不多的時間也取得了投資。\n\n主持人觀察到，許多成功創業者的父母都有學術背景。\n\nSeth 認為，學術家庭有一個特質，就是鼓勵孩子不斷質疑。他從小就習慣追問事情為什麼會以現在的方式運作，以及有沒有更好的解決方法。\n\n這也正是創業者與投資人的工作。\n\n主持人以 SpaceX 為例。當時火箭產業的基本預設是，火箭發射後就必須丟棄。\n\nElon Musk 將這種模式比喻為從舊金山搭飛機到紐約，抵達後就把飛機丟掉。\n\n持續追問產業中的基本預設，往往就是找到創新機會的起點。\n\n主持人也認為，創業者可能同時繼承了學術家庭追求卓越、質疑現狀的特質，又反叛了父母習慣討論卻缺乏實際行動的一面。\n\nSeth 同意兩種力量可能同時存在。\n\n一方面，他們繼承了好奇心，願意連續追問四五層的為什麼；另一方面，也可能想擺脫學術界終身職所提供的安全網，主動承擔真正的風險。\n\n### 十、Brad Feld 在他還沒有任何成績時，就選擇相信他\n\n主持人問 Seth，從 Brad Feld 身上學到了什麼？\n\n他的回答是，自己對創投的所有理解，幾乎都來自 Brad。\n\n除了家人以外，Brad 是他生命中最重要的人，因為 Brad 給了他一個機會。\n\n兩人原本都任職於 Softbank Venture Capital，後來公司更名為 Mobius Venture Capital。\n\nSeth 從初階職位做起，逐漸成為合夥人，但資歷淺到連基金募資文件上都沒有自己的名字。\n\n當 Mobius 準備募集下一支基金時，他已經有了家庭，也意識到自己繼續留在這個平台，很難獲得獨立發展的機會。\n\n他向 Brad 坦白，自己不打算繼續留下來。\n\nBrad 告訴他，自己也不看好 Mobius 的發展，也許兩人可以一起出來創業。\n\n後來，他們找來 Ryan 與 Jason，共同創立 Foundry Group。\n\n當時 Brad 已經非常有名，擁有長期的投資紀錄，Seth 則從 2001 年開始替 Brad 工作，到 2006 年討論創業時，仍然沒有多少可以拿出來的成績。\n\n但 Brad 堅持四人從第一天起就是對等的合夥人。\n\nSeth 回憶，募集第一支基金時，他幾乎幫不上任何忙。他當時 28 歲，看起來卻像 15 歲，甚至覺得自己是募資過程中的負擔。\n\nBrad 依然願意拿自己的名聲為這個決定背書。\n\n這份信任成為 Seth 人生的重要基礎。\n\n幾個月前，他問 Brad，如果兩人沒有共事這 25 年，自己還會不會成為今天這樣的人？\n\nBrad 回答：\n\n「你看，那些本來就都在你身上。」\n\nSeth 認為 Brad 的功勞比這更大。\n\n他相信自己後來取得的成就是靠努力換來的，但給他機會、讓這些特質得以發揮的人，正是 Brad。\n\n### 十一、Give First：幫助別人，不必記帳\n\nBrad Feld 長期倡導一個理念，叫作 Give First，意思是先給予。\n\n主持人認為這個詞聽起來像印在汽車保險桿上的俗氣標語，要求 Seth 給出更實際的解釋。\n\nSeth 的定義很簡單：在得到任何回報之前，先主動幫助別人，而且不要期待特定的回報。\n\n他將這種做法形容為不記帳。\n\n當別人向你求助時，不必先計算自己幫了對方，未來對方又能提供什麼好處。\n\n這套理念在美國科羅拉多州 Boulder 逐漸形成一種創業文化，Brad Feld、Techstars 的 David Cohen 等人都在實際踐行。\n\nBoulder 的創業生態系規模較小，參與者必須互相合作，才能創造成功的公司、吸引外部資金。\n\nRobert Rich 創辦了 New Tech meetup，Andrew Hyde 則在 Boulder 發起 Startup Weekend 與 Startup Week。Seth 估計，第一次活動大約在 2007 年。\n\nStartup Weekend 的概念，是讓一群人在週末帶著創業點子聚在一起，並在週末結束前做出產品。\n\n主持人開玩笑說，今天用 vibe coding 就能完成這件事。\n\nSeth 回答，大概二十分鐘。\n\n但當年確實有不少公司從這些活動中誕生，例如 Foundry 曾經投資的 Rover，後來上市並以數十億美元規模出場，再度成為私人企業。\n\n對 Seth 而言，Startup Weekend 更重要的價值在於建立社群。讓原本互不認識的人一起工作、彼此幫助。\n\n今天 Denver 由 Danny Newman 舉辦的 vibe coding 聚會，仍然延續著相似的精神。\n\n不過，最能體現 Give First 的例子，還是 Brad 本人。\n\nSeth 說，這些年來有上百個人曾經主動走到他面前，告訴他：\n\n「我跟你的合夥人 Brad 談了五分鐘，那改變了我的人生。」\n\n這些人並非透過 Seth 介紹，也不一定與 Brad 有商業往來。有些人只是寫了一封電子郵件給 Brad，或透過某種方式排進他的行事曆。\n\nBrad 願意花時間給予他們建議，即使未來可能再也不會見面。\n\n### 十二、為什麼 Brad 的五分鐘能改變別人的人生？\n\nSeth 認為 Brad 有兩項非常突出的能力。\n\n第一項是嚴格管理時間。\n\nBrad 對行事曆的管理極其嚴格，答應給別人五分鐘，就真的只有五分鐘。他處理電子郵件的速度也非常快。\n\n如今，Brad 大量使用 AI 工具，工作效率進一步提高，甚至還有餘力在一旁創辦其他公司。\n\n第二項能力更加難得：完全專注。\n\n跟 Brad 相處時，你會覺得自己是他當下唯一在意的事情。\n\n一般人在對話中容易分心，想到晚餐要吃什麼、手上還有哪些工作沒有完成。Brad 卻能暫時關掉所有雜念，把注意力集中在眼前的人身上。\n\n再加上他本身非常聰明，Seth 認為，與 Brad 相處五分鐘，可能抵得上與某些人相處一輩子。\n\nSeth 自己也持續研究如何改善專注力。他曾聘請生產力教練，近年則大量研究 AI 工具。\n\n但他提醒，工具只能解決部分問題。\n\n別人其實知道你有沒有專心聽，也能察覺你是不是正在想其他事情。\n\n他坦言自己有不少 ADHD 的特質，思緒容易發散，這或許也是他喜歡創投工作的原因之一。\n\n如何在與別人互動時保持專注，是他長期練習的能力。\n\n### 十三、行事曆上的空白，也有生產力\n\n主持人認為，高度專注會消耗大量精神。\n\n他的一位 Podcast 導師，每次錄製重要節目前，都會在飯店房間待上一整天，將精神留給接下來三小時的訪談。\n\n主持人自己錄完一兩集 Podcast 後，也經常感到徹底耗盡。\n\n他嘗試過聲音治療、感官剝奪艙、寫日記等方式幫助自己恢復，後來還發現，自己最好的點子幾乎都在週末出現。\n\n仔細分析後，他發現關鍵在於行事曆沒有安排任何事情。\n\n當大腦不再忙著應付下一項任務，才有足夠的空間從不同角度思考問題。\n\n於是，他開始刻意在平日的行事曆上保留空白時段。\n\n他以前聽 Naval Ravikant 說，有時會花一整天思考一件事，完全無法理解這種做法。如今才明白，深度思考需要讓大腦做好準備，也需要留給自己足夠的時間做出好的決定。\n\nSeth 想起自己曾在 Brad Feld 與 David Cohen 合著的《Do More Faster》中撰寫一個章節，談的正是這件事。\n\n散步、騎車之所以有價值，是因為大腦會在沒有刻意思考的情況下，繼續處理先前遇到的問題。\n\n有時候，三天前想不通的事情，會在散步或騎車途中突然找到答案。\n\nSeth 也會透過簡短的呼吸練習恢復專注力。他不習慣每天進行半小時的冥想，通常只花一到五分鐘；如果工作中感到混亂，一分鐘的方形呼吸法就能幫助他整理思緒。\n\nFoundry 的團隊會議也經常以五分鐘冥想開始。\n\n他提到，有研究認為團隊共同進行呼吸練習，有助於提高彼此的同步程度。對 Foundry 而言，這也能讓大家更專注於接下來的討論。\n\n### 十四、給年輕時的自己：少做一點\n\n訪談最後，主持人問 Seth：\n\n如果能夠回到 2007 年，在創辦 Foundry Group 之前給自己一句永不過時的建議，會說什麼？\n\n「少做一點。」\n\n剛進入創投產業時，Seth 認為自己必須無所不在。\n\n永遠有下一場活動、下一家值得研究的公司、下一個需要認識的人。\n\n他花費大量時間搭飛機、參加活動、建立人脈。\n\n由於當時在矽谷沒有太多人脈，他選擇前往尚未成為創投重鎮的紐約，希望在那裡建立自己的名聲。\n\n結果，他一年從科羅拉多飛往紐約約 13 到 15 趟，平均每個月超過一次。\n\n回頭看，他認為自己做得太多了，也為此付出了家庭與心理健康上的代價。\n\n經過二十多年的創投工作，他逐漸發現，創投真正能為企業做的事情其實相當有限：\n\n- 決定是否投資一家公司。\n- 聘用或撤換執行長。\n- 在適當的時機協助公司出場。\n\n當然，創投也可以提供經營策略、市場拓展等方面的建議，這些工作有時確實能產生影響。\n\n但投資人必須清楚自己的角色，知道什麼時候應該介入，什麼時候應該退開。\n\n「我們的工作不是經營公司，更不是去微管理經營團隊。是在幫得上的地方幫忙，大部分時候別擋路。」\n\n他依然認為努力工作很重要，也沒有否定參加產業活動的價值。\n\n只是，如果能重新開始，他會更謹慎地選擇值得投入時間的事情，把精力放在尋找優秀的公司，以及真正能夠幫助創業者的工作上。\n\n少做一點，專注在重要的事情上。\n\n這是 Seth Levine 做了二十多年創投後，最想留給年輕時自己的建議。\n\n本文根據 YouTube 訪談內容整理，文中技術判斷、預測及投資觀點均為受訪者或主持人的說法，僅供參考。",
       "insights": [],
       "content_mode": "full_text_import",
-      "source_id": "Byh9kJtxXg"
+      "source_id": "SJzDaM9x7x"
     },
     "backfill::a16z::p_nasas_artemis_ii_mission": {
       "title": "NASA’s Artemis II Mission / NASA 阿提米絲 2 號任務：重返月球的關鍵里程碑與太空產業新局",
@@ -605,46 +537,22 @@
   "deep_analysis_force_regenerated_at": "2026-05-04T18:47:10",
   "deep_analysis_updates": [
     {
-      "source": "Stratechery",
-      "title": "Apple, Apps, and AI / Apple、App 模式與 AI 代理的衝突",
-      "article_date": "2026-12-11",
-      "url": "https://stratechery.com/2026/apple-apps-and-ai/?access_token=eyJhbGciOiJFUzI1NiIsImtpZCI6IkxzanFRcEhoMUJUdmU0djJQUUVuejIiLCJ0eXAiOiJKV1QifQ.eyJhdWQiOiJzdHJhdGVjaGVyeS5wYXNzcG9ydC5vbmxpbmUiLCJhenAiOiJIS0xjUzREd1Nod1AyWURLYmZQV00xIiwiZW50Ijp7InVyaSI6WyJodHRwczovL3N0cmF0ZWNoZXJ5LmNvbS8yMDI2L2FwcGxlLWFwcHMtYW5kLWFpLyJdfSwiZXhwIjoxNzk5NjI2MDc4LCJpYXQiOjE3OTcwMzQwNzgsImlzcyI6Imh0dHBzOi8vYXBwLnBhc3Nwb3J0Lm9ubGluZS9vYXV0aCIsInNjb3BlIjoiZmVlZDpyZWFkIGFydGljbGU6cmVhZCBhc3NldDpyZWFkIGNhdGVnb3J5OnJlYWQgZW50aXRsZW1lbnRzIHBvZGNhc3QgcnNzIiwic3ViIjoiMDE5YTFlYzktMDcxYS03ZWYzLWEwMzctYTAxOThlZjlhOWE0IiwidXNlIjoiYWNjZXNzIn0.pfiWUSYc0OS_MKHcA0xpbgYSCxNdibvZXHdIjSbSO-KCzTFYbuwB4AnC-BIVg428YzXdkD0CmiKXx5J44e2SxQ"
-    },
-    {
-      "source": "Culpium",
-      "title": "AI Compute Capacity Expansion Fell Off a Cliff, CASCI Shows / AI 算力擴產動能失速，供應鏈數據顯示產業進入放緩期",
-      "article_date": "2026-12-11",
-      "url": "https://www.culpium.com/p/ai-compute-capacity-expansion-fell"
-    },
-    {
-      "source": "BigTechnology",
-      "title": "AI 投資報酬率指南：從盲目跟風轉向精準回報的 2026 實戰觀察 / The Big Technology Guide To: AI ROI",
-      "article_date": "2026-12-11",
-      "url": "https://www.bigtechnology.com/p/the-big-technology-guide-to-ai-roi"
-    },
-    {
-      "source": "a16z",
-      "title": "a16z 每週圖表：AI Agent 正靠「快取」撐起獲取規模 / Charts of the Week: Agents Take Cache",
-      "article_date": "2026-12-11",
-      "url": "https://www.a16z.news/p/charts-of-the-week-agents-take-cache"
+      "source": "SemiAnalysis",
+      "title": "Is the US Running Out of People to Build Datacenters? / 美國蓋資料中心的人力快不夠了嗎？",
+      "article_date": "2026-12-12",
+      "url": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to"
     },
     {
       "source": "Lenny's Newsletter",
-      "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind. / 我曾討厭 GPT-6.2，但 GPT-6.3 Astra 讓我改觀了",
-      "article_date": "2026-12-11",
-      "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed"
+      "title": "🧠 社群智慧：晉升總監後的溺水感應對、B2B 研究受訪者招募與裁員後的 LinkedIn 經營策略",
+      "article_date": "2026-12-12",
+      "url": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater"
     },
     {
       "source": "HackMD：停損王SLKing",
-      "title": "政變那幾天還能用的電子郵件，起點是一群程式設計師拼出來的蘇聯 UNIX",
-      "article_date": "2026-12-11",
-      "url": "https://hackmd.io/Byh9kJtxXg"
-    },
-    {
-      "source": "馬斯克帝國觀察",
-      "title": "【馬斯克帝國週報】#125 歐洲 FSD 要通過了？ + 資料中心融資不到錢了",
-      "article_date": "2026-12-11",
-      "url": "https://muskempire0628.substack.com/p/125-fsd-20261211"
+      "title": "做了二十多年創投，他把下一個十五年押在量子上",
+      "article_date": "2026-12-12",
+      "url": "https://hackmd.io/SJzDaM9x7x"
     }
   ]
 }
