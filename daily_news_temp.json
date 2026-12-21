@@ -1,23 +1,38 @@
 {
-  "fetch_date": "2026-12-20",
+  "fetch_date": "2026-12-21",
   "techmeme": [
     {
-      "title_en": "Anthropic says it will block LLM pretraining research starting with its next Opus model and expects it to be “unpopular” but “the right thing to do for safety”",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "summary_en": "We're expanding safeguards on the use of Claude for AI research. Starting with our next Opus model …",
-      "source": "Anthropic",
-      "media_source": "Anthropic",
+      "title_en": "The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday",
+      "url": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html",
+      "summary_en": "The US Senate early Sunday voted through a package of export control bills in a fast-track process, sending the legislation …",
+      "source": "Yahoo Finance",
+      "media_source": "Yahoo Finance",
       "techmeme_source": "homepage_main_column",
       "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261218/i46.jpg",
+      "thumbnail_url": "https://www.techmeme.com/261220/i14.jpg",
+      "thumbnail_source": "techmeme_rss_thumbnail",
+      "thumbnail_credit": "Techmeme",
+      "thumbnail_alt": "The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday",
+      "image_url": "https://s.yimg.com/lo/mysterio/api/84f1c686bb0f4a9be55781707442d6c5282a43a676ae35085e7495c76e0d10b9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2F76ace88c-2cbc-4f47-bf50-f957aa33f42f_39d2a952e68f86891e22833f9fc83d857363b6c00ab14413677cdb0f3f432321.jpg",
+      "image_source": "article_meta_fallback",
+      "image_alt": "The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday",
+      "title_zh": "美國參議院通過《AI OVERWATCH》、《MATCH》及《晶片安全法》等晶片出口管制法案；眾議院預計週一投票",
+      "summary_zh": "美國參議院於週日凌晨透過快速程序通過了一系列出口管制法案，將該法案送往眾議院……"
+    },
+    {
+      "title_en": "Backlash to Anthropic's LLM pretraining research block, which exempts its own models: critics say it stifles competition, makes the world less safe, and more",
+      "url": "https://tej.as/blog/who-controls-ai",
+      "summary_en": "On 18 December 2026, Anthropic announced that its next Claude Opus model will block work on how large language models (LLMs) …",
+      "source": "Tejas's Blog",
+      "media_source": "Tejas's Blog",
+      "techmeme_source": "homepage_main_column",
+      "techmeme_cluster_role": "main",
+      "thumbnail_url": "https://www.techmeme.com/261220/i18.jpg",
       "thumbnail_source": "techmeme_story_block",
       "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "Anthropic says it will block LLM pretraining research starting with its next Opus model and expects it to be “unpopular” but “the right thing to do for safety”",
-      "image_url": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
-      "image_source": "article_meta_fallback",
-      "image_alt": "Anthropic says it will block LLM pretraining research starting with its next Opus model and expects it to be “unpopular” but “the right thing to do for safety”",
-      "title_zh": "Anthropic 表示將從下一代 Opus 模型開始禁止 LLM 預訓練研究，並預期此舉雖「不受歡迎」，卻是「為了安全的正確選擇」",
-      "summary_zh": "我們正在擴大對 Claude 用於 AI 研究的保護措施。從我們的下一代 Opus 模型開始..."
+      "thumbnail_alt": "Backlash to Anthropic's LLM pretraining research block, which exempts its own models: critics say it stifles competition, makes the world less safe, and more",
+      "title_zh": "Anthropic 限制其 LLM 用於預訓練研究引發反彈：批評者稱此舉扼殺競爭並降低安全性",
+      "summary_zh": "Anthropic 於 2026 年 12 月 18 日宣布，其下一代 Claude Opus 模型將禁止用於大型語言模型（LLM）的預訓練研究……"
     },
     {
       "title_en": "Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is",
@@ -31,217 +46,216 @@
       "thumbnail_source": "techmeme_story_block",
       "thumbnail_credit": "Techmeme",
       "thumbnail_alt": "Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is",
-      "title_zh": "Anthropic 禁止 Claude 用於 LLM 預訓練研究的計畫，預設了 AI 知識具社會風險，且 AI 已接近其最終發展階段",
-      "summary_zh": "昨天，Anthropic 共同創辦人兼負責擴張長（Responsible Scaling Officer）Sam McCandlish 發布更新，詳細說明了他們對 AI 研究保護措施的擴展。"
+      "title_zh": "Anthropic 計劃禁止 Claude 用於 LLM 預訓練研究，預設 AI 知識為社會風險且 AI 已接近終局",
+      "summary_zh": "昨天，Anthropic 共同創辦人兼負責任擴展負責人 Sam McCandlish 發布更新，詳細說明了他們在 AI 研究方面的安全防範措施。"
     },
     {
-      "title_en": "Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain",
-      "url": "https://thenewstack.io/anthropic-rattle-verified-language/",
-      "summary_en": "Anthropic has released Rattle, a Rust-like programming language that incorporates formal verification into the build process …",
+      "title_en": "Anthropic-owned open-source JavaScript runtime Bun ships v1.5 with an ahead-of-time compiler that it says cut Claude Code's memory and CPU use by 40% each",
+      "url": "https://thenewstack.io/bun-javascript-aot-compiler/",
+      "summary_en": "We knew it was likely coming, but Bun, the JavaScript runtime acquired by Anthropic last year, has shipped the compiler …",
       "source": "The New Stack",
       "media_source": "The New Stack",
       "techmeme_source": "homepage_main_column",
       "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261219/i13.jpg",
+      "thumbnail_url": "https://www.techmeme.com/261220/i16.jpg",
       "thumbnail_source": "techmeme_story_block",
       "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain",
-      "title_zh": "Anthropic 發布 Rattle：一種類似 Rust 的語言，內建專為 AI 撰寫代碼設計的形式驗證（Formal Verification），目前為未經審計且不持續維護的研究預覽版",
-      "summary_zh": "Anthropic 發布了 Rattle，這是一種將形式驗證納入構建過程的類 Rust 程式語言..."
+      "thumbnail_alt": "Anthropic-owned open-source JavaScript runtime Bun ships v1.5 with an ahead-of-time compiler that it says cut Claude Code's memory and CPU use by 40% each",
+      "title_zh": "Anthropic 旗下的開源 JavaScript 執行環境 Bun 發布 v1.5：搭載 AOT 編譯器，使 Claude Code 資源消耗降低 40%",
+      "summary_zh": "去年被 Anthropic 收購的 JavaScript 執行環境 Bun 正式發布了編譯器，預期能大幅提升效能並降低 CPU 與記憶體使用率……"
     },
     {
-      "title_en": "Amazon's AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027",
-      "url": "https://www.wsj.com/tech/amazon-smart-glasses-delivery-packages-christmas-748b00e1?st=3edgtr&reflink=desktopwebshare_permalink",
-      "summary_en": "They snap doorstep photos, help drivers navigate and warn of nearby dogs, all to shave seconds off deliveries during the holiday rush",
-      "source": "Wall Street Journal",
-      "media_source": "Wall Street Journal",
-      "techmeme_source": "homepage_main_column",
-      "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261219/i14.jpg",
-      "thumbnail_source": "techmeme_story_block",
-      "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "Amazon's AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027",
-      "title_zh": "Amazon 的 AI 智慧眼鏡協助物流司機減少導航錯誤並避開兇猛寵物；2026 年已部署超過 5,000 副，預計 2027 年將超過 20,000 副",
-      "summary_zh": "這些眼鏡能拍攝門口照片、協助導航並對附近的狗發出警告，旨在節日配送高峰期間縮短每筆訂單的配送時間。"
-    },
-    {
-      "title_en": "Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft",
-      "url": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html?unlocked_article_code=1.ZFE.kJH1.BmbvHsGkeM42&smid=url-share",
-      "summary_en": "In a recent meeting with air traffic leaders, a senior F.A.A. official described an initiative to use human controllers only by …",
-      "source": "New York Times",
-      "media_source": "New York Times",
-      "techmeme_source": "homepage_main_column",
-      "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261218/i48.jpg",
-      "thumbnail_source": "techmeme_story_block",
-      "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft",
-      "title_zh": "消息來源：FAA 官員推動 AI 接管部分空中交通管制職責；一名官員在 11 月的會議上表示 FAA 計畫讓 AI 指導高空飛機",
-      "summary_zh": "在最近與空中交通領導層的會議中，一位 FAA 高層官員描述了一項旨在將人力管制員的使用縮減至..."
-    },
-    {
-      "title_en": "A profile of CoreWeave, which pays ~$850M in quarterly interest, lost $709M in Q3, and plans to spend up to $39B this fiscal year, 3x its expected revenue",
-      "url": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html?unlocked_article_code=1.ZFE.LwMm.x94OvLSedHTu&smid=url-share",
-      "summary_en": "A few hours after he officially became a billionaire, Brian Venturo, visibly perspiring, rose to address a packed crowd in the penthouse lounge atop Manhattan's Standard Hotel.",
-      "source": "New York Times",
-      "media_source": "New York Times",
-      "techmeme_source": "homepage_main_column",
-      "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261219/i8.jpg",
-      "thumbnail_source": "techmeme_story_block",
-      "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "A profile of CoreWeave, which pays ~$850M in quarterly interest, lost $709M in Q3, and plans to spend up to $39B this fiscal year, 3x its expected revenue",
-      "title_zh": "CoreWeave 深度剖析：季度利息支出約 8.5 億美元，Q3 虧損 7.09 億美元，本財年計畫支出高達 390 億美元，為預期營收的 3 倍",
-      "summary_zh": "在正式成為億萬富翁幾小時後，汗流浹背的 Brian Venturo 在曼哈頓 Standard 酒店頂層閣樓酒廊向滿座的聽眾發表講話。"
-    },
-    {
-      "title_en": "A look at Shenzhen's AI-powered wastewater plant, which treats 100K tons of sewage daily with just seven on-site staff, as similar plants roll out across China",
-      "url": "https://www.ft.com/content/4f040c0a-2a59-4518-9dad-fa556d015471",
-      "summary_en": "Fully automated underground wastewater plant highlights the country's advances in water technology",
-      "source": "Financial Times",
-      "media_source": "Financial Times",
-      "techmeme_source": "homepage_main_column",
-      "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261219/i15.jpg",
-      "thumbnail_source": "techmeme_story_block",
-      "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "A look at Shenzhen's AI-powered wastewater plant, which treats 100K tons of sewage daily with just seven on-site staff, as similar plants roll out across China",
-      "title_zh": "直擊深圳 AI 污水處理廠：每日處理 10 萬噸污水僅需 7 名現場員工，同類工廠正於中國各地推廣",
-      "summary_zh": "全自動化的地下污水處理廠凸顯了該國在水務技術方面的進步。"
-    },
-    {
-      "title_en": "Q&A with Axa CEO Thomas Buberl on AI's impact on his insurance company and the insurance industry, why using Chinese models may become “unavoidable”, and more",
-      "url": "https://www.ft.com/content/c95a7bdb-4f0d-4bc4-a3bb-4d0b9cf41b2e",
-      "summary_en": "Thomas Buberl signals openness to Chinese models and argues the technology could increase rather than reduce demand for workers",
-      "source": "Financial Times",
-      "media_source": "Financial Times",
-      "techmeme_source": "homepage_main_column",
-      "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261219/i11.jpg",
-      "thumbnail_source": "techmeme_story_block",
-      "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "Q&A with Axa CEO Thomas Buberl on AI's impact on his insurance company and the insurance industry, why using Chinese models may become “unavoidable”, and more",
-      "title_zh": "安盛（Axa）執行長 Thomas Buberl 專訪：談 AI 對保險業的衝擊、為何使用中國模型可能變得「不可避免」等議題",
-      "summary_zh": "Thomas Buberl 對使用中國模型表示開放態度，並主張這項技術可能會增加而非減少對勞工的需求。"
-    },
-    {
-      "title_en": "Indeed: US and UK software jobs mentioning agentic AI rose from ~5% in January to ~12.5% in November; such roles often offer higher salaries across industries",
-      "url": "https://www.ft.com/content/c8957bce-8be5-4fad-8567-1c4384f098da",
-      "summary_en": "Coders capable of using AI agents can command much higher salaries, according to recruitment data",
-      "source": "Financial Times",
-      "media_source": "Financial Times",
-      "techmeme_source": "homepage_main_column",
-      "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261219/i7.jpg",
-      "thumbnail_source": "techmeme_story_block",
-      "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "Indeed: US and UK software jobs mentioning agentic AI rose from ~5% in January to ~12.5% in November; such roles often offer higher salaries across industries",
-      "title_zh": "Indeed 報告：美英軟體職缺提及「代理型 AI」（Agentic AI）的比例從 1 月的 5% 升至 11 月的 12.5%；各產業此類職位通常薪資更高",
-      "summary_zh": "根據招聘數據顯示，具備使用 AI Agent 能力的工程師可以獲得更高的薪水。"
-    },
-    {
-      "title_en": "PE firm Haveli Investments agrees to acquire and take private Montreal-based Tecsys, which sells healthcare and distribution supply chain software, for ~$621M",
-      "url": "https://betakit.com/tsx-listed-supply-chain-software-firm-tecsys-to-go-private-in-897-million-deal/",
-      "summary_en": "After nearly 30 years as a public company, Montréal technology business Tecsys has struck an $897-million CAD deal …",
-      "source": "BetaKit",
-      "media_source": "BetaKit",
-      "techmeme_source": "homepage_main_column",
-      "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261219/i6.jpg",
-      "thumbnail_source": "techmeme_story_block",
-      "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "PE firm Haveli Investments agrees to acquire and take private Montreal-based Tecsys, which sells healthcare and distribution supply chain software, for ~$621M",
-      "title_zh": "私募股權基金 Haveli Investments 同意以約 6.21 億美元收購蒙特婁供應鏈軟體商 Tecsys 並將其私有化",
-      "summary_zh": "在掛牌上市近 30 年後，蒙特婁科技公司 Tecsys 達成了一項價值 8.97 億加幣的交易..."
-    },
-    {
-      "title_en": "Crypto theft hit a record $10B in 2026, up from $4.34B in 2025, across 350+ incidents, up ~3x YoY; North Korea-linked attackers are suspected of stealing ~$8B",
-      "url": "https://www.chainalysis.com/blog/2027-crypto-crime-report-stolen-funds/",
-      "summary_en": "Summary — Crypto theft hit a record $10 billion in 2026. Losses more than doubled year over year, fueled by major attacks, including the record-breaking Binance hack.",
-      "source": "Chainalysis",
-      "media_source": "Chainalysis",
-      "techmeme_source": "homepage_main_column",
-      "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261219/i10.jpg",
-      "thumbnail_source": "techmeme_story_block",
-      "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "Crypto theft hit a record $10B in 2026, up from $4.34B in 2025, across 350+ incidents, up ~3x YoY; North Korea-linked attackers are suspected of stealing ~$8B",
-      "title_zh": "2026 年加密貨幣盜竊案金額創下 100 億美元紀錄，較 2025 年的 43.4 億美元大幅增長，涉及逾 350 起事件；北韓駭客疑竊取約 80 億美元",
-      "summary_zh": "2026 年加密貨幣盜竊金額達 100 億美元創歷史新高。受重大攻擊（包括破紀錄的 Binance 駭客事件）推動，損失較去年翻倍。"
-    },
-    {
-      "title_en": "Sources: Anthropic staff have discussed whether sentient AI might one day be entitled to moral rights; Anthropic says the discussions were speculative in nature",
-      "url": "https://www.ft.com/content/162b3a6b-db18-4194-8e7f-29e41be50ebd",
-      "summary_en": "Staff have discussed whether sentient AI might one day be entitled to moral rights and welfare considerations.",
-      "source": "Financial Times",
-      "media_source": "Financial Times",
-      "techmeme_source": "homepage_main_column",
-      "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261219/i5.jpg",
-      "thumbnail_source": "techmeme_story_block",
-      "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "Sources: Anthropic staff have discussed whether sentient AI might one day be entitled to moral rights; Anthropic says the discussions were speculative in nature",
-      "title_zh": "消息人士：Anthropic 員工曾討論具自我意識的 AI 未來是否應享有道德權利；Anthropic 表示該討論純屬臆測性質",
-      "summary_zh": "員工討論了具備自我意識的 AI 未來是否應享有道德權利與福利保障。"
-    },
-    {
-      "title_en": "A look at Micron's planned $100B megafab near Syracuse, NY, which aims to employ 9,000 people and is broadly popular locally despite national anti-AI sentiment",
-      "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
-      "summary_en": "An abandoned Nestlé factory in upstate New York, roughly 90 miles south of the Canadian border by car …",
-      "source": "CNBC",
-      "media_source": "CNBC",
-      "techmeme_source": "homepage_main_column",
-      "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261219/i9.jpg",
-      "thumbnail_source": "techmeme_story_block",
-      "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "A look at Micron's planned $100B megafab near Syracuse, NY, which aims to employ 9,000 people and is broadly popular locally despite national anti-AI sentiment",
-      "title_zh": "聚焦美光（Micron）於紐約州雪城計畫投資千億美元的超級晶圓廠：預計雇用 9,000 人，儘管全美反 AI 情緒高漲，但在當地廣受歡迎",
-      "summary_zh": "位於紐約州北部、距離加拿大邊境約 90 英里車程的一座廢棄雀巢工廠..."
-    },
-    {
-      "title_en": "Research: AI-related stocks make up 34% of the average US retail investor's portfolio, raising fears an AI slowdown could hurt consumers and the wider economy",
-      "url": "https://www.ft.com/content/c089cba1-d02f-4198-b13a-80534995808b",
-      "summary_en": "Concentration of holdings adds to fears that slowdown in the sector could hit American consumers and the wider economy",
-      "source": "Financial Times",
-      "media_source": "Financial Times",
-      "techmeme_source": "homepage_main_column",
-      "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261219/i3.jpg",
-      "thumbnail_source": "techmeme_story_block",
-      "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "Research: AI-related stocks make up 34% of the average US retail investor's portfolio, raising fears an AI slowdown could hurt consumers and the wider economy",
-      "title_zh": "研究顯示：AI 相關股票佔美國散戶平均投資組合的 34%，引發 AI 降溫可能損害消費者及整體經濟的擔憂",
-      "summary_zh": "持股過度集中加劇了人們的恐懼，即該產業的放緩可能會衝擊美國消費者及更廣泛的經濟體系。"
-    },
-    {
-      "title_en": "Some CEOs are hiring negotiators and printing crucial records on paper amid rising hacks; CrowdStrike says AI-assisted hacks surged 91x from July to November",
-      "url": "https://www.wsj.com/tech/cybersecurity/cyberattacks-are-suddenly-everywhereand-ceos-are-freaking-out-7e3dd131?st=oiByEH&reflink=desktopwebshare_permalink",
-      "summary_en": "Executives are hiring negotiators and printing crucial records on paper amid increasing hacks — The CEOs are spooked.",
-      "source": "Wall Street Journal",
-      "media_source": "Wall Street Journal",
-      "techmeme_source": "homepage_main_column",
-      "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261219/i2.jpg",
-      "thumbnail_source": "techmeme_story_block",
-      "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "Some CEOs are hiring negotiators and printing crucial records on paper amid rising hacks; CrowdStrike says AI-assisted hacks surged 91x from July to November",
-      "title_zh": "面對駭客攻擊激增，部分執行長開始聘請談判專家並將重要紀錄列印成紙本；CrowdStrike 表示 AI 輔助駭客攻擊在 7 月至 11 月間增長 91 倍",
-      "summary_zh": "在駭客攻擊日益增加的情況下，高階主管們正聘請談判專家並將重要紀錄列印在紙上——這些執行長們感到非常不安。"
-    },
-    {
-      "title_en": "World's biggest insurance broker Marsh received 141 US cyber insurance claims last week, 10x+ its 2025 weekly average of 13, amid a surge in AI-driven attacks",
-      "url": "https://www.ft.com/content/8989a867-f6e7-4f23-bc87-8c1588f3ee94",
+      "title_en": "Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain",
+      "url": "https://thenewstack.io/anthropic-rattle-verified-language/",
       "summary_en": "",
-      "source": "Financial Times",
-      "media_source": "Financial Times",
+      "source": "The New Stack",
+      "media_source": "The New Stack",
       "techmeme_source": "homepage_main_column",
       "techmeme_cluster_role": "related",
-      "title_zh": "全球最大保險經紀商達信（Marsh）上週收到 141 起美國網路保險理賠申請，是 2025 年週平均值（13 起）的 10 倍以上，主因 AI 驅動的攻擊激增",
-      "summary_zh": ""
+      "title_zh": "Anthropic 推出 Rattle：具備內建正式驗證功能的類 Rust 語言，旨在確保 AI 編寫程式碼的安全性",
+      "summary_zh": "Anthropic 發布了 Rattle，這是一個作為研究預覽版的類 Rust 語言，具有針對 AI 生成程式碼的內建正式驗證功能，但官方表示不會對其進行維護。"
+    },
+    {
+      "title_en": "AI's “new physics of cyber” favors attackers; frontier labs should put more effort into defenses than exploits, and defenders need early, at-cost model access",
+      "url": "https://snscratchpad.com/posts/the-asymmetry-of-fire/",
+      "summary_en": "Jamie Dimon recently compared paying frontier AI labs for cyber defense to “buying a fire extinguisher from the arsonists.”",
+      "source": "sn scratchpad",
+      "media_source": "sn scratchpad",
+      "techmeme_source": "homepage_main_column",
+      "techmeme_cluster_role": "main",
+      "title_zh": "AI 的「網路安全新物理學」有利於攻擊者；專家呼籲前瞻實驗室應更專注於防禦而非攻擊工具",
+      "summary_zh": "Jamie Dimon 最近將向 AI 前瞻實驗室支付網路防禦費用的行為，比喻為「向縱火犯購買滅火器」。"
+    },
+    {
+      "title_en": "Policy experts say governments in Europe, whose AI sector is modest in scale, should begin studying ways to replace labor tax revenue if more jobs are automated",
+      "url": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?accessToken=zwAAAaKTWuR5kc974-P5QBVK39Oy4vtRMIHkuA.MEUCIHLDMyczT9Etnx8niE45wevH5pntRku7oHw9MB1cSHA1AiEA9FuRoSqvdUJVUukiEjVbAUmF9scjvhyESETln8kM4tc&sharetype=gift&token=aa4f5591-b068-4573-808c-a487b3d58aab",
+      "summary_en": "Governments must ‘urgently’ game-plan how they would replace income from labour if more jobs are automated, experts warn",
+      "source": "Financial Times",
+      "media_source": "Financial Times",
+      "techmeme_source": "homepage_main_column",
+      "techmeme_cluster_role": "main",
+      "thumbnail_url": "https://www.techmeme.com/261220/i11.jpg",
+      "thumbnail_source": "techmeme_story_block",
+      "thumbnail_credit": "Techmeme",
+      "thumbnail_alt": "Policy experts say governments in Europe, whose AI sector is modest in scale, should begin studying ways to replace labor tax revenue if more jobs are automated",
+      "title_zh": "政策專家建議歐洲政府應研議取代勞務稅收的方法，以應對自動化導致的失業問題",
+      "summary_zh": "專家警告，隨著更多工作被自動化取代，各國政府必須「緊急」擬定計畫，思考如何填補原本來自勞動力的收入缺口。"
+    },
+    {
+      "title_en": "Quest Diagnostics says a breach found in October exposed ~2.45M people's data, which may include SSNs, diagnosis codes, lab test results, and insurance IDs",
+      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+      "summary_en": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal …",
+      "source": "BleepingComputer",
+      "media_source": "BleepingComputer",
+      "techmeme_source": "homepage_main_column",
+      "techmeme_cluster_role": "main",
+      "thumbnail_url": "https://www.techmeme.com/261220/i12.jpg",
+      "thumbnail_source": "techmeme_story_block",
+      "thumbnail_credit": "Techmeme",
+      "thumbnail_alt": "Quest Diagnostics says a breach found in October exposed ~2.45M people's data, which may include SSNs, diagnosis codes, lab test results, and insurance IDs",
+      "title_zh": "Quest Diagnostics 披露 10 月發生的數據外洩事件影響約 245 萬人，包含社會安全號碼及檢驗結果",
+      "summary_zh": "臨床實驗室巨頭 Quest Diagnostics 證實，10 月披露的數據外洩事件暴露了個人資訊、診斷代碼、實驗室測試結果及保險 ID。"
+    },
+    {
+      "title_en": "Analysis: China's Inner Mongolia has ~34GW of committed data center capacity but only ~4GW delivered, as tight grid connections and land quotas slow buildouts",
+      "url": "https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias",
+      "summary_en": "Everlyn Tan, Xiaopeng Laoban, Jeremie Eliahou Ontiveros, and Dylan Patel — In our last report, we took readers inside Envision's 800MW campus …",
+      "source": "SemiAnalysis",
+      "media_source": "SemiAnalysis",
+      "techmeme_source": "homepage_main_column",
+      "techmeme_cluster_role": "main",
+      "thumbnail_url": "https://www.techmeme.com/261220/i17.jpg",
+      "thumbnail_source": "techmeme_story_block",
+      "thumbnail_credit": "Techmeme",
+      "thumbnail_alt": "Analysis: China's Inner Mongolia has ~34GW of committed data center capacity but only ~4GW delivered, as tight grid connections and land quotas slow buildouts",
+      "title_zh": "分析：中國內蒙古雖有 34GW 簽約資料中心產能，但受限於電網與土地配額，僅交付 4GW",
+      "summary_zh": "分析指出，儘管內蒙古擁有龐大的規劃產能，但緊繃的電網連接和土地配額限制了實際的建設進度。"
+    },
+    {
+      "title_en": "Sources: lenders now demand three vs. five years on OpenAI's chip-backed debt, as Broadcom backstops Jalapeño and neoclouds may need Nvidia to back OpenAI deals",
+      "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f",
+      "summary_en": "ChatGPT maker is being offered stricter terms because of ballooning losses and spending",
+      "source": "Financial Times",
+      "media_source": "Financial Times",
+      "techmeme_source": "homepage_main_column",
+      "techmeme_cluster_role": "main",
+      "thumbnail_url": "https://www.techmeme.com/261220/i13.jpg",
+      "thumbnail_source": "techmeme_story_block",
+      "thumbnail_credit": "Techmeme",
+      "thumbnail_alt": "Sources: lenders now demand three vs. five years on OpenAI's chip-backed debt, as Broadcom backstops Jalapeño and neoclouds may need Nvidia to back OpenAI deals",
+      "title_zh": "消息人士：貸款機構縮短 OpenAI 晶片抵押債務期限，Broadcom 為 Jalapeño 提供擔保",
+      "summary_zh": "由於虧損和支出持續攀升，ChatGPT 開發商 OpenAI 正面臨更嚴格的融資條款，貸款機構將債務期限從五年縮短至三年。"
+    },
+    {
+      "title_en": "Jellyfish: Grok's usage share in Grok Build, formerly Cursor, where it became the default, fell from ~39% in August to ~19% in November as users chose Claude",
+      "url": "https://www.theinformation.com/articles/spacex-struggles-keep-users-locked-grok-ai-coding-tool",
+      "summary_en": "After SpaceX announced its purchase of Cursor for $60 billion in June, the startup began frequently switching to SpaceX's AI model …",
+      "source": "The Information",
+      "media_source": "The Information",
+      "techmeme_source": "homepage_main_column",
+      "techmeme_cluster_role": "main",
+      "thumbnail_url": "https://www.techmeme.com/261220/i15.jpg",
+      "thumbnail_source": "techmeme_story_block",
+      "thumbnail_credit": "Techmeme",
+      "thumbnail_alt": "Jellyfish: Grok's usage share in Grok Build, formerly Cursor, where it became the default, fell from ~39% in August to ~19% in November as users chose Claude",
+      "title_zh": "Jellyfish 數據：Grok 在 Grok Build（原 Cursor）的使用率從 8 月的 39% 降至 11 月的 19%",
+      "summary_zh": "在 SpaceX 宣布收購 Cursor 後，雖然該新創公司開始頻繁切換至 SpaceX 的 AI 模型，但用戶最終仍傾向選擇 Claude。"
+    },
+    {
+      "title_en": "How Artex, which Chinese security researcher Puhua Li built to help companies spot network flaws, became hackers' favorite AI tool before he could take it down",
+      "url": "https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc",
+      "summary_en": "A researcher known online as Autumn-27 built the tool called Artex to help companies spot network flaws",
+      "source": "Wall Street Journal",
+      "media_source": "Wall Street Journal",
+      "techmeme_source": "homepage_main_column",
+      "techmeme_cluster_role": "main",
+      "thumbnail_url": "https://www.techmeme.com/261220/i20.jpg",
+      "thumbnail_source": "techmeme_story_block",
+      "thumbnail_credit": "Techmeme",
+      "thumbnail_alt": "How Artex, which Chinese security researcher Puhua Li built to help companies spot network flaws, became hackers' favorite AI tool before he could take it down",
+      "title_zh": "中國安全研究員李普華開發的網路漏洞掃描工具 Artex，竟在下架前成為駭客最愛的 AI 工具",
+      "summary_zh": "一名網名為 Autumn-27 的研究員開發了名為 Artex 的工具，旨在幫助企業發現網路漏洞，卻意外被駭客廣泛利用。"
+    },
+    {
+      "title_en": "A look at the Chan Zuckerberg Initiative's Biohub, which released an open-source “world model of protein biology” in May to advance AI-driven medical research",
+      "url": "https://www.fastcompany.com/91659687/chan-zuckerberg-biohub",
+      "summary_en": "“You've got to be joking!” — Priscilla Chan is remembering the stunned reaction to a video she and her husband …",
+      "source": "Fast Company",
+      "media_source": "Fast Company",
+      "techmeme_source": "homepage_main_column",
+      "techmeme_cluster_role": "main",
+      "thumbnail_url": "https://www.techmeme.com/261220/i10.jpg",
+      "thumbnail_source": "techmeme_story_block",
+      "thumbnail_credit": "Techmeme",
+      "thumbnail_alt": "A look at the Chan Zuckerberg Initiative's Biohub, which released an open-source “world model of protein biology” in May to advance AI-driven medical research",
+      "title_zh": "探訪 Chan Zuckerberg Initiative 的 Biohub：5 月發布開源「蛋白質生物學世界模型」以推進 AI 醫療",
+      "summary_zh": "Priscilla Chan 回憶起她與丈夫發布影片後各界的震驚反應。Biohub 旨在透過 AI 驅動的技術加速醫學研究。"
+    },
+    {
+      "title_en": "Sterling, which offers $30-per-month AI stock research subscriptions for retail investors, raised a $30M seed at a $125M valuation led by Lightspeed and Ribbit",
+      "url": "https://www.axios.com/pro/fintech-deals/2026/12/18/sterling-30m-ai-investing",
+      "summary_en": "Sterling, which offers AI stock research for retail investors, raised a $30 million seed at a $125 million post-money valuation, CEO Alek Safarov tells Axios exclusively.",
+      "source": "Axios",
+      "media_source": "Axios",
+      "techmeme_source": "homepage_main_column",
+      "techmeme_cluster_role": "main",
+      "thumbnail_url": "https://www.techmeme.com/261220/i5.jpg",
+      "thumbnail_source": "techmeme_story_block",
+      "thumbnail_credit": "Techmeme",
+      "thumbnail_alt": "Sterling, which offers $30-per-month AI stock research subscriptions for retail investors, raised a $30M seed at a $125M valuation led by Lightspeed and Ribbit",
+      "title_zh": "Sterling 完成 3,000 萬美元種子輪融資，估值達 1.25 億美元，主打每月 30 美元的 AI 股市研究",
+      "summary_zh": "Sterling 為散戶投資者提供 AI 驅動的股票研究訂閱服務。本輪融資由 Lightspeed 和 Ribbit 領投。"
+    },
+    {
+      "title_en": "NY Governor Kathy Hochul vetoes a bill to ban surveillance pricing; tech companies fought to kill or weaken the bill, which the State Legislature passed in June",
+      "url": "https://www.nytimes.com/2026/12/19/nyregion/hochul-ny-surveillance-pricing-ban-veto.html?unlocked_article_code=1.ZVE.fRi_.x7lDGdctypAW&smid=url-share",
+      "summary_en": "Gov. Kathy Hochul had sent significant changes to the bill to its sponsors this week. But as they were in the midst …",
+      "source": "New York Times",
+      "media_source": "New York Times",
+      "techmeme_source": "homepage_main_column",
+      "techmeme_cluster_role": "main",
+      "thumbnail_url": "https://www.techmeme.com/261220/i1.jpg",
+      "thumbnail_source": "techmeme_story_block",
+      "thumbnail_credit": "Techmeme",
+      "thumbnail_alt": "NY Governor Kathy Hochul vetoes a bill to ban surveillance pricing; tech companies fought to kill or weaken the bill, which the State Legislature passed in June",
+      "title_zh": "紐約州長 Kathy Hochul 否決禁止「監控定價」法案，科技公司遊說成功撤銷禁令",
+      "summary_zh": "儘管紐約州議會於 6 月通過了禁止根據用戶數據動態調整價格的法案，但在科技公司的強烈反對下，州長最終行使了否決權。"
     }
   ],
   "wsj": [
+    {
+      "title_en": "Violent Demonstrations Signal Fresh Risks for Israel",
+      "url": "https://www.wsj.com/tech/ai/violent-demonstrations-signal-fresh-risks-for-israel-8e68446c?mod=rss_Technology",
+      "summary_en": "Plus, JD Vance gets booed and why relationships could be the key to living longer....",
+      "image_url": "https://images.wsj.net/im-30683848",
+      "image_source": "rss_media_content",
+      "image_credit": "Ohad Zwigenberg/Associated Press",
+      "image_alt": "Violent Demonstrations Signal Fresh Risks for Israel",
+      "title_zh": "暴力示威為以色列帶來新風險",
+      "summary_zh": "本集亮點：JD Vance 遭遇噓聲，以及為何良好的人際關係是長壽的關鍵。"
+    },
+    {
+      "title_en": "Grok’s Gambling Tragedy",
+      "url": "https://www.wsj.com/tech/ai/groks-gambling-tragedy-f3eb21ad?mod=rss_Technology",
+      "summary_en": "Plus, Apple’s Health app revamp, the giant headache over Mamdani’s Amazon bill, companies are wondering where their AI ROI is and more....",
+      "image_url": "https://images.wsj.net/im-74272726",
+      "image_source": "rss_media_content",
+      "image_credit": "Moriah Ratner for WSJ",
+      "image_alt": "Grok’s Gambling Tragedy",
+      "title_zh": "Grok 的賭博悲劇",
+      "summary_zh": "此外：Apple Health App 改版、亞馬遜法案引發的爭議，以及各企業正質疑 AI 的投資報酬率（ROI）在哪裡。"
+    },
+    {
+      "title_en": "AI Employees Mix Holiday Cheer and Extinction Fears at Secular Solstice",
+      "url": "https://www.wsj.com/tech/ai/secular-solstice-ai-anthropic-openai-38ea7398?mod=rss_Technology",
+      "summary_en": "This year’s event had everything: apocalyptic hymns, a stuffed rat and a sliver of hope....",
+      "image_url": "https://images.wsj.net/im-62250367",
+      "image_source": "rss_media_content",
+      "image_credit": "Glenn Willen",
+      "image_alt": "AI Employees Mix Holiday Cheer and Extinction Fears at Secular Solstice",
+      "title_zh": "AI 從業者在「世俗冬至」聚會中，交織著節日慶祝與對人類滅絕的恐懼",
+      "summary_zh": "今年的活動內容豐富：從末日讚美詩到一隻填充老鼠，以及一絲生存的希望。"
+    },
     {
       "title_en": "We’re Finally Seeing a Desire for National AI Regulation",
       "url": "https://www.wsj.com/tech/ai/big-tech-ai-regulation-congress-0904c927?mod=rss_Technology",
@@ -250,8 +264,8 @@
       "image_source": "rss_media_content",
       "image_credit": "Andrew Leyden/ZUMA Press",
       "image_alt": "We’re Finally Seeing a Desire for National AI Regulation",
-      "title_zh": "我們終於看到推動全美 AI 監管的意願",
-      "summary_zh": "本週讓我們預覽了在民主黨控制的國會下，未來可能出現的局勢..."
+      "title_zh": "國家級 AI 監管需求浮現",
+      "summary_zh": "本週預演了在民主黨控制的國會下，未來 AI 政策可能的走向。"
     },
     {
       "title_en": "Corporate America Scrambles as Cyberattacks Disrupt Businesses Worldwide",
@@ -261,8 +275,8 @@
       "image_source": "rss_media_content",
       "image_credit": "Carla Gottgens/Bloomberg News",
       "image_alt": "Corporate America Scrambles as Cyberattacks Disrupt Businesses Worldwide",
-      "title_zh": "網路攻擊癱瘓全球企業，美國企業界陷入混亂",
-      "summary_zh": "此外，美國將派遣海軍陸戰隊前往關塔那摩灣進行軍事演習，並會見特斯拉（Tesla）首批 Cybercab 買家..."
+      "title_zh": "網路攻擊癱瘓全球業務，美國企業界陷入混亂",
+      "summary_zh": "此外：美國將派海軍陸戰隊前往關塔那摩灣進行演習，並與特斯拉第一批 Cybercab 買家見面。"
     },
     {
       "title_en": "Will These Glasses Help Amazon Deliver Your Packages Faster?",
@@ -272,8 +286,19 @@
       "image_source": "rss_media_content",
       "image_credit": "Michelle Gustafson",
       "image_alt": "Will These Glasses Help Amazon Deliver Your Packages Faster?",
-      "title_zh": "這款眼鏡能幫 Amazon 更快送達包裹嗎？",
-      "summary_zh": "這些眼鏡能拍攝門口照片、協助導航並警示附近的狗，旨在節日配送高峰期間縮短配送時間..."
+      "title_zh": "這些眼鏡能幫 Amazon 更快遞送你的包裹嗎？",
+      "summary_zh": "它們能拍攝門口照片、協助司機導航並警示周圍的狗，這一切都是為了在假期物流高峰期間省下幾秒鐘的送貨時間。"
+    },
+    {
+      "title_en": "He Built an AI Tool to Fix Networks. Hackers Turned It Into a Weapon.",
+      "url": "https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc?mod=rss_Technology",
+      "summary_en": "A researcher known online as Autumn-27 built the tool called Artex to help companies spot network flaws....",
+      "image_url": "https://images.wsj.net/im-69037306",
+      "image_source": "rss_media_content",
+      "image_credit": "Liang Wang",
+      "image_alt": "He Built an AI Tool to Fix Networks. Hackers Turned It Into a Weapon.",
+      "title_zh": "他開發了一款 AI 工具來修復網路，駭客卻將其變成了武器",
+      "summary_zh": "一名網名為 Autumn-27 的研究人員開發了名為 Artex 的工具，旨在幫助公司發現網路漏洞。"
     },
     {
       "title_en": "The Latest Privacy Nightmare: AI Can Read Shredded Files and Your Phone Passcode",
@@ -283,19 +308,8 @@
       "image_source": "rss_media_content",
       "image_credit": "Department of Justice",
       "image_alt": "The Latest Privacy Nightmare: AI Can Read Shredded Files and Your Phone Passcode",
-      "title_zh": "最新隱私噩夢：AI 竟能讀取碎紙文件與手機密碼",
-      "summary_zh": "OpenAI 的 GPT-6.3 Astra 模型擁有令人驚豔的視覺能力，但目前尚未將每個人都變成間諜..."
-    },
-    {
-      "title_en": "Commerce Adds Chip, Cloud Firms to Blacklist After Howard Lutnick Testimony",
-      "url": "https://www.wsj.com/business/commerce-adds-chip-cloud-firms-to-blacklist-after-lutnick-testimony-9bd4435e?mod=rss_Technology",
-      "summary_en": "The move to block dozens of firms from doing business with U.S. companies comes as the Commerce Department Secretary Howard Lutnick faces pressure over chip smuggling....",
-      "image_url": "https://images.wsj.net/im-70450023",
-      "image_source": "rss_media_content",
-      "image_credit": "Jose Luis Magana/AP",
-      "image_alt": "Commerce Adds Chip, Cloud Firms to Blacklist After Howard Lutnick Testimony",
-      "title_zh": "美國商務部在 Howard Lutnick 證詞後將晶片與雲端公司列入黑名單",
-      "summary_zh": "商務部封鎖數十家公司與美國企業進行貿易往來，此舉正值商務部長 Howard Lutnick 因晶片走私問題面臨壓力之際。"
+      "title_zh": "最新隱私噩夢：AI 竟然能讀取碎紙文件和你的手機密碼",
+      "summary_zh": "OpenAI 的 GPT-6.3 Astra 模型擁有令人驚豔的視覺能力，但目前還沒到讓每個人都變成間諜的地步。"
     },
     {
       "title_en": "OpenAI Reverses Summer Safety Shake-Up After Researcher Clashes",
@@ -305,8 +319,8 @@
       "image_source": "rss_media_content",
       "image_credit": "Kevin Dietsch/Getty Images",
       "image_alt": "OpenAI Reverses Summer Safety Shake-Up After Researcher Clashes",
-      "title_zh": "OpenAI 在研究人員衝突後撤回夏季安全部門重組決定",
-      "summary_zh": "先前負責監管安全團隊的 OpenAI 高層，曾因模型安全防護與第三方評估問題與部分研究人員發生衝突。"
+      "title_zh": "在研究人員發生衝突後，OpenAI 撤回夏季的安全部門改組決定",
+      "summary_zh": "先前負責監督安全團隊的 OpenAI 高層在模型防護措施和第三方評估問題上，與部分研究人員產生了分歧。"
     },
     {
       "title_en": "See How Much Nvidia Stock Is Held by Members of Congress",
@@ -316,41 +330,8 @@
       "image_source": "rss_media_content",
       "image_credit": "Rosie Ettenheim",
       "image_alt": "See How Much Nvidia Stock Is Held by Members of Congress",
-      "title_zh": "揭秘美國國會議員持有多少 NVIDIA 股票",
-      "summary_zh": "參眾兩院議員（包括負責調查該晶片製造商的委員會成員）揭露持有至少 1,400 萬美元的股權。"
-    },
-    {
-      "title_en": "Exoskeletons and Sock Robots to Aid Japan’s 100,000 Centenarians",
-      "url": "https://www.wsj.com/tech/exoskeletons-and-sock-robots-to-aid-japans-100-000-centenarians-f34ca598?mod=rss_Technology",
-      "summary_en": "Plus, Big Pharma preps for magic mushrooms, a backlash over gentle parenting and the first blood test to screen for dozens of cancers....",
-      "image_url": "https://images.wsj.net/im-76737618",
-      "image_source": "rss_media_content",
-      "image_credit": "Matthew Allard",
-      "image_alt": "Exoskeletons and Sock Robots to Aid Japan’s 100,000 Centenarians",
-      "title_zh": "外骨骼與襪子機器人助力日本 10 萬名百歲人瑞",
-      "summary_zh": "此外：大藥廠準備開發「魔幻蘑菇」、溫和教養引發反彈，以及首款可篩檢數十種癌症的血液檢查。"
-    },
-    {
-      "title_en": "Chinese Researcher Stirs Encryption Fears With Claim of AI Breakthrough",
-      "url": "https://www.wsj.com/tech/ai/chinese-researcher-stirs-encryption-fears-with-claim-of-ai-breakthrough-81947eca?mod=rss_Technology",
-      "summary_en": "The finding suggests traditional computers could one day break algorithms protecting bitcoin and the internet....",
-      "image_url": "https://images.wsj.net/im-19258568",
-      "image_source": "rss_media_content",
-      "image_credit": "Kristian Tuxen Ladegaard Berg/ZUMA Press",
-      "image_alt": "Chinese Researcher Stirs Encryption Fears With Claim of AI Breakthrough",
-      "title_zh": "中國研究人員聲稱 AI 突破引發加密安全擔憂",
-      "summary_zh": "該研究結果顯示，傳統電腦未來某天可能破解保護比特幣與網際網路的演算法。"
-    },
-    {
-      "title_en": "Venture Capitalist John Doerr Wants to Fix Primary Care with AI",
-      "url": "https://www.wsj.com/cio-journal/venture-capitalist-john-doerr-wants-to-fix-primary-care-with-ai-0260ee8c?mod=rss_Technology",
-      "summary_en": "Plus, Lutnick faces lawmakers; AI’s elusive returns in manufacturing....",
-      "image_url": "https://images.wsj.net/im-86078215",
-      "image_source": "rss_media_content",
-      "image_credit": "Jonah Reenders for The Wall Stre",
-      "image_alt": "Venture Capitalist John Doerr Wants to Fix Primary Care with AI",
-      "title_zh": "創投家 John Doerr 欲以 AI 改革基層醫療",
-      "summary_zh": "此外：Lutnick 面對國會議員；AI 在製造業的投資回報依然難以捉摸。"
+      "title_zh": "看看美國國會議員持有多少 Nvidia 股票",
+      "summary_zh": "眾議院和參議院的議員，包括那些負責調查這家晶片製造商的委員會成員，披露了至少價值 1,400 萬美元的持股。"
     }
   ],
   "deep_analysis": {
@@ -394,15 +375,15 @@
       "content_mode": "ai_analysis"
     },
     "SemiAnalysis": {
-      "title": "Ingot We Trust: 馬斯克的德州大佈局與美國太陽能主權之路",
+      "title": "China’s West Texas: Inside Inner Mongolia’s 34GW Datacenter Market / 中國的西德州：內蒙古 34GW 資料中心市場深度解析",
       "source": "SemiAnalysis",
-      "article_date": "2026-12-17",
-      "url": "https://newsletter.semianalysis.com/p/ingot-we-trust-musks-moves-towards",
-      "analysis_zh": "### 全文大意摘要：馬斯克正秘密啟動橫跨 Tesla 與 SpaceX 的太陽能垂直整合帝國\n\n這篇由科技產業分析機構 SemiAnalysis 發表的報告揭露，馬斯克（Elon Musk）正帶領 Tesla 與 SpaceX 在德州展開一場史無前例的太陽能製造競賽。透過追蹤海關數據監測工具「ChipBook」，作者發現美國從中國進口的單晶矽長晶爐（Ingot Pullers）數量在 2026 年下半年出現極端異常的成長，短短四個月內從近乎零暴增至 2,102 台，且 97% 的全球出口價值都流向美國。這些設備高度指向馬斯克在德州佈建的「水晶太陽計畫」（Project Crystal Sun）與 SpaceX 的 Starlink 衛星鏈供應鏈。報告指出，馬斯克的最終目標是實現每年 100 GW 的本土產能，這不僅是為了讓美國太陽能產業鏈擺脫中國控制，更是為了支撐其龐大的能源與航太野心。\n\n### 戰略背景與脈絡：美中貿易戰、補貼截止日與德州政局變動引發的閃電戰\n\n馬斯克如此急迫地大量採購設備，是為了精準卡位多項政策紅利與規避出口限制。首先，美國《晶片法案》（CHIPS Act）中的 48D 投資抵減條款規定，企業必須在 2026 年底前正式開工，才能享有高達 35% 的設備抵減補助；這解釋了為何 Tesla 在土地所有權與建築許可尚未完備前，就搶先支付了數億美元的設備款。其次，中國政府正研議將大尺寸單晶矽長晶技術列入出口管制名單，馬斯克顯然是在窗口關閉前進行戰略囤貨。此外，隨著美國對中國電池片實施 Section 232 價格下限，進口成本飆升超過 40%，迫使 Tesla 必須加速實現從多晶矽精煉到電池片封裝的完全本土化，以維持其儲能產品（Megapack）與家用能源系統的競爭力。\n\n### 作者的核心推論與觀點：從設備規格、職缺需求與衛星影像解析馬斯克的技術路徑\n\n作者透過交叉比對設備價格、重量與出貨頻率，確認這批價值 6.2 億美元的長晶爐是用於太陽能而非半導體製造。透過衛星影像追蹤，德州 Fort Bend 郡的工廠在短短七週內就從荒地轉變為大規模整地完成的工業園區。作者推論，馬斯克採取的是「設備先行、廠房後補」的資料中心式建廠邏輯。在技術選擇上，SpaceX 為了提升衛星的功率重量比與耐輻射能力，已向德國 Singulus 訂購了異質接面（HJT）電池生產線，並可能採用抗輻射能力強的 p-type 摻雜技術。相較之下，Tesla 的職缺需求中出現了「擴散爐」與「ALD」等關鍵字，暗示其可能為了降低地面應用的量產成本，選擇了主流的 TOPCon 技術路徑，或是採取混合兩者的多樣化佈局。\n\n### 對市場、技術與政策環境的長期影響：重建美國太陽能主權與馬斯克能源閉環的最後一塊拼圖\n\n這項總投資額預計達 101 億美元的計畫，若能在 2029 年如期投產，將對全球能源市場產生震撼。馬斯克設定的 100 GW 目標相當於現今美國總裝機容量的數倍，這意味著他將掌握從上游多晶矽精煉（Nueces 郡廠區）到下游衛星與儲能應用的完整閉環。這不僅將大幅降低 Starlink 的發射與營運成本（將昂貴的太空太陽能板成本從數百萬美元降至數千美元），更讓 Tesla 在面對德州新任州長可能限縮企業補貼的政局下，提前鎖定了未來的稅收優惠。這場豪賭的核心在於透過極端的垂直整合與產能規模，讓美國製造的太陽能組件在成本上能與中國產品競爭，這也是美國重建太陽能產業主權最具實質進度的一次行動。",
+      "article_date": "2026-12-20",
+      "url": "https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias",
+      "analysis_zh": "### 全文大意摘要：內蒙古正成為支撐中國 AI 野心的算力心臟\n\n這份報告來自知名產業研究機構 SemiAnalysis，作者實地走訪了內蒙古的兩大資料中心聚落：烏蘭察布與和林格爾。調查發現，內蒙古的資料中心發展規模遠超市場預期，目前的總承諾容量已高達 34GW（其中烏蘭察布佔 25GW），這個數字足以支撐起目前中國整個資料中心市場的翻倍需求。烏蘭察布與和林格爾正憑藉著廉價的能源、獨立的電力網路、優異的氣候條件以及緊鄰北京的地理優勢，快速演變成如同美國西德州（West Texas）般的 AI 算力基地。目前雖然僅交付了約 4GW，但隨著建設加速，預計在 2026 到 2028 年間，上線容量將翻三倍，成為全球最密集的算力叢集之一。\n\n### 戰略背景與脈絡：中國「東數西算」政策下的最優解\n\n內蒙古之所以能從眾多西部省份中脫穎而出，關鍵在於它在中國「東數西算」國家戰略中的獨特定位。相比於距離北京超過 1000 公里的寧夏或甘肅，烏蘭察布與和林格爾距離算力需求最旺盛的北京僅約 300 到 400 公里，這讓網路延遲能控制在 2.1 毫秒內，非常適合處理推理（Inference）工作負載。更重要的是，北京身為字節跳動、百度、智譜 AI 等頂尖 AI 開發者的總部所在地，工程師只需搭乘兩小時的高鐵即可抵達現場，這種人才與技術的串接便利性，是其他偏遠省份無法企及的。\n\n此外，內蒙古擁有全中國極其罕見的獨立電網——「蒙西電網」。這就像是德州的 ERCOT 電網，擁有自主的電力市場定價權與接網規則。結合當地豐富的煤炭資源與高佔比的風電、光電，內蒙古的電價僅約每度 0.055 美元，約為北京、上海等一線城市的一半。在 AI 模型訓練對能源極度飢渴的背景下，這種「低成本能源＋超低延遲＋人才可及性」的組合，讓內蒙古成為中國 AI 基礎建設的首選地。\n\n### 作者的核心推論與觀點：算力需求的瓶頸正從「電力產量」轉向「配電效能」\n\n作者指出一個反直覺的關鍵點：儘管內蒙古能源充足、甚至大量外銷電力，但現在資料中心的擴張卻開始面臨電力供應的瓶頸。這並非因為電廠發不出電，而是現有的配電基礎設施（如變電所與傳輸線路）已接近滿載。作者預測 2027 年將是電力供應最緊張的一年。為了克服這個問題，內蒙古開始推動「源網荷儲（SGLS）」與「園區專用配電網（DDG）」模式，讓資料中心園區能直接串接自有的風力與太陽能發電廠，試圖跳過國家電網的傳輸瓶頸。這種能源與算力的高度整合，是未來大型 AI 園區的必然趨勢。\n\n在技術應用層面，作者觀察到內蒙古已成為中國國產 AI 晶片的試煉場。例如中國電信在和林格爾部署了全球首個萬卡規模的華為昇騰 950DT 叢集，而華為也在此採用了最新的「3D 資料中心」設計，將冷卻、IT 與電力系統分層堆疊，以容納更高密度的算力。這些跡象顯示，隨著美國對高階晶片禁令的持續，中國正傾全國之力在內蒙古打造一條從能源、配電到國產算力晶片的完整自主供應鏈。\n\n### 對市場、技術與政策環境的長期影響：算力成本將決定 AI 競爭的終局\n\n內蒙古的爆發式增長將深刻改變中國的科技版圖。長期來看，北京將定位為「腦核」，負責演算法研發與人才輸出，而內蒙古則成為「動力室」，提供低成本且大量的算力。這種分工模式會吸引更多 AI 新創公司與雲端服務商向這兩地聚攏，形成強大的產業生態位。隨著專用光纖與高速鐵路的進一步整合，內蒙古資料中心的利用率將持續維持在高位，甚至可能取代部分成本過高的一線城市資料中心。\n\n然而，水資源匱乏與土地配額限制將是未來幾年的變數。作者提到的世界最高冷卻塔，正反映了當地被迫採用空冷系統（Air-cooled）以應對缺水問題的技術妥協。未來，誰能透過液冷技術、能源回收或是更先進的電網整合模式來提高能源利用率（PUE），誰就能在內蒙古這場 GW 級別的算力競賽中勝出。同時，隨著國產昇騰晶片叢集在當地的部署規模擴大，這也預示著中國 AI 產業正逐步適應「算力自主」的常態，內蒙古將是觀察中國 AI 韌性最重要的指標性視窗。",
       "insights": [
-        "馬斯克進口的 2,102 台長晶爐足以支撐約 28 GW 的產能，這相當於全美太陽能製造能力的總和，顯示其 100 GW 的本土製造目標並非只是口號，而是已經付諸行動的具體採購計畫。",
-        "SpaceX 選擇 p-type 矽基異質接面（HJT）技術是一個關鍵的技術判斷：在 800 公里的太空高輻射環境下，p-type 基板五年後的功率衰減僅為標準 n-type 電池的一小部分，這對於 Starlink 衛星的設計壽命至關重要。",
-        "馬斯克正利用《晶片法案》48D 補貼的最後開工期限（2026年底），透過「先買設備」來滿足 5% 成本支出的安全港條款，這反映出其對政策變動與美中出口管制的高度警覺與戰略彈性。"
+        "內蒙古的優勢不在於它是最便宜的電力來源，而是在於它達到了「電力成本」與「北京人才可及性」之間的戰略平衡點，這使得它比寧夏、甘肅等西部省份更具競爭力。",
+        "中國 AI 園區的瓶頸正從「買不到晶片」轉向「變電所容量不足」，這顯示大規模算力建設正進入重工業化階段，電力傳輸基礎建設的建設速度將決定 AI 模型的演進節奏。",
+        "蒙西電網的獨立性與「源網荷儲」模式的實驗，正讓內蒙古成為全球能源與運算整合的領先實驗室，這種跳過傳統大電網、直接實現「能源產地即算力產地」的模式，可能成為未來能源密集型產業的標配。"
       ],
       "content_mode": "ai_analysis"
     },
@@ -433,15 +414,15 @@
       "content_mode": "ai_analysis"
     },
     "Lenny's Newsletter": {
-      "title": "I want your feedback / 我想聽聽你的意見：Lenny's Newsletter 啟動 2026 年度讀者調查與內容優化",
+      "title": "Community Wisdom: 控管 AI 產出泛濫、應對職涯焦慮與產品經理角色變革",
       "source": "Lenny's Newsletter",
-      "article_date": "2026-12-15",
-      "url": "https://www.lennysnewsletter.com/p/we-want-your-feedback",
-      "analysis_zh": "### 全文大意摘要：透過年度問卷實現內容產品的精準迭代\n\n這篇來自矽谷知名的產品管理與成長專家 Lenny Rachitsky 的短文，正式宣告啟動其電子報與 Podcast 的 2026 年度讀者大調查。Lenny 在文中明確表示，這項年度調查的核心目的在於了解訂閱者的組成，並徵詢讀者對於內容服務的具體建議。他不僅提供了贈品誘因（如限量版馬克杯與免費會員），更強調了過往讀者意見如何實質改進了他的內容產品。對 Lenny 來說，問卷並非行事曆上的例行公事，而是決定他未來一年內容策略方向的最重要輸入資訊。\n\n### 戰略背景與脈絡：在內容過載時代將電子報視為軟體產品經營\n\n在個人媒體與知識經濟高度競爭的 2026 年，創作者面臨的挑戰已不再是「如何產出更多內容」，而是「如何產出讀者真正需要的精準洞察」。Lenny Rachitsky 所經營的電子報是目前 Substack 平台上最具影響力的專業內容之一，其之所以能長期維持高續訂率，關鍵在於他將內容視為一種「軟體產品」在經營。在資訊通膨的背景下，讀者對時間的分配變得極為吝嗇，這迫使頂尖內容創作者必須像經營應用程式一樣，不斷進行使用者研究（User Research）來調整產品的功能與傳達方式。\n\n過往幾年，內容產業經歷了從「追逐點擊率」到「建立深度連結」的轉變。Lenny 的問卷行為反映了這一趨勢：他不再單純依賴社群媒體的數據分析，而是直接切入私域流量，尋求與核心讀者的對話。這種戰略背景顯示出，專業內容服務的勝負關鍵，已經從單純的「寫作能力」轉移到了「對目標受眾需求的敏銳捕捉能力」，以及根據反饋快速進行產品迭代的執行力。\n\n### 作者的核心推論與觀點：反饋數據比直覺更能引導品牌走向正確的轉型\n\nLenny 在文中分享了前一次調查帶來的具體變革，這些例子清楚展現了他的決策推論。首先，他根據讀者反饋「放慢了發信頻率」。在強調流量與曝光的時代，主動減少產量是一個極為大膽且反直覺的決定。這背後的推論是：讀者更在乎「單次價值的極大化」，而非「頻繁但平庸的資訊騷擾」。這種推論顯示出作者認為內容品質的深度，遠比發信的次數更能留住高品質讀者。\n\n其次，Lenny 提到他擴大了 Podcast 來賓的範圍，納入更多來自「矽谷泡沫（Silicon Valley bubble）」以外的聲音。這項調整顯示出作者對科技產業變動的洞察：科技創新正逐漸去中心化，讀者對於單一區域的成功故事已產生疲勞，對於全球化、多元化的商業經驗有更強烈的渴望。最後，他加入 Podcast 重點摘要的舉動，則是基於對現代人零碎化閱讀習慣的體察。這些推論共同指向一個核心觀點：創作者不應被自己的「專業直覺」或「過往成功路徑」困住，而必須有勇氣透過真實數據來修正自己的盲點。\n\n### 對市場、技術與政策環境的長期影響：專業內容服務將從「流量競爭」轉向「深度社群經營」\n\nLenny 的年度調查行動，預示了內容市場未來幾年的長期演變方向。對於內容創作者與數位行銷市場而言，這暗示了「利基型、高品質」的專業服務將逐漸取代「大眾化、高頻率」的資訊傳播。未來，能像軟體公司一樣建立起「反饋、分析、迭代」閉環的個人品牌，才能在演算法之外建立起穩固的壁壘。這也代表了創作者經濟正從「網紅模式」走向「專業知識服務模式」，讀者不再只是單向的接收者，而是內容共同開發的一份子。\n\n從技術與商業模式的角度來看，這也代表了「私域流量」的重要性將達到新高。當內容創作者能透過問卷精準掌握讀者的職業地位與具體痛點時，其廣告投放的價值與訂閱方案的設計將會變得極其精確。長期而言，這將推動內容產業的去中介化，創作者將擁有比大型媒體平台更深厚的讀者洞察力，從而重塑專業知識在數位世界中的定價權。這種透過深度互動建立的品牌忠誠度，將是未來十年內容創作者最核心的資產。",
+      "article_date": "2026-12-19",
+      "url": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated",
+      "analysis_zh": "### 全文大意摘要：聚焦 AI 時代下的資訊治理、職涯焦慮與產品經理角色變革\n\n這篇文章源自知名產品社群 Lenny's Newsletter 的社群討論摘要，由 Kiyani 彙整。內容深入探討了 2026 年產品經理（PM）與技術團隊在第一線面臨的具體痛點，包括 AI 產出內容過多導致的資訊泛濫（Sprawl）、AI 技術變革引發的從業人員焦慮、非 PM 背景者如何轉職，以及企業內部業務單位自行開發工具與正式工程開發之間的權責劃分。整體而言，這是一份來自實務工作者的集體智慧，反映了 AI 工具進入主流工作流程後，組織管理與個人成長的重新適應過程。\n\n### 戰略背景與脈絡：AI 生產力爆發後的資訊過載與職能邊界模糊\n\n在 2026 年的脈絡下，AI 已經不再是新鮮話題，而是深植於各項工具中的基本配備。然而，生產力的提升也帶來了副作用：當 AI 可以輕易生成大量的程式碼、文件與內部報告時，組織開始面臨「資訊蔓延」的問題，過多的產出物反而掩蓋了真正重要的洞察。同時，隨著 AI 輔助開發工具讓非技術人員也能快速搭建業務工具，技術團隊與業務端（Business Units）之間的界線變得模糊，這對公司的架構設計與維護成本管理提出了新挑戰。\n\n### 作者的核心推論與觀點：從「工具產出」轉向「高階判斷力」的應對策略\n\n根據社群成員的實戰分享，應對 AI 職涯焦慮的核心並非與 AI 比拚產出效率，而是強化 PM 在問題定義、資源協調與策略判斷上的主導權。針對 AI 產出的泛濫問題，討論指出團隊需要建立更明確的篩選與驗證機制，防止自動生成的垃圾資訊充斥協作空間。對於「業務端自建工具」的現象，成員們認為企業不應完全禁止，因為這能快速解決特定業務需求，但必須畫出明確紅線，界定哪些屬於「戰術型暫時工具」，哪些必須納入正式工程規範進行維護，以避免累積無法控管的技術債。\n\n### 對市場、技術與政策環境的長期影響：產品經理技能重塑與影子 IT 的治理化趨勢\n\n長期來看，AI 的普及將導致 PM 轉職路徑的改變，非技術背景的人才若能善用 AI 彌補技術落差，轉職門檻將會降低，但競爭焦點會轉移到跨領域的整合能力。此外，企業內部的「影子 IT」（由非技術部門私自建立的資訊系統）問題將因為 AI 工具的易用性而常態化。這將推動公司管理政策的變革，從過去的由上而下限制，轉變為提供安全框架內的自助式開發模式。這代表市場將需要更多具備「架構思維」的 PM，不僅要懂產品，還要能設計出一套讓 AI 與人類協作而不失序的工作系統。",
       "insights": [
-        "「減法策略」的價值：Lenny 根據讀者反饋主動降低發信頻率，證明在資訊過載時代，高品質的稀缺性比高頻率的曝光更能建立品牌權威與長期訂閱意願。",
-        "內容產品的去中心化趨勢：從問卷結果中擴增「非矽谷」來賓，反映出全球科技生態系的成熟與讀者品味的轉變，即便是頂尖矽谷創作者也必須打破地域封閉性以維持內容的競爭力。",
-        "內容經營的「產品化」思維：將電子報視為需要定期更新與迭代的軟體產品，並建立標準化的使用者反饋機制，這將成為未來所有高階內容創作者在演算法競爭下的基本標配。"
+        "AI 大幅降低了產出內容的成本，但卻顯著提升了「過濾有用資訊」的成本，組織未來最重要的競爭力將在於資訊治理。",
+        "面對 AI 導致的職涯焦慮，PM 應將心態從「產出者」轉向「決策者」，專注於 AI 難以替代的複雜利益關係人協調與高階策略判斷。",
+        "業務單位自行利用 AI 搭建工具已不可逆，技術團隊應從「守門員」轉型為「平台規則制定者」，建立標準化的接入規範以控管長期風險。"
       ],
       "content_mode": "ai_analysis"
     },
@@ -455,14 +436,14 @@
       "content_mode": "full_text_import"
     },
     "HackMD：停損王SLKing": {
-      "title": "以為躲開了 AI，以為債券會接住你：Katy Kaminski 回看趨勢追蹤的十二年",
+      "title": "S&P 跌 8% 的這一季，Clorox 漲了 40%",
       "source": "HackMD：停損王SLKing",
-      "article_date": "2026-12-19",
-      "url": "https://hackmd.io/HkEQhKQbXe",
-      "analysis_zh": "原始影片：[When Your Safe Haven Becomes the Risk | Systematic Investor [Ep.430]](https://www.youtube.com/watch?v=a0JVOSWAVkE) | Top Traders Unplugged | 2026-12-18\n\nKaty Kaminski 出身學界，曾在斯德哥爾摩經濟學院任教，目前任職的 AlphaSimplex 亦有操作趨勢複製策略。她與 Alex 合著的《Trend Following with Managed Futures》於 2014 年初出版，不少讀者將其視為管理期貨領域的權威著作。本集節目由人在愛爾蘭的 Alan Dunne 代班主持。\n\n2026 年對管理期貨而言表現不俗，但回顧這一年，市場上原本被視為避風港的兩個地方，卻先後成為風險來源。第一是 AI，年初投資人普遍以為只要減持股票，就能避開 AI 風險，到了第四季才發現，從債券、商品到美元全都被 AI 牽動。第二是債券，60/40 投資組合裡原本負責在股市下跌時提供緩衝的部位，在通膨與升息環境下，反而跟著股票一起下跌。與此同時，Katy 十二年前寫進書裡的許多結論，有的已獲市場驗證，有的則是出版後才浮現的新課題，還有一些至今懸而未決。\n\n### 2026 年，每個資產類別都輪到一次\n\n從年底的數據來看，12 月整體表現相當平淡。Alan 引述最新統計指出，SG CTA 指數 12 月以來接近持平，小跌 4 個基點，全年漲幅維持在 10.8%；SG Trend 指數單月上漲 17 個基點，全年上漲 11.35%；短線交易者指數單月小漲，全年漲幅為 4.8%。雖然 11 月的劇烈波動有一部分延續到 12 月，但並未反映在主要的管理期貨指數上。\n\nKaty 認為 12 月原本就是年底淡季，各類趨勢訊號多半處於整理階段。拉長到整年來看，SG Trend 指數第一季大約上漲 7%，第二季略低於 2%，第三季大約 6%，第四季則大約回跌 4%。\n\n這一年的特別之處，在於每個資產類別幾乎都輪流出現行情。能源與 AI 是貫穿全年的焦點，上半年股票趨勢表現強勁，第三季隨升息啟動，固定收益交出亮眼成績，第四季則輪到外匯接棒，美元走出大幅行情。身為趨勢追蹤者，她形容「這不是無聊的一年，有很多事可以做」。\n\n模型速度的表現也和過去截然不同。前三年幾乎是大市場與慢速模型的天下，長期模型太過成功，反而在途中靈活因應轉折的模型容易吃虧，就像在反覆懷疑自己。今年則是較快的模型表現突出，商品市場尤其明顯。若論今年最吃香的頻率區間，她認為落在快到中速之間。市場情緒劇烈翻轉，加上今年夏天農產品因潛在供給中斷而大幅震盪，有時保持靈活反而更有幫助，農產品市場便是如此。\n\n規模較小的市場同樣不乏機會。配置韓國或台灣股市的策略今年收穫頗豐，部分新興市場貨幣也走出大波段，巴西里爾今年一度上漲 17% 到 18%，鈀金則可能下跌了 50%。\n\n### 以為減掉股票就沒事，第四季才發現 AI 躲不掉\n\n年初市場圍繞著兩大主軸：地緣政治風險與 AI。趨勢追蹤者兩邊都有參與，股票部位做多搭上 AI 順風車，固定收益與商品等其他資產類別，則主要反映地緣政治風險。\n\n當時多數人的想法很直覺：投組已經做好分散，真的擔心 AI 風險，把股票部位降下來就行。\n\n到了第四季，市場才很快意識到 AI 影響的範圍遠比想像中廣。從 AI 概念股、非 AI 股票，到債券、商品，甚至美元，全都被這股力量牽動。學界將這種現象稱為 beta 擴張風險，市場對 AI 主題的連動係數其實一直在擴大，只是在第四季徹底現形。\n\n「不管你躲到哪裡，都躲不開 AI 這個主題。」Katy 說。\n\nAlan 也補充，近期的金屬市場同樣如此，而且美元走勢也在同步牽動金屬價格。\n\n### 地緣政治風險往往走在通膨前面\n\n地緣政治風險這幾年始終沒有退場。Alan 觀察，管理期貨在這類事件中有時站對邊、有時站錯邊，但他猜今年大概還是有利的時候居多。\n\nKaty 今年稍早對這個主題投入甚深，還撰寫了一篇論文《Navigating Geopolitical Risk in Managed Futures》，整理近期與管理期貨相關的研究。她特別推薦聯準會學者 Matteo Iacoviello 的研究（她自承名字可能唸錯），對方運用 AI 工具與大型語言模型，建立了一套衡量地緣政治風險的資料庫。Katy 的團隊拿其中部分資料檢視管理期貨在地緣政治衝擊下的表現，結果毫不意外：管理期貨確實喜歡地緣政治風險衝擊。\n\n研讀這批文獻的過程，讓她彷彿拿到一張路線圖，清楚標示地緣政治升溫時該注意什麼。其中最核心的脈絡在於，地緣政治風險往往先於通膨出現。一旦地緣政治引發供給衝擊，便可能帶來結構性通膨，影響最長可延續兩到三年。\n\n「我們這些喜歡混亂和通膨的人，而且我們人數很少，對吧 Alan，混亂加通膨其實就是趨勢與變化的配方。」\n\n不過她也向 Alan 確認，近期地緣政治的討論熱度似乎降溫了。在她看來，這個議題只是暫時淡出、等著下一次捲土重來，現在市場更流行擔憂 AI，Alan 對此表示同意。\n\n### 股票訊號轉為中性，下一個轉折還沒出現\n\n站在年底觀察明年的布局，Alan 從自己追蹤與投資的經理人部位來看，目前股票風險幾乎微乎其微，各家頂多略多或略空；固定收益部位仍在，但規模可能已經縮小；商品、金屬與能源多半已被洗出場，只剩美元走出一波強勢趨勢。整體看來既不算風險偏好，也不算風險趨避，相當難以定性。\n\nKaty 前一天正好也被投資人問到同樣的問題。她解釋，趨勢追蹤在轉折並非瞬間發生時表現較佳；雖然趨勢反轉的過程難免會有虧損，但緊盯部位的人會看到曝險正在逐步移動。\n\n「我從夏天就一直在看，不想這麼說，但這讓我有點害怕：股票訊號從夏天開始一路在縮減。」\n\n時至年底，多數趨勢訊號在股票上已轉為中性，幾乎沒有曝險。市場正處於轉向新趨勢的過渡期，強勢美元是目前唯一勾得住的趨勢。下一個大轉折會是什麼，她坦言沒人說得準，但這種狀態往往預示著變化將至，而且股票訊號呈現中性其實並不常見。\n\nAlan 也認為這個現象值得留意。另一方面，他估計趨勢追蹤者目前大概仍偏空債券，只是趨勢世界變化極快，明年如何演變只能拭目以待。\n\n### 債券為什麼不再保護 60/40\n\nQuantica Capital 近期發表了一篇探討債券的論文《When Bonds Fall Short》，特別檢視 2000 年以來的數據，指出債券並未提供投資人預期中的分散效果與回撤保護。從整體投資組合的角度來看，過去六年加入管理期貨，帶來的效益遠勝於加入債券。\n\nKaty 對這個結論一點都不意外，但她很欣賞這篇論文的切入點：它站在投資人的立場，認真思考在新的世界秩序下，60/40 究竟還代表什麼意義。\n\nAlan 從歷史脈絡補充，股債相關性曾連續至少 20 年維持負值，甚至更久，但若再往前推到 1980 年代以前，股債多半呈現正相關，因此現況其實並不算異常。根據他自己做過的研究，在股債負相關的那段期間，股票單月下跌約 2% 時，債券平均會上漲約 2%；但現在情況反過來，股票下跌的月份，債券往往也跟著跌掉 1.5% 到 2% 左右。這對 60/40 配置而言顯然不是好消息。\n\nKaty 借用商品市場來類比 Quantica 的核心論點。如果投資人清楚世界正處於哪種體制，當然可以選邊做多或做空；但當體制不明、甚至隨時可能反轉時，光靠主觀判斷往往跟不上變化。市場常說商品報酬太不穩定、油價波動劇烈讓人不敢碰，這正是管理期貨吸引人之處：投資人不必自己決定何時買賣黃金，交由經理人依趨勢操作反而更合理。\n\nQuantica 的論文主張債券也是同樣道理。歷史上有些時期原本就該做空債券，但若武斷地採用 60/40，就等於注定只能做多債券，很可能剛好身處不利債券多頭的體制。Katy 坦言自己過去的研究多半聚焦在債券本身的趨勢，或許較少從全球投組的高度思考，Quantica 則將這件事拉升到了投資組合層級的決策。\n\n不過她認為，Quantica 雖有觸及相關背景，但沒有像她那麼執著於利率體制與通膨。近期債券的表現背後有結構性差異，她和共同作者過去便寫過兩篇相關論文，標題都取得很俏皮。\n\n第一篇是《Bonds Behaving Badly》（簡稱 BBB），核心論點只有三個：通膨偏高時，股債相關性傾向轉正；債券失去保護作用、避險能力下降；債券自身的波動率升高。換句話說，債券的分散效果變差了，而她們將這個現象歸因於通膨體制，而非某個特定歷史時期。\n\n第二篇則是《The Short of Shorting Bonds》，寫給覺得做空債券很可怕的投資人，而做空債券確實可能很可怕。論文指出，做空債券能否奏效，關鍵在於利率體制。在利率下降的體制裡做空債券非常危險；但在利率上升的環境中，例如 1970 年代或近期的通膨時期，做空債券不僅效果良好、發生頻率更高，在殖利率曲線倒掛時尤其有效。這為管理期貨偏好做空債券，提供了一個結構性的體制解釋。\n\n「對大多數把債券當成最好朋友的人來說，這非常違反直覺。」Katy 說。\n\nAlan 回憶，大約十年前曾有業界同行發表論文，主張趨勢追蹤者靠做空債券賺不到錢。那場爭論兩人記憶猶新，當時 Niederhoffer 相當不滿，還寫了論文反駁。Alan 指出，那個舊觀點後來已被市場證據修正。\n\n但 Alan 也提醒這個議題的另一面：目前殖利率曲線呈現正斜率，做空債券必須承擔負的持有成本（carry），只是隨著聯準會升息，曲線又開始趨平。他同時提到，管理期貨過去也曾靠做多債券賺過不少錢。Katy 笑說做多債券比較不緊張，Alan 則認為比較單純。\n\n### 看起來分散的投資組合，可能全押在同一個衝擊上\n\nAI 與債券這兩個現象，本質上指向同一個風險：原本以為彼此分散的部位，在關鍵時刻卻朝同一個方向移動。\n\n這類跨資產的協同拋售，正是 Katy 當年寫書時尚未涵蓋、後來才深入研究的課題，她們稱之為 turbulence（動盪度）。具體作法是利用 Mahalanobis 距離，同時衡量兩組報酬序列的幅度衝擊與相關性衝擊。她認為在時間點的掌握上，這比滾動計算的相關性指標更即時。管理期貨圈內都清楚，跨資產衝擊向來是這個策略的阿基里斯腱，無論是解放日、黑色星期五還是矽谷銀行（SVB）事件皆然。她們雖然找到了一些研究工具，但這類衝擊本質上極難預測，要理解該如何應對，仍有很長的路要走。\n\n針對這個痛點，有聽眾延續 Niels 與 Rich 先前討論投資組合存活與隱藏風險的節目來信提問：當一個投資組合依照合約來看已經相當分散，該如何檢查是否有多個部位其實暴露在同一個衝擊之下？實務上是否應該把歷史相關性的估計，與一個假設多市場同步移動的簡單情境做對照，並將兩者分開報告，而不是混成單一數字？\n\nKaty 認為，實務上較合理的作法是對共變異數矩陣做壓力測試：先釐清目前的矩陣背後隱含了哪些假設、各資產預期如何互動，再施加壓力觀察實際曝險。這套方法有助於防範部分極端情境，但拿捏起來相當微妙，稍有不慎就容易反應過度。\n\n今年 AI 的發展就是現成例子。整年大部分時間裡，共變異數矩陣都顯示 AI 除了股票之外，對債券幾乎無關緊要，直到它突然變得非常重要。她們團隊近期的一項工作，便是持續衡量投組裡的 AI 曝險有多大、是否隨時間攀升，藉此追蹤風險向其他資產類別擴散的程度。\n\n至於經理人具體會怎麼操作，例如對共變異數矩陣施壓、主動調降帳面上認定的分散效益，或是直接估算所有部位同時反向時的總損失，Katy 提醒，風險管理的本質是要避開那幾次致命的大衝擊。這些方法都可以實作，但免不了帶有大量臨時性的主觀判斷：到底該對哪一組關係施壓？只壓股債相關，還是全部一起壓？業界也有人透過建立跨資產的因子主題來持續監控與調整。可惜的是，面對這類事件並沒有萬靈丹，它至今仍是極為重要的開放問題。\n\n### 午餐還沒吃完，就決定一起寫書\n\n這場對過去十二年的回顧，源自常駐聽眾 Cory 的來信。Cory 稱《Trend Following with Managed Futures》是他心目中這個領域的權威著作（他也順帶提到 Niels 與 Rich 的《Trend Following Manifesto》尚未出版）。由於書中的資料只分析到 2013 年，他好奇 Katy 後來更新了哪些研究，又有哪些結論獲得驗證或出現實質變化。\n\n為了回答這個問題，Katy 重新把書翻了一遍，整理出三個面向：至今依然成立的觀點、出版後才浮現的新主題，以及至今無解的難題。\n\n說起這本書的誕生，其實帶點偶然。大約在 2012 或 2013 年，她和 Alex 各自寫了大量關於 crisis alpha 與管理期貨的論文，研究方向極為相近卻素未謀面。對某個題目投入到某種程度，讀到同好寫的東西自然會忍不住欣賞。兩人聯繫上後，她剛好到麻省理工學院拜訪 Andrew Lo 兩三個星期，心想乾脆合寫一篇論文，便搭火車到紐約見 Alex。沒想到一頓午餐還沒吃完，兩人就決定改寫一本書。\n\n當時她住在瑞典斯德哥爾摩，Alex 住在紐約並頻繁往返倫敦。兩人偶爾在倫敦碰面，其餘時間就在電話上為了管理期貨爭論了大約九個月。他們覺得業界對管理期貨的本質其實一知半解，希望能寫出第一本兼具學術嚴謹度與真正教育意義的趨勢追蹤專書。\n\nKaty 當時在斯德哥爾摩經濟學院任教，一直相信客觀的研究方法對投資人更有價值，因為那代表「我們只是想搞懂這些東西是什麼」，而非推銷產品。在這本書問世前，市場上的參考書極少；Alan 記得好像有一本法興（SocGen）的書，兩人回想了一下，印象中應該是 Mark Melin 寫的，Katy 說那也是一本很棒的管理期貨著作。\n\n### 十二年後回頭看，哪些結論應驗了\n\n書裡 Katy 覺得最有趣的是第一章：一份橫跨 800 年的趨勢追蹤歷史分析。當時 AQR 做了大約 100 年的回測，另一家機構做了 200 年，她們乾脆直接拉長到 800 年，儘管她也坦承 1300 年代的資料能信幾分實在很難說。\n\n第一章重點檢視利率體制，得出的結論是：趨勢追蹤在高利率或利率下降的時期表現最好，在利率處於最低檔時表現最差。Alan 指出，這項 2013 年寫下的結論後來完全應驗，書出版後市場緊接著迎來七八年的低利率環境，其中好幾年確實相當難熬。Katy 笑說，他們兩人都是從那段時期熬過來的。\n\n第一章的另一項結論與通膨有關：趨勢追蹤在所有通膨環境下都表現不錯，且略微偏好較高的通膨，這點在出版後的樣本外期間依然一致。此外，書中也證實趨勢喜歡危機，並能同時分散股票與債券風險。接下來的章節則定義了 crisis alpha，這個概念後來引發了業界大量辯論。\n\n另外還有兩個章節與產業後來的演變息息相關。其一是建立趨勢追蹤的風格因子基準，書中提出股票偏向、規模與速度三項因子，並證明股票偏向有助於創造 crisis alpha，而速度較快的模型能捕捉到更多 crisis alpha。Alan 指出，這大概是業界首次有人如此嚴謹地分類，在這之前大家只統稱為趨勢追蹤者；Katy 也說，當時根本沒人區分慢速或快速模型背後的差異。\n\n其二則是動態配置趨勢追蹤，這也是客戶最常問的問題。她在書裡比較了「對趨勢追蹤再做趨勢追蹤」（她稱之為 trend following squared）、逢低買進，以及買進持有三種作法，證據顯示逢低買進或定期再平衡更為合理。Alan 認為統計上擇時本就不該有差別，最好的進場時機大概就是現在。Katy 同意現在就能進場，但考量趨勢追蹤的報酬往往一陣一陣，她更傾向用再平衡來操作：低於目標權重時補齊，大漲後超配則可獲利了結轉買股票，因為兩者常呈負相關。這正好與追高殺低的「二次趨勢追蹤」相反，可惜市場上不少人做的偏偏是後者。\n\n就連這本書的出版時機，本身都成了一個反指標故事。書在 2014 年初出版（Alan 原本記成 2013 年），當時距離 2008 年金融危機僅過五年，管理期貨在 2008 年曾大豐收。Alan 推測，公共退休基金大規模進場，以及 crisis alpha、風險緩解策略等觀念的普及，多半發生在這本書之後，Katy 或許可以居一點功。\n\nKaty 還記得，2014 年 5 月書剛上市不久，英國《金融時報》歐洲版便宣告趨勢追蹤已死，結果那一年反而成了趨勢追蹤表現最好的年份之一，Alan 補充行情尤其集中在 2014 年下半年。兩人笑稱，媒體宣告趨勢已死簡直是絕佳反向指標；Alan 提到去年大約 7 月《華爾街日報》又宣告過一次，Katy 立刻回應那是「很棒的買進訊號」。\n\nAlan 總結，書裡的核心架構至今依然站得住腳：速度與風格基準仍在沿用，800 年的歷史不會改變，crisis alpha 也還是熱門話題。2014 年以來這十年的整體表現大概落在歷史平均水準，至少明顯優於 2010 到 2020 年那段低迷期。\n\n### 正偏態從哪裡來？關鍵在整體風險水位\n\n如果今天重寫這本書，Katy 第一個想補上的，是最硬核的數學題：CTA 的報酬分布特性。原書既沒談到跨資產衝擊與協同拋售，也沒有深入分析偏態。\n\n書出版後，她與共同作者 Brendan Hoffman 寫了一篇她個人最喜歡的論文《The Taming of the Skew》，她形容那是一次「數學上的頓悟」。\n\n多數人對趨勢訊號的理解都是正偏態：建倉初期部位很小，隨著趨勢擴大逐步加碼，把大波段獲利完整吃下。既然單一市場的訊號呈現正偏態，大家便直覺以為，把這些正偏態訊號全部放進鍋裡搖一搖，組合出來的報酬自然也會是正偏態。\n\n「結果在數學上這是不可能的，因為中央極限定理。你交易一百樣東西，就算每一樣都有很大的正偏態，放在一起之後，得到的還是常態分布的報酬。」Katy 說。\n\n那麼，趨勢追蹤的正偏態究竟從何而來？答案在於整體投資組合所承擔的風險水準變化，與個別訊號本身的偏態無關。這讓她們區分出兩種概念：碰巧形成的偏態（skewness by chance）與刻意設計的偏態（skewness by design）。當投組風險跟著訊號強弱浮動、訊號變大就拉高風險時，每次碰上大趨勢就會自然產生正偏態；反過來說，經理人也能刻意設計偏態，例如特別在意股市回撤的投資人，可以在自認有預測能力時主動放大部位。\n\nAlan 從實務角度追問：對投資人而言，正偏態與凸性幾乎是同一回事，都是為了在股市大跌時爭取超額報酬，那麼偏態究竟來自風險曝險的動態調整，還是合約本身的特性，真的有差別嗎？\n\nKaty 回答，這會讓問題在數學上變得複雜許多，因為目標函數不再只是找出最好的獨立趨勢系統。趨勢追蹤無法每次都完美抵銷股市跌幅，有時可以、有時不行，因此經理人必須在「趨勢訊號強度」與「分散效果」之間同時權衡，難度遠高於單純最佳化獨立策略的夏普值。Alan 同意，如果策略是為了搭配股票、作為整體投組的 portfolio alpha 而設計，而非獨立運作，這確實會帶來實質影響。\n\n同一套邏輯，也適用於 portable alpha 等產品裡常見的「限制股票 beta」設計。Katy 在寫《The Taming of the Skew》時便多次討論過這點：如果趨勢策略被放在風險緩解的配置桶裡，就得避免削弱凸性的因素，因此部分經理人會選擇限制股票 beta、縮減股票部位，或改採股票風險目標等作法。只要評估標準夠明確，例如要求策略在股市下跌時必須表現更好，這些設計便完全合理，業界也有經理人做過相關研究甚至推出產品。\n\n但實務上的難題在於，投資人嘴上說的與實際感受往往是兩回事。\n\n「大家嘴上會這麼說，但實際上股票在漲、趨勢沒漲的時候，他們就會問：你最近為我做了什麼？」\n\n正因如此，她強調目標函數與投資人預期必須事先對齊，產品設計決策才能真正發揮作用。\n\n### 趨勢不一定要用價格來定義\n\n原書出版時，另類市場的趨勢追蹤還處於萌芽階段，書中並未涵蓋。\n\nKaty 覺得這個領域的發展很有意思。許多人以為趨勢只看價格，但趨勢本質上只是某種現象正在持續移動。隨著市場理解趨勢的價值，CTA 圈子也開始拓寬定義：趨勢不只存在於高流動性市場，在另類市場同樣找得到，甚至不必由價格來定義。AQR 發表過幾篇關於經濟趨勢的精彩論文，Quantica 也寫過探討另類市場的研究。在她看來，這些延伸與她們書中的哲學完全一致，只是當年根本沒有相應的資料可供研究。\n\n「最適交易市場數量」也是同樣的道理。原書雖談過規模因子與哪些類型的市場有效，卻沒有處理市場數量的最佳解。Katy 提到，Harry 的團隊今年稍早上節目時發表的論文，涵蓋了所有市場，深入探討該只做高流動性市場、還是納入另類市場、又該如何組合，處理得非常到位。\n\n### 複製策略真正的問題，是投資人到底要什麼\n\n談到近年備受討論的 CTA 複製策略，Katy 認為它與其說是一個技術議題，不如說是一個行動呼籲，逼著所有人去面對最根本的問題：投資人的目標函數到底是什麼？\n\n如果投資人要的是貼近 CTA 產業平均的報酬，且在某些時期波動或許能小一點（這點還可以辯論），複製策略便有其合理性。在她們看來，複製只是整套工具箱裡的其中一種技術，可以和機械式複製（也就是直接實作一套趨勢策略）混著用。\n\n複製策略的關鍵差異，在於會盯著整個產業的動向，並在意自己是否與同業偏離太遠。她並不認為一定得走純複製路線，但目標函數確實變了：重點從「做出我心目中最好的趨勢模型」，轉向「照樣做趨勢，但不要偏離大家預期我交出來的樣子太遠」。她提到 Corey Hoffstein 在這領域寫過幾篇極佳的論文，而投資人也必須先釐清自己要的是什麼：是 crisis alpha？最高的絕對夏普值？還是貼近 CTA 的報酬，同時避開押錯單一配置項目的風險？這是完全不同的目標。\n\n回到 2013 年，市場大概很難相信複製策略會普及到今天的地步，學術界當時多半也會認定複製不如正牌策略。Katy 笑說，Alex 應該不會意外，他只會坐下來把數學式寫出來、算出追蹤誤差；事實上，複製策略的追蹤誤差至今仍然偏高，只是比某些方法低一些。但她自己確實感到意外。她想起瑞典朋友 Andreas Clenow 十二年前寫過一本書，主張不必買 CTA、全部自己複製就行，這在當時簡直是大逆不道。如今她認為這並非非黑即白，複製只是另一種可混用的方法；它之所以能引起共鳴，是因為投資人不想被迫押寶單一最愛，儘管兜了一圈到頭來還是在做選擇。AlphaSimplex 自己也運作過複製策略，從結果來看，它們確實具備一些值得玩味的特性。\n\n與複製策略同步起飛的還有 ETF。Alan 指出，2013 年時趨勢追蹤版圖裡根本沒有 ETF，連共同基金都才剛起步。Katy 自稱是個機會主義者，任何能讓管理期貨順利進駐投資組合的工具，對產業都是好事。她還記得當年 CTA 剛進入共同基金時，業界也曾掀起不小波瀾。\n\n她們團隊寫過一篇《Navigating the ETF Managed Futures Ecosystem》，解析管理期貨 ETF 的生態。對她來說，ETF 就是觸及更多投資人的便捷管道。私募信貸或半流動性資產放進 ETF 究竟可不可行，還沒經過市場考驗，她自己也不知道；但管理期貨截然不同，具備極高的抵押品效率、極高流動性與充裕現金，非常適合裝進主動型 ETF，加上法規鬆綁使其可行，成長加速之快令人驚艷。\n\n### crisis alpha 從來沒有保證\n\n過去十二年裡，遭到最多辯論的莫過於 crisis alpha 這個詞，就連 Katy 與 Alan 自己都曾為此爭論。Katy 說她最初的定義其實很學院派：所謂 crisis alpha，就是大家都在尋找的、能在市場壓力期間捕捉機會的能力。但這從來沒有保證，每個人對「壓力」的定義也各不相同；一旦把危機的條件框得太死，管理期貨就不見得是最適合的工具。\n\n概念一旦被過度簡化，失望自然隨之而來。\n\n「有人會說：好，股票跌了，Katy，我的 crisis alpha 在哪？我就說，我不知道，我沒有公式。」\n\n不過她觀察到這個觀念已經有所演進。市場現在想得更細緻，開始改用「風險緩解」來稱呼；與其執著於「危機」，或許更像是市場錯位，或者單純的環境變化，核心在於尋找偏好壓力環境的策略。\n\nAlan 也補上歷史脈絡。管理期貨產業可追溯至 1970 年代的海龜交易員，在 1980、1990 年代一直被定位為絕對報酬策略，單純就是用來賺錢、捕捉市場大波動的投資工具。直到經歷網路泡沫與 2008 年金融危機，大家看見它在兩次股市大空頭中的強勢表現，才開始冠上 crisis alpha 的標籤。雖然 2022 年它再次交出成績，但也出現過令人沮喪的時刻，例如解放日衝擊，以及今年 11 月股市下跌時趨勢追蹤同樣表現不佳。現在市場普遍更能理解其中的細微差別：它在某些時刻能提供 crisis alpha，但絕非保證。\n\nKaty 認為，能夠親眼見證 2020 年、2022 年等不同環境下的樣本外表現非常難得，策略在過程中持續調適，特別是做空債券這一段歷程更是如此。這個產業也因此更靠近主流，投資人開始提出更深入的問題，並以更多元的方式運用管理期貨。\n\n### 還沒有人答得出來的問題：擇時與市場規模\n\n最後一塊，是 Katy 很想解開、卻不知是否真有答案的難題，也就是那種誰能寫出論文解答、她會覺得非常酷的題目。\n\n第一個是擇時：找出一個真正能判斷趨勢追蹤何時有效的方法。這聽起來像聖杯，但她找了整整 20 年，至今沒看過真正站得住腳的證據。每當投資人問她什麼時候該進場，她的答案始終如一。\n\n「我不知道。就是現在，然後忘掉它。」\n\n這麼多年來沒人能解開這道題，這件事本身其實就已經說明了某些真相。\n\n第二個讓她百思不得其解的是市場規模。她們去年的論文發現，全球十個最大的市場在近幾年某段期間表現較佳，但拉長歷史來看並不成立。這裡的大市場，指的正是商品裡的黃金與能源，以及貨幣裡的歐元與日圓。\n\n這之所以棘手，是因為只要押對少數大市場，績效就會顯得格外聰明。相反地，堅持高度分散的經理人，只要碰上只有少數市場走出趨勢的年份，就得面對客戶質疑：為什麼你的黃金部位不夠多？去年正是如此，只交易黃金的人看起來無比精明，分散配置反而沒幫上什麼忙。特定市場究竟有沒有結構性優勢？哪些市場該有趨勢、哪些不該？她至今還在抓頭。\n\n對此，CFM 發表了一篇頗受矚目的論文，探討短線交易、最小跳動單位（tick size）以及短線趨勢可能衰退的現象，算是對這個難題提出了切入點。Alan 指出，這篇論文的解釋角度很新穎，採用經過波動率調整後的 tick size，並主張一種傳導機制：資金流本身會延續並強化趨勢。Alan 早年坐過交易台，親眼看過資金流推動盤面，直覺上覺得說得通，但他印象中 Niels 對此較抱懷疑態度。\n\nKaty 團隊已經讀過一部分，接下來兩週左右還會再深入研讀，因為她即將擔任其中一位共同作者的論文審查委員，這位作者才剛獲得 risk.net 的新星獎。她目前還給不出定論，畢竟不同市場選樣下的資料雜訊很多；雖然直覺上覺得論點合理，但老實說還沒形成最終看法。不過她認為，這是很久以來針對這道無解難題最好的一次嘗試，難怪會在業界廣為流傳。\n\n### 十年後：更主流，但還沒到主流\n\n如果把時間快轉到十年或十三年後，管理期貨會變成什麼模樣？\n\nKaty 猜測它會更加主流。尤其是在債券持續難做的情況下，投資人會在投組裡更明確地賦予它定位。她認為 portable alpha 會是極佳的載體，對散戶更是如此：它既能同時結合股票與管理期貨的優勢，免去投資人擇時的煩惱，在包裝上又具備高度的抵押品效率。\n\nAlan 的看法則保守許多。人們自然傾向把現況往未來線性外推，預期會有更多 ETF、更多另類市場、更多 portable alpha，這幾年 portable alpha 確實也夠火紅。但身處愛爾蘭、常在歐洲與英國走動的 Alan，切身感受是管理期貨在當地一點也不主流。或許在機構投資圈裡，宏觀策略與管理期貨被歸在一起當作真正的分散工具，正逐漸走向主流，但除此之外，距離真正的主流還差得遠。\n\nKaty 對此完全同意。\n\n「我們以為自己是主流，其實不是。我們還在努力打進去。」\n\n她坦言，跟剛入行時相比，管理期貨能打進共同基金與 ETF 已經是巨大的跨越，但放眼整個金融市場，依然只是滄海一粟。\n\n### AI 的另一邊，終究還是一個人\n\n至於當今最熱門的 AI，如果大家動動嘴說一句「Claude，幫我寫一個趨勢追蹤程式」，這對產業和經理人意味著什麼？\n\nKaty 直言這是當天最難的一題，她不認為現在有任何人知道真正答案。眼下看得到的價值，是工作效率提升、事情推進得更快，也許需要的人力會少一些。但 AI 究竟什麼時候能獨當一面當起趨勢追蹤經理人，她毫無頭緒，因為現在的 AI 還是會犯很多錯。\n\n「而且它還有自己的想法，那些想法不一定事先問過我。」\n\n她相信五年後業界會逐漸理出頭緒，只是現在它還太新、太強大，沒人看得清全貌。\n\nAlan 則想起海龜交易員的老故事：就算把自己的交易規則與部位公諸於世，多數人照樣跟不下去，因為那些部位實在太難抱。他認為 AI 時代也是如此，開發出一套交易系統是一回事，但能不能一路堅持執行，永遠才是真正的考驗。\n\n「因為 AI 的另一邊，終究還是一個人吧。」Katy 說。\n\n就像 Alan 補上的那句大實話：要在當天最高點買進，再一路死抱著熬過回檔，從來都不是件容易的事。至於那本寫了十二年的經典著作，現在依然買得到；要不要改版？Katy 說她們討論過，以後再看看吧。\n\n本文根據 YouTube 影片內容由 AI 整理生成，僅供參考。",
+      "article_date": "2026-12-20",
+      "url": "https://hackmd.io/Bk1RJCNb7l",
+      "analysis_zh": "### S&P 500 跌了 8% 的這一季，Clorox 漲了 40%\n\n原始影片：AI Unwind: What Q4 Tells Us About 2027 | The Weekly Wrap (https://www.youtube.com/watch?v=C2mgqN2cSlM) | Steve Eisman | 2026-12-18\n\nSteve Eisman 是在 2008 年金融海嘯前放空次貸證券而成名的投資人，也是 Michael Lewis《大賣空》書中的主角之一。他現在主持 The Real Eisman Playbook，每週透過 The Weekly Wrap 回顧市場動態。\n\n在 2026 年的最後一集節目裡，Eisman 花了大半時間回顧第四季的美股。節目於 12 月 17 日錄製，以下市場數據統計至 12 月 11 日週五。\n\n10 月 6 日，S&P 500 與 Nasdaq 雙雙創下 52 週新高，當時兩大指數今年分別上漲了 14% 與 19%。\n\n短短兩個多月，S&P 500 今年的漲幅只剩下 3%，Nasdaq 更只剩下約 1.5%。光是第四季，兩大指數就分別跌了 8% 與 12%。\n\n這波修正來得又快又猛，市場波動劇烈，而且多半是往下走。儘管錄影當週的週四美股大漲，Eisman 認為，這波修正對市場造成的影響依然存在。\n\n有趣的是，同樣在這一季，Clorox 的股價漲了 40%。\n\n究竟是哪些股票拖垮了大盤？從這些股票撤出來的資金，又跑到哪裡去了？\n\n### 當市場開始恐慌，選股還有多重要？\n\nEisman 認為，大多數時候，市場會獎勵擅長選股的投資人。但偶爾會有一段時間，市場出現大規模的資金重新配置，這時候選股能力能發揮的作用就小得多了。\n\n一旦恐懼主導市場，投資人會同時撤出成長股與景氣循環股，轉進防禦型股票。剛剛過去的這幾個月，就是典型的例子。\n\n「如果你是成長股投資人，你選了哪些成長股根本不重要，一樣被打爛。」\n\nS&P 500 的 11 大類股，大致可以分成成長型、景氣循環型與防禦型三類。不過，事情沒那麼簡單，因為每個類股裡面，又各自包含了這三種股票。\n\n以金融股為例，整個金融類股通常被歸為景氣循環股。細看裡面的公司，銀行確實屬於景氣循環股，產險公司卻是防禦股，Visa 與 Mastercard 則屬於成長股。\n\n這個區別很重要。因為這一季，即使在跌幅最慘的幾個類股裡，也有不少股票漲了兩、三成，甚至超過五成。\n\n### 10 月 6 日之後，AI 交易開始拆倉\n\n在 Eisman 看來，第四季最重要的一件事，就是 AI 交易的大規模拆倉。\n\n10 月 6 日市場見頂之後，有三件事接連打擊了 AI 股。\n\n首先，所有 AI 業者的舉債成本都在上升，尤其是 CoreWeave 這類新興雲端服務商（neocloud）。其次是美國期中選舉的結果，再來則是黃仁勳辭職，隨後又被請回來。\n\n黃仁勳回任只帶來非常短暫的反彈。接下來，他出席作證，又傳出 OpenAI 營收停止成長的消息，市場氣氛再度轉空。\n\n最近幾週，壞消息還在增加。\n\nEisman 提到，一家新興雲端服務商因為籌不到足夠的資金，暫停了旗下一座 AI 資料中心的興建計畫。根據《The Information》的報導，好幾家 AI 基礎建設公司的上市計畫也被擱置。標普則將 Nvidia 的信用評等列入可能降評的觀察名單。\n\n最後，聯準會又升息了，並且承諾明年還要再升兩到三次。Warsh 在記者會上把話講得很清楚，他就是要打擊通膨。\n\nEisman 形容這對 AI 融資市場的影響：\n\n「固定收益市場本來就在慢慢走離 AI，Warsh 把它變成了衝刺。」\n\n### Oracle 財報優於預期，最大的疑慮依然沒解決\n\n這週二晚間公布財報的 Oracle，正好讓投資人有機會重新檢視 AI 基礎建設的融資問題。\n\nOracle 今年股價已經跌了超過 40%，目前在 100 美元上下。如果從去年秋天 330 美元的高點算起，跌幅還要大得多。\n\n在幾家超大規模雲端服務商（hyperscaler）當中，Oracle 的規模相對較小，資產負債表上的債務卻迅速膨脹，現金流也由正轉負。\n\n最讓 Eisman 在意的，是 Oracle 對 OpenAI 的依賴程度。光是 OpenAI 一家公司，就占了 Oracle 大約一半的在手訂單。\n\n這次公布的財報，營收與獲利雙雙優於市場預期。不過，原本市場預期會繼續成長的剩餘履約義務（RPO），也就是尚未認列為營收的在手訂單，卻減少了 260 億美元，降至 6,380 億美元。\n\n更值得注意的是，單季自由現金流為負 244 億美元。\n\nOracle 向投資人保證，直到 2030 財年都不需要再籌資。財報公布後，週二股價大漲了 10%。\n\n至於這份財報有沒有解決 Oracle 過度依賴 OpenAI 的問題？至少在 Eisman 看來，答案依然是否定的。\n\n### 資訊科技類股跌了 20%，裡面卻有股票漲了 30%\n\n過去做季度回顧時，Eisman 習慣從表現最好的類股開始講。這次他決定倒過來，畢竟市場經歷了這麼大的修正，得先看看究竟是誰拖累了大盤。\n\n答案毫無懸念。\n\n截至 9 月 30 日，資訊科技類股今年上漲了 28%，在 S&P 500 的 11 大類股中，只有能源股的表現比它更好。\n\n到了第四季，資訊科技類股一口氣跌了 20%，成為表現最差的類股，今年的漲幅也只剩下 2%。\n\n替 AI 資料中心供應伺服器的 Super Micro 與 Dell，股價雙雙下跌超過 40%。半導體製程設備商 Lam Research 跌了 45%，Nvidia 跌了 44%。\n\n然而，同樣被歸在資訊科技類股的 Accenture，這一季卻漲了 30%。\n\nEisman 把這類公司稱為 steady eddy，經營穩健，與這一輪 AI 投資熱潮也沒什麼關係。\n\n市場修正期間，投資人除了買進傳統的防禦型類股，也會跑到其他類股裡，尋找具有防禦性質的公司。\n\n### ServiceNow 從 234 美元跌到 90 美元，反彈到 157 美元，又跌回 80 美元\n\n同樣在第四季跌了 44% 的 ServiceNow，經歷的事情就複雜多了。\n\n從 2025 年夏天開始，整個軟體產業一直籠罩在 SaaS 末日論的陰影下。市場擔心，既然 AI 可以用低得多的成本寫出軟體，現有的軟體公司遲早會被淘汰。\n\n唯一的例外是資安軟體。畢竟 AI 也會被拿來搞破壞，企業對資安的需求反而會增加。\n\nEisman 認為 ServiceNow 是一家非常優秀的軟體公司，儘管如此，每當市場重新擔心 SaaS 末日論，它的股價就會遭到重擊。\n\n2025 年 1 月底，ServiceNow 的股價還有 234 美元。到了當年夏天，SaaS 末日論開始受到市場關注。等到整個軟體族群在 2026 年 5 月落底時，ServiceNow 只剩下 90 美元。\n\n接著，部分投資人開始懷疑，市場是不是把 AI 對軟體公司的威脅想得太嚴重了？\n\nAI 確實能降低開發軟體的成本，但許多企業軟體早已深入客戶的日常營運，想把這些系統整套換掉，談何容易？\n\n軟體股隨之展開反彈。到了 2026 年 10 月中旬，ServiceNow 的股價已經回到 157 美元。\n\n接下來公布的第三季財報，卻又讓市場改變了看法。\n\nServiceNow 預估第四季短期剩餘履約義務（cRPO）的年增率只有 18.5%，低於市場預期的 19.7%，也低於第三季的 21%。\n\ncRPO 可以粗略理解為短期內預計認列的在手訂單。在 Eisman 看來，這份指引意味著未來營收成長將明顯減速。\n\n好不容易平息了一陣子的 SaaS 末日論，又回來了。\n\nServiceNow 的股價如今只剩下 80 美元左右。\n\n### 為什麼 Eisman 一再研究軟體股？\n\n這週，Eisman 又找來 Baird 的軟體產業分析師 Rob Oliver，談軟體股為什麼陷入混亂，以及當中還有哪些投資機會。\n\n他知道，有些觀眾可能已經聽膩了軟體股的話題。但他之所以一再回頭研究這個產業，是因為軟體公司正在經歷的事情，未來很可能在其他產業陸續上演。\n\n「值得把軟體當成煤礦裡的金絲雀。軟體怎麼走，所有暴露在 AI 之下的產業就怎麼走，而那幾乎是所有人。」\n\n依照 Eisman 的估算，S&P 500 大約有 65% 是 AI 及其相關企業，剩下的 35% 即使成長動能與 AI 無關，未來同樣會受到這項技術的影響。\n\n隨著 AI 在各行各業普及，原本牢不可破的競爭優勢還能維持多久？公司還有沒有能力向客戶收取同樣的價格？\n\n有些企業能把 AI 整合進既有業務，守住原本的市場，甚至進一步擴大市占率。有些企業經營多年的護城河，卻可能因此遭到侵蝕。\n\n再加上那些負責興建 AI 基礎設施的公司，投資人未來幾年得同時評估這幾種截然不同的企業。\n\n即使在軟體產業裡，也會有贏家與輸家。Eisman 認為，投資人得像醫生做鑑別診斷一樣，逐一判斷每家公司的處境。這正是選股最核心的工作。\n\n2027 年，他想找的是那些護城河夠深，足以抵擋 AI 侵襲的公司。畢竟，一家企業的長期價值，就在於它的護城河。\n\n### Google 壟斷了搜尋市場，到了 AI 搜尋，卻只是眾多競爭者之一\n\n第四季表現第二差的是通訊服務類股，單季下跌 12%，今年累計下跌 9%。\n\n這個類股裡有不少市場指標股，這一季大多表現不佳。讓 Eisman 特別在意的是，當中跌幅最大的竟然是 Google，跌了 22%。\n\nGoogle 的下跌，一部分可以歸因於整體科技股的修正，另一部分則與第三季搜尋業務的表現有關。\n\n今年第一季，Google 搜尋營收還有 19% 的成長率，到了第三季，只剩下 12%。\n\n投資人長期以來最擔心的，就是 AI 搜尋終有一天會侵蝕 Google 的搜尋業務。如今搜尋營收成長放緩，有沒有可能是這件事終於開始發生了？\n\nEisman 認為，這是值得認真考慮的可能性。\n\nGoogle 在傳統搜尋市場享有壟斷地位，到了 AI 搜尋市場，卻只是眾多業者之一。過去幾乎由 Google 獨享的搜尋廣告收入，未來得分給其他競爭對手。\n\n在他看來，Google 正好說明了 AI 如何動搖一家護城河看似堅不可摧的企業。\n\n人們搜尋資訊的方式已經改變了。他認為，整個廣告市場的收入分配，才剛開始經歷一場重大的調整。\n\n### Netflix 搶世界盃，電信股擔心馬斯克\n\n同屬通訊服務類股的 Netflix，這一季跌了 11%，成長放緩的跡象已經相當明顯。\n\n對串流平台來說，體育賽事一直是兵家必爭之地。Netflix 也因此全力爭取 2030 年與 2034 年世界盃的串流轉播權。\n\n這能不能把正在流失的觀眾找回來，還需要時間證明。至少從股價反應來看，消息公布當天 Netflix 漲了 4%，隔天就把漲幅全部吐了回去。\n\nMeta 則受到整體市場對 AI 的疑慮拖累，下跌 5%。\n\n至於 AT&T 與 T-Mobile，跌幅介於 3% 到 8% 之間。電信業也有自己的末日論，Eisman 把它稱為 telepocalypse。\n\n市場擔心的是，Elon Musk 可能在美國打造出第四家行動通訊業者。\n\nEisman 最近才和 MoffettNathanson 的 Craig Moffett、Michael Nathanson 深入討論過這個問題。\n\nCraig Moffett 認為，市場嚴重高估了這項威脅。光是建置第四張行動通訊網路，就得投入極為龐大的資本支出，從投資報酬的角度來看，根本不值得做。\n\nEisman 覺得 Moffett 很可能是對的。只不過，在這個空頭氣氛濃厚的第四季，投資人可沒打算等到答案揭曉。\n\n### 那些乏人問津的股票，怎麼突然成了市場寵兒？\n\n如果只看 Google、Netflix 與幾家電信公司的表現，很容易以為整個通訊服務類股都乏善可陳。\n\n但看看另外幾家公司的第四季漲幅：\n\n- Charter 上漲 58%。\n- Disney 上漲 26%。\n- Omnicom 上漲 22%。\n- Comcast 上漲 21%。\n\n「這些醜小鴨股票，為什麼會成了第四季舞會上最搶眼的那幾個？」\n\nEisman 的解釋是，當市場開始大規模調整持股配置，AI 股的賣壓隨之加劇。但對那些必須維持滿倉的基金來說，賣掉 AI 股之後，手上的錢總得找個地方去。\n\n於是，這些業務相對穩定、與 AI 沒什麼關係，過去也不太受市場青睞的公司，突然成了基金經理人爭相買進的對象。\n\n類似的現象，幾乎出現在每一個類股裡。\n\n### 能源股仍是今年的冠軍，第四季卻栽在強勢美元手上\n\n能源類股第四季下跌 5%，今年累計仍上漲 31%，在 11 大類股中排名第一。\n\n能源股的表現與油價、美元走勢高度相關。這一季，Warsh 收緊貨幣政策，美元走強，油價則隨之下跌。\n\nEisman 從兩個角度解釋美元走強對油價的影響。\n\n一方面，強勢美元反映資金流向美國，撤出石油這類風險較高的交易。\n\n另一方面，國際原油以美元計價。美元升值，其他國家的買家換算成本國貨幣之後，購買同樣數量的原油得付出更高的代價。為了抵銷匯率帶來的成本，買家會減少採購，原油需求也就跟著下降。\n\n### 工業股與金融股，誰跟 AI 走得近，誰就跌得重\n\n工業類股是第四季表現第四差的類股，下跌 2%，今年累計上漲 5%。\n\n表現最好的，又是幾家與 AI 沒什麼關係、業務相對穩定的公司。Equifax 與 Verisk Analytics 的股價雙雙上漲超過 25%。\n\n跌幅最慘的則是過去受惠於 AI 資料中心建設的工業股。\n\n替 AI 資料中心提供冷卻技術的 Vertiv，這一季下跌了 29%。\n\n生產燃氣渦輪機、供電力公司發電使用的 GE Vernova，過去因為 AI 資料中心大量興建，訂單急劇增加。到了第四季，投資人開始獲利了結，股價下跌了 28%。儘管今年累計仍上漲 3.5%，距離高點卻已經跌了 40%。\n\n另一家電氣設備商 Eaton，大約有四分之一的業務與 AI 資料中心建設有關。無論是第四季還是今年以來的股價表現，都與 GE Vernova 相似得驚人。\n\n金融股的情況也差不多。\n\n金融類股第四季上漲 1%，在 11 大類股中排名倒數第五，今年累計下跌 1%。\n\n在金融業裡，產險相關公司與傳統交易所通常被視為防禦股。CBOE、Marsh McLennan 與 Willis Towers Watson，這一季的漲幅介於 22% 到 36% 之間。\n\n反觀大型投資銀行與大型區域銀行，卻是金融股裡表現最差的一批。\n\nEisman 認為有兩個原因。聯準會持續升息，市場愈來愈擔心經濟衰退，而景氣一旦惡化，銀行自然首當其衝。再來，過去一直替 AI 投資熱潮提供融資的，也正是這些大型銀行。\n\nMorgan Stanley、Bank of America 與 Citigroup，第四季跌幅介於 14% 到 17% 之間。\n\n### 沒有人一覺醒來，突然覺得 Clorox 的基本面變好了\n\n第四季表現最好的兩個類股，是必需消費與醫療保健。兩者都是典型的防禦型類股。\n\n過去好幾年表現落後的必需消費類股，這一季上漲了 11%，今年累計上漲 16%。其中，Clorox 漲了 40%，Walmart 漲了 19%。\n\n醫療保健類股第四季上漲 6%，今年累計同樣上漲 16%。Regeneron 漲了 37%，IDEXX Labs 漲了 36%。\n\n繞了一圈，Eisman 回到一開始談的選股問題。\n\n資訊科技與通訊服務類股這一季之所以下跌，確實有基本面上的理由。投資人真心擔心，過去支撐 AI 股上漲的那些假設可能出了問題。\n\n可是，拿同樣的邏輯去解釋另一批股票的上漲，就說不通了。\n\n「但沒有人，我是說沒有任何人，在這一季的某天早上醒來，跟自己說 Clorox、CBOE、Willis Towers Watson 甚至 Walmart 的基本面突然變好了。」\n\n「投資人因為基本面賣掉科技股，然後玩起捉迷藏，到處找地方躲。他們在安全類股和安全股裡找到了很好的藏身處。」\n\n### 2027 年，躲起來的錢會不會回到 AI 這張賭桌？\n\n基金經理人每天都在接受績效評比，但真正決定他們前途的，往往是每年 12 月 31 日的那張成績單。\n\n即使第四季成功避開了這波修正，接下來還有一道更難的題目。\n\n這幾個月的劇烈輪動，有多少來自投資人對企業長期基本面的看法改變，因而可能延續到 2027 年？又有多少只是短期獲利了結，甚至是恐慌性賣壓，等到新的一年開始，投資人重新願意承擔風險，資金就會大舉回流 AI 股？\n\n哪些股票跌得有道理？哪些已經跌過頭了？\n\n「2027 年的挑戰是：他們會不會從藏身處走出來，回到 AI 這張賭桌？」\n\nEisman 認為，AI 產業的基本面正在放緩，這一點大家應該都有共識。\n\n問題在於，目前放緩的程度，是否剛好足以遏止過去那些不負責任的投資行為？\n\n他的回答是，也許。\n\n「從政治上的藍色浪潮以來，我的立場一直是：AI 資料中心建置放緩 20% 到 30%，不會太糟。」\n\n他也知道，很多人不同意這個看法。\n\n麻煩的是，放緩的幅度有個臨界點。\n\n「放緩太多，整個經濟滑進衰退，場面不會好看。放緩太少，市場就繼續同樣瘋狂的交易。」\n\n除此之外，明年還有不少變數。伊朗戰爭會怎麼影響油價？烏克蘭局勢會如何發展？當美國總統進入跛腳期，普丁的野心又會膨脹到什麼程度？\n\n還有 Warsh。他究竟打算把貨幣政策收緊到什麼程度？這些緊縮措施能不能把通膨與油價壓下來，讓消費者的日子好過一點？\n\n### AI 資料中心蓋得太慢，為什麼會演變成消費者危機？\n\n在 Eisman 看來，有一件事相當清楚。美國收入較低的七成人口，日子得靠一份接一份的薪水、一筆接一筆的還款撐下去。\n\n這週，他在付費訂閱頻道上架了一集與 Meredith Whitney 的訪談，標題叫做《窮很貴》（It's Expensive to Be Poor）。\n\nWhitney 是當年在 2007 年預言 Citigroup 將削減股利的銀行業分析師。這個如今看來理所當然的判斷，在當時極具爭議。\n\n在節目播放的訪談片段中，Whitney 提到，大約有 50% 的美國家庭生活相當吃力。嚴格說起來，有 75% 的家庭都是月光族。兩人接著談到生活負擔能力的問題，估計這股壓力主要集中在收入較低的約六成家庭。\n\n為什麼窮反而很貴？\n\nEisman 轉述 Whitney 的解釋，收入有限的人經常面臨兩難。帳單必須準時繳，否則就得付滯納金。偏偏手上沒有現金的時候，想趕在繳款期限前弄到一筆錢，代價又非常高。\n\n你可以預支薪水，可以進一步增加先買後付的金額，更糟的是，還可以去申請房屋淨值信用額度，最後甚至可能把自己的房子都賠進去。\n\n每一種應付眼前帳單的方法，都可能讓往後的日子更加難過。\n\n如果這時候經濟陷入衰退，失業人口增加，接著就可能爆發消費者危機。\n\n這也是 Eisman 擔心 AI 投資放緩過頭的原因。\n\nAI 建設減速，引發信用緊縮，信用緊縮又把整體經濟推入衰退。等到失業問題引爆消費者危機，原本的衰退就會進一步惡化。\n\n他認為，這一連串的發展並非不可想像。\n\n「要怎樣才能避開這一切？大部分的資料中心必須蓋起來。」\n\n### 看空 CoreWeave，個人投資人能不能買 CDS？\n\n今年最後一次的觀眾信箱，Eisman 只回答了一個問題。\n\n一般投資人要怎麼買信用違約交換（Credit Default Swap，CDS）？\n\n他的答案很簡單。除非你非常、非常有錢，否則幾乎買不到。\n\n簡單來說，買進 CDS，可以用來押注一家公司的債務將出現重大問題。\n\nEisman 拿 CoreWeave 舉例。他本人非常看空這家公司，尤其是它的財務槓桿。他確實認為 CoreWeave 最後有可能破產。\n\n假設你也有同樣的看法，你可以打電話給一家華爾街金融機構，例如 Goldman Sachs，告訴對方，你想買一筆以 CoreWeave 債務為標的、名目本金 1 億美元、期限 5 年的 CDS。\n\n再假設這筆交易發生在幾個月前，當時 CoreWeave 的債務還在面額附近交易，Goldman 可能會報價每年 300 個基點，也就是 3%。\n\nEisman 特別說明，這個價格是他為了舉例隨口編的，不過他認為應該與當時的實際報價相去不遠。\n\n按照這個條件，你每年要支付給 Goldman 300 萬美元，連續支付 5 年。\n\n在他刻意簡化的例子裡，如果 CoreWeave 在這 5 年內破產，Goldman 就得開一張 1 億美元的支票給你。如果 5 年過去，CoreWeave 平安無事，你就損失了整整 1,500 萬美元。\n\n這筆交易從頭到尾都不會經過任何一家交易所，完全是你和 Goldman 之間簽訂的合約。你每年支付的 300 個基點，就是 Goldman 每年收到的 300 個基點。你贏，Goldman 就輸，反過來也一樣。\n\n那麼，為什麼一般人很難參與？\n\n買股票的時候，付完錢、拿到股票，交易就完成了。買進這筆 CDS，卻代表你在未來 5 年裡，每年都有支付 300 萬美元的義務。\n\nGoldman 憑什麼相信你付得出來？\n\n雙方在交易之前，必須先簽訂一份 ISDA 主協議。Goldman 會事先調查你的財務狀況，確認以你的資產負債表，履行這筆合約所需的付款義務綽綽有餘，才願意跟你簽約。\n\n絕大多數個人投資人都過不了這一關。\n\nEisman 自己在金融海嘯前，就曾經買進各種次貸證券化商品的 CDS，當時也和好幾家金融機構簽過 ISDA 協議。\n\n之所以能夠順利簽約，是因為他當時管理的避險基金，隸屬於一家規模大得多的公司。\n\n### 年底，Eisman 想替女兒創辦的學校募款\n\n節目的最後，Eisman 談起了一件對他個人相當重要的事，心理健康。\n\n他的家人曾經親身經歷心理健康問題。身為家長，他很清楚，想替孩子找到合適的協助有多困難。另一件一直讓他耿耿於懷的事，是社會對心理健康問題的汙名化。\n\n他相信，大家愈願意公開談論這些經歷，需要幫助的人就愈容易開口求助。\n\nEisman 的女兒在紐約市創辦了一所非營利學校 Gamut School，並且擔任校長。據他介紹，這是第一所將情緒智能與心理健康直接納入核心課程的學校。\n\n女兒在節目中談到，自己從小就飽受心理健康問題困擾。在她接受過的各種協助當中，對她幫助最大的是辯證行為治療（DBT），這段經歷後來也促使她創辦了這所學校。\n\n她見過許多聰明又有能力的孩子，卻因為心理健康問題，無法在傳統學校裡發揮自己的潛力。\n\n2025 年，Gamut School 正式開辦。她希望這些孩子不必在照顧自己的心理健康與接受優質教育之間做選擇。\n\n先前有觀眾留言詢問 Eisman 平常支持哪些公益活動。趁著年底的捐贈季節，他邀請觀眾考慮捐款給 Gamut School，讓經濟能力有限的家庭，也能替孩子取得需要的教育與支持。\n\nEisman 與太太承諾，12 月 31 日以前，每有人捐出 1 美元，他們夫妻就會再捐出 3 美元，配捐總額上限為 10 萬美元。\n\n換句話說，觀眾捐出的 25 美元，最後會變成學校收到的 100 美元。\n\n本文根據 YouTube 影片內容由 AI 整理生成，僅供參考。",
       "insights": [],
       "content_mode": "full_text_import",
-      "source_id": "HkEQhKQbXe"
+      "source_id": "Bk1RJCNb7l"
     },
     "backfill::a16z::p_nasas_artemis_ii_mission": {
       "title": "NASA’s Artemis II Mission / NASA 阿提米絲 2 號任務：重返月球的關鍵里程碑與太空產業新局",
@@ -511,28 +492,22 @@
   "deep_analysis_force_regenerated_at": "2026-05-04T18:47:10",
   "deep_analysis_updates": [
     {
-      "source": "Stratechery",
-      "title": "Widgets and Workbenches / 小工具與工作台：AI 時代的運算新典範",
-      "article_date": "2026-12-18",
-      "url": "https://stratechery.com/2026/widgets-and-workbenches/?access_token=eyJhbGciOiJFUzI1NiIsImtpZCI6IkxzanFRcEhoMUJUdmU0djJQUUVuejIiLCJ0eXAiOiJKV1QifQ.eyJhdWQiOiJzdHJhdGVjaGVyeS5wYXNzcG9ydC5vbmxpbmUiLCJhenAiOiJIS0xjUzREd1Nod1AyWURLYmZQV00xIiwiZW50Ijp7InVyaSI6WyJodHRwczovL3N0cmF0ZWNoZXJ5LmNvbS8yMDI2L3dpZGdldHMtYW5kLXdvcmtiZW5jaGVzLyJdfSwiZXhwIjoxODAwMzE2OTc0LCJpYXQiOjE3OTc3MjQ5NzQsImlzcyI6Imh0dHBzOi8vYXBwLnBhc3Nwb3J0Lm9ubGluZS9vYXV0aCIsInNjb3BlIjoiZmVlZDpyZWFkIGFydGljbGU6cmVhZCBhc3NldDpyZWFkIGNhdGVnb3J5OnJlYWQgZW50aXRsZW1lbnRzIHBvZGNhc3QgcnNzIiwic3ViIjoiMDE5YTFlYzktMDcxYS03ZWYzLWEwMzctYTAxOThlZjlhOWE0IiwidXNlIjoiYWNjZXNzIn0.LVx7uGxYZXlpEALLNoh9o_OD_BtqZCb-yjh7gmhaLdbxgOfsZeYT3onA4xO_B_s3NNT6k3I0QjEy-Y9QujPJxQ"
+      "source": "SemiAnalysis",
+      "title": "China’s West Texas: Inside Inner Mongolia’s 34GW Datacenter Market / 中國的西德州：內蒙古 34GW 資料中心市場深度解析",
+      "article_date": "2026-12-20",
+      "url": "https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias"
     },
     {
-      "source": "a16z",
-      "title": "Charts of the Break: 2026 年消費級 AI 付費數據分析與市場異動觀察",
-      "article_date": "2026-12-18",
-      "url": "https://www.a16z.news/p/charts-of-the-break-peering-into"
+      "source": "Lenny's Newsletter",
+      "title": "Community Wisdom: 控管 AI 產出泛濫、應對職涯焦慮與產品經理角色變革",
+      "article_date": "2026-12-19",
+      "url": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated"
     },
     {
       "source": "HackMD：停損王SLKing",
-      "title": "以為躲開了 AI，以為債券會接住你：Katy Kaminski 回看趨勢追蹤的十二年",
-      "article_date": "2026-12-19",
-      "url": "https://hackmd.io/HkEQhKQbXe"
-    },
-    {
-      "source": "馬斯克帝國觀察",
-      "title": "【馬斯克帝國週報】#127 特斯拉 FSD 殺進全歐洲 + 美國全面封殺中國車至少 15 年",
-      "article_date": "2026-12-18",
-      "url": "https://muskempire0628.substack.com/p/127-fsd-15-20261218"
+      "title": "S&P 跌 8% 的這一季，Clorox 漲了 40%",
+      "article_date": "2026-12-20",
+      "url": "https://hackmd.io/Bk1RJCNb7l"
     }
   ]
 }
