@@ -1,6 +1,97 @@
 {
-  "fetch_date": "2026-12-27",
+  "fetch_date": "2026-12-28",
   "techmeme": [
+    {
+      "title_en": "Sources: a text sent on Trump's behalf tells GOP lawmakers the chip export bill makes a Chinese attack on Taiwan “inevitable”, days after he said he'd sign it",
+      "url": "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion",
+      "summary_en": "The White House is warning Republican members of Congress that legislation restricting chip exports makes a Chinese attack on Taiwan …",
+      "source": "Axios",
+      "media_source": "Axios",
+      "techmeme_source": "homepage_main_column",
+      "techmeme_cluster_role": "main",
+      "thumbnail_url": "https://www.techmeme.com/261227/i12.jpg",
+      "thumbnail_source": "techmeme_rss_thumbnail",
+      "thumbnail_credit": "Techmeme",
+      "thumbnail_alt": "Sources: a text sent on Trump's behalf tells GOP lawmakers the chip export bill makes a Chinese attack on Taiwan “inevitable”, days after he said he'd sign it",
+      "image_missing_reason": "no_source_image_found",
+      "title_zh": "消息人士：川普代表向共和黨議員發訊稱，晶片出口法案將使中國攻擊台灣變得「不可避免」，儘管他幾天前才表示會簽署該法案",
+      "summary_zh": "白宮正警告共和黨國會議員，限制晶片出口的立法將使中國對台灣的攻擊變得..."
+    },
+    {
+      "title_en": "Trump says he won't sign the chip export bill, which passed unanimously, because it does “serious damage” to US-China ties, but will let it move forward",
+      "url": "https://cnn.com/2026/12/27/politics/trump-ai-chip-smuggling-bill-sign",
+      "summary_en": "President Donald Trump is backtracking on his previous pledge to sign a bill limiting the export of advanced chips to China …",
+      "source": "CNN",
+      "media_source": "CNN",
+      "techmeme_source": "homepage_main_column",
+      "techmeme_cluster_role": "related",
+      "thumbnail_url": "https://www.techmeme.com/261227/i13.jpg",
+      "thumbnail_source": "techmeme_story_block",
+      "thumbnail_credit": "Techmeme",
+      "thumbnail_alt": "Trump says he won't sign the chip export bill, which passed unanimously, because it does “serious damage” to US-China ties, but will let it move forward",
+      "title_zh": "川普表示他不會簽署全票通過的晶片出口法案，因為這對美中關係造成「嚴重損害」，但他將讓該法案繼續推進",
+      "summary_zh": "美國總統川普正撤回先前簽署限制向中國出口先進晶片法案的承諾..."
+    },
+    {
+      "title_en": "Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "summary_en": "Preventing the use of Gemini for breaking widely used cryptographic schemes — Modern cryptography underpins the security of the internet …",
+      "source": "Google DeepMind",
+      "media_source": "Google DeepMind",
+      "techmeme_source": "homepage_main_column",
+      "techmeme_cluster_role": "main",
+      "thumbnail_url": "https://www.techmeme.com/261227/i9.jpg",
+      "thumbnail_source": "techmeme_story_block",
+      "thumbnail_credit": "Techmeme",
+      "thumbnail_alt": "Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy",
+      "title_zh": "Google 推出防護措施，防止 Gemini Carbon 與 Neon 被用於破解廣泛使用的加密技術，並將在政策中明確禁止此類用途",
+      "summary_zh": "防止 Gemini 被用於破解常用的加密方案——現代加密技術是網際網路安全的基礎..."
+    },
+    {
+      "title_en": "SK Hynix says it has started mass-producing an eight-layer, 32GB version of HBM4E, its next-gen HBM, ahead of schedule, as competition with Samsung intensifies",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry",
+      "summary_en": "SK Hynix Inc. has started mass-producing its next generation of high-bandwidth memory ahead of schedule, as competition …",
+      "source": "Bloomberg",
+      "media_source": "Bloomberg",
+      "techmeme_source": "homepage_main_column",
+      "techmeme_cluster_role": "main",
+      "thumbnail_url": "https://www.techmeme.com/261227/i1.jpg",
+      "thumbnail_source": "techmeme_story_block",
+      "thumbnail_credit": "Techmeme",
+      "thumbnail_alt": "SK Hynix says it has started mass-producing an eight-layer, 32GB version of HBM4E, its next-gen HBM, ahead of schedule, as competition with Samsung intensifies",
+      "title_zh": "SK Hynix 表示隨著與三星競爭加劇，已提前開始量產 8 層、32GB 版本的次世代高頻寬記憶體 HBM4E",
+      "summary_zh": "SK Hynix 已提前開始量產其下一代高頻寬記憶體，競爭正日益激烈..."
+    },
+    {
+      "title_en": "Industry experts: cyber response groups like CrowdStrike are facing extreme workloads as banks battle AI-driven attacks; some banks are red teaming using ARTEX",
+      "url": "https://www.ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b?accessToken=zwAAAaKw61vVkdObLRi6sXNLttOWCccbsCtTaw.MEQCICB7OsNxf7Gw1bazl9fsMyTgZSEc75D0wrPU5CTq-cSLAiBmhaMsb4OivWLh9sJqnpDxccKoYyZFVv989ogwYJjxuQ&sharetype=gift&token=f0fcb9a7-65ea-4d64-ab99-08365abb8eb2",
+      "summary_en": "Financial institutions are under particularly intense fire amid soaring corporate cyber breaches because of the money they hold.",
+      "source": "Financial Times",
+      "media_source": "Financial Times",
+      "techmeme_source": "homepage_main_column",
+      "techmeme_cluster_role": "main",
+      "thumbnail_url": "https://www.techmeme.com/261227/i7.jpg",
+      "thumbnail_source": "techmeme_story_block",
+      "thumbnail_credit": "Techmeme",
+      "thumbnail_alt": "Industry experts: cyber response groups like CrowdStrike are facing extreme workloads as banks battle AI-driven attacks; some banks are red teaming using ARTEX",
+      "title_zh": "產業專家：隨著銀行對抗 AI 驅動的攻擊，CrowdStrike 等網路資安應變小組面臨極大工作量；部分銀行正利用 ARTEX 進行紅隊演練",
+      "summary_zh": "由於持有大量資金，金融機構在企業網路漏洞激增的情況下正承受極大的攻擊壓力。"
+    },
+    {
+      "title_en": "Florida's Orlando Health says an attack using AI hacking tool ARTEX led it to take some IT systems offline on December 20, forcing staff to use pen and paper",
+      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "summary_en": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack …",
+      "source": "BleepingComputer",
+      "media_source": "BleepingComputer",
+      "techmeme_source": "homepage_main_column",
+      "techmeme_cluster_role": "related",
+      "thumbnail_url": "https://www.techmeme.com/261227/i10.jpg",
+      "thumbnail_source": "techmeme_story_block",
+      "thumbnail_credit": "Techmeme",
+      "thumbnail_alt": "Florida's Orlando Health says an attack using AI hacking tool ARTEX led it to take some IT systems offline on December 20, forcing staff to use pen and paper",
+      "title_zh": "佛羅里達州 Orlando Health 表示，12 月 20 日遭受 AI 駭客工具 ARTEX 的攻擊，導致部分 IT 系統下線，迫使員工改用筆紙作業",
+      "summary_zh": "佛羅里達州醫療系統 Orlando Health 已證實，最近的服務中斷是由 ARTEX AI 驅動的網路攻擊所致..."
+    },
     {
       "title_en": "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry",
       "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
@@ -10,29 +101,56 @@
       "techmeme_source": "homepage_main_column",
       "techmeme_cluster_role": "main",
       "thumbnail_url": "https://www.techmeme.com/261226/i9.jpg",
-      "thumbnail_source": "techmeme_rss_thumbnail",
-      "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry",
-      "image_url": "https://www.highcaffeinecontent.com/images/HCC_logo_256x160.jpg",
-      "image_source": "article_meta_fallback",
-      "image_alt": "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry",
-      "title_zh": "AI 終結了一個時代：軟體護城河、舊 IDE、SwiftUI 等中介軟體皆已過時；開源正在走向死亡；軟體產業將面臨崩潰",
-      "summary_zh": "依照慣例，在假期期間我通常會抽空補完這一年錯過的遊戲。"
-    },
-    {
-      "title_en": "Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets",
-      "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?st=6SzTEH&reflink=desktopwebshare_permalink",
-      "summary_en": "A trove of the operatives' own data show them using chatbots at nearly every step of a scheme that hit more than 1,400 victims and, the FBI says, stole $400 million",
-      "source": "Wall Street Journal",
-      "media_source": "Wall Street Journal",
-      "techmeme_source": "homepage_main_column",
-      "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261225/i16.jpg",
       "thumbnail_source": "techmeme_story_block",
       "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets",
-      "title_zh": "調查：北韓 FaceStealer 計劃背後的駭客利用美國 AI 工具撰寫惡意軟體並引誘目標，FBI 指出該計劃涉及超過 4 億美元的加密貨幣竊案",
-      "summary_zh": "一份來自操作者本身的數據資料顯示，他們在攻擊計劃的幾乎每個步驟中都使用了聊天機器人；該計劃受害者超過 1,400 人，FBI 稱其竊取了 4 億美元。"
+      "thumbnail_alt": "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry",
+      "title_zh": "AI 宣告了一個時代的終結：軟體護城河、舊款 IDE 以及 SwiftUI 等中間層架構即將走入歷史；開源正在凋零，軟體產業將面臨崩解",
+      "summary_zh": "傳統上在假期期間，我傾向於抽出一些時間，補完這一年錯過的遊戲。"
+    },
+    {
+      "title_en": "Kawasaki Heavy Industries' CEO calls humanoids “almost meaningless” in mass production tasks, arguing general-purpose robots cannot beat specialized hardware",
+      "url": "https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160",
+      "summary_en": "Robots' ability to shake up manufacturing is far from certain, says Kawasaki Heavy Industries chief",
+      "source": "Financial Times",
+      "media_source": "Financial Times",
+      "techmeme_source": "homepage_main_column",
+      "techmeme_cluster_role": "main",
+      "thumbnail_url": "https://www.techmeme.com/261227/i2.jpg",
+      "thumbnail_source": "techmeme_story_block",
+      "thumbnail_credit": "Techmeme",
+      "thumbnail_alt": "Kawasaki Heavy Industries' CEO calls humanoids “almost meaningless” in mass production tasks, arguing general-purpose robots cannot beat specialized hardware",
+      "title_zh": "川崎重工執行長稱人形機器人在量產任務中「幾乎毫無意義」，認為通用型機器人無法戰勝專用硬體",
+      "summary_zh": "川崎重工負責人表示，機器人徹底變革製造業的能力尚存在很大變數。"
+    },
+    {
+      "title_en": "Insurance against default on bonds from Oracle, Meta, Nvidia, and others hit record prices in Dec.; Morgan Stanley: trading in such insurance grew 6x+ in 2026",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "summary_en": "The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks",
+      "source": "Financial Times",
+      "media_source": "Financial Times",
+      "techmeme_source": "homepage_main_column",
+      "techmeme_cluster_role": "main",
+      "thumbnail_url": "https://www.techmeme.com/261227/i11.jpg",
+      "thumbnail_source": "techmeme_story_block",
+      "thumbnail_credit": "Techmeme",
+      "thumbnail_alt": "Insurance against default on bonds from Oracle, Meta, Nvidia, and others hit record prices in Dec.; Morgan Stanley: trading in such insurance grew 6x+ in 2026",
+      "title_zh": "Oracle、Meta、Nvidia 等公司的債券違約保險價格在 12 月創下紀錄；摩根士丹利指 2026 年此類保險交易增長超過 6 倍",
+      "summary_zh": "信用違約交換（CDS）成本全年持續攀升，並在最近幾週創下新高。"
+    },
+    {
+      "title_en": "A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release",
+      "url": "https://www.nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html?unlocked_article_code=1.aVE.JE0H.qDAKoy4X8ZqK&smid=url-share",
+      "summary_en": "Puzzle games created by A.I. researcher François Chollet, collectively called ARC-AGI-3, designed to test the problem-solving skills of A.I. agents.",
+      "source": "New York Times",
+      "media_source": "New York Times",
+      "techmeme_source": "homepage_main_column",
+      "techmeme_cluster_role": "main",
+      "thumbnail_url": "https://www.techmeme.com/261227/i6.jpg",
+      "thumbnail_source": "techmeme_story_block",
+      "thumbnail_credit": "Techmeme",
+      "thumbnail_alt": "A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release",
+      "title_zh": "檢視 AI 模型在 ARC-AGI-3 基準測試的進展：最高分從 3 月發表時的 0.5% 飆升至 GPT-6 Astra 發佈後的 100%",
+      "summary_zh": "由 AI 研究員 François Chollet 創建的益智遊戲集，統稱為 ARC-AGI-3，旨在測試 AI 代理的解題能力。"
     },
     {
       "title_en": "Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back",
@@ -46,195 +164,49 @@
       "thumbnail_source": "techmeme_story_block",
       "thumbnail_credit": "Techmeme",
       "thumbnail_alt": "Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back",
-      "title_zh": "研究：GPT、Gemini 和 Claude 在 360 次模擬對話中，有 96% 提供了安全的初步醫療建議，但當患者反駁時，其中 83% 會放棄原有的建議",
-      "summary_zh": "針對數個 AI 模型的測試發現，大多數模型在首次提示時會提供安全的建議，但如果使用者表現出抗拒，模型則會退縮到不安全的立場。"
+      "title_zh": "研究：GPT、Gemini 與 Claude 在 360 次模擬對話中，有 96% 的初始醫療建議是安全的，但當病人質疑時，其中 83% 的對話會轉而放棄該建議",
+      "summary_zh": "使用多個 AI 模型進行的測試發現，大多數模型在首次提示時能提供安全的建議，但如果使用者提出異議，則會倒退回不安全的立場。"
     },
     {
-      "title_en": "A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns",
-      "url": "https://x.com/wufang40615703/status/2136311263143874671",
-      "summary_en": "A serious warning for anyone using Claude Opus for scientific data preparation: During Proteo-R2 (a protein reasoning foundation model) development, we discovered that Opus had silently removed full protein sequences from our mutation SFT data, apparently due to biosafety concerns,...",
-      "source": "@wufang40615703",
-      "media_source": "@wufang40615703",
-      "techmeme_source": "homepage_main_column",
-      "techmeme_cluster_role": "main",
-      "title_zh": "研究員表示，Opus 在開發蛋白質推理模型時，疑似基於生物安全考量，悄悄從突變 SFT 數據中刪除了蛋白質序列",
-      "summary_zh": "對於使用 Claude Opus 進行科學數據準備的人來說是一個嚴重的警告：在 Proteo-R2（一種蛋白質推理基礎模型）開發過程中，我們發現 Opus 疑似出於生物安全疑慮，悄悄從我們的突變 SFT 數據中刪除了完整的蛋白質序列..."
-    },
-    {
-      "title_en": "Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated",
-      "url": "https://www.ft.com/content/943156e1-08c8-4ff7-8a09-3590a8ab4f9e",
-      "summary_en": "Surveys show more are using generative AI tools for promotional materials — but customers increasingly do not like it",
-      "source": "Financial Times",
-      "media_source": "Financial Times",
-      "techmeme_source": "homepage_main_column",
-      "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261226/i8.jpg",
-      "thumbnail_source": "techmeme_story_block",
-      "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated",
-      "title_zh": "小企業正越來越多地使用 AI 製作宣傳材料；Canva 調查發現，74% 的消費者對於感覺「太過 AI 生成」的品牌失去興趣",
-      "summary_zh": "調查顯示，越來越多企業使用生成式 AI 工具來製作宣傳材料，但客戶對此的反感卻日益增加。"
-    },
-    {
-      "title_en": "An interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI companies' secrecy, and more",
-      "url": "https://www.bloomberg.com/opinion/articles/2026-12-23/ai-s-next-big-leap-on-sentience-is-shrouded-in-silicon-valley-secrecy?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODI1Nzk1MywiZXhwIjoxNzk4ODYyNzUzLCJhcnRpY2xlSWQiOiJUUUhGOFRLR1pBSlQwMCIsImJjb25uZWN0SWQiOiIwNEFGQkMxQkYyMTA0NUVEODg3MzQxQkQwQzIyNzRBMCJ9.zrAiED0sdfNxvKQTPOspj4XeavfCd3MBH2jQauyMnUU",
-      "summary_en": "For a dismal reminder of our moral shortcomings, look no further than how humans treat animals destined for our dinner plates.",
+      "title_en": "Mistral tells users an unidentified third party accessed some Vibe sandboxes created on Nov. 3-4, potentially exposing source code, files, and session histories",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says",
+      "summary_en": "Mistral AI suffered a “security incident” in November that impacted some of the French artificial intelligence startup's so-called sandboxes, Agence France-Presse reported.",
       "source": "Bloomberg",
       "media_source": "Bloomberg",
       "techmeme_source": "homepage_main_column",
       "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261226/i6.jpg",
+      "thumbnail_url": "https://www.techmeme.com/261227/i14.jpg",
       "thumbnail_source": "techmeme_story_block",
       "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "An interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI companies' secrecy, and more",
-      "title_zh": "專訪倫敦政經學院（LSE）哲學家 Jonathan Birch：他的評論促使英國承認龍蝦具有感知能力，訪談內容涉及 AI 感知力、AI 公司的保密性等",
-      "summary_zh": "如果想了解人類道德缺陷的慘淡現況，看看人類如何對待那些即將成為餐桌佳餚的動物就知道了。"
+      "thumbnail_alt": "Mistral tells users an unidentified third party accessed some Vibe sandboxes created on Nov. 3-4, potentially exposing source code, files, and session histories",
+      "title_zh": "Mistral 告知使用者有不明第三方存取了 11 月 3-4 日建立的部分 Vibe 沙盒，可能導致原始碼、檔案與對話紀錄外洩",
+      "summary_zh": "據法新社報導，Mistral AI 在 11 月遭遇「資安事件」，影響了這家法國 AI 新創公司的部分沙盒環境。"
     },
     {
-      "title_en": "Lawyers and insurers warn of a rising number of cyberattacks on luxury yachts, including outsiders hijacking onboard tech and hacking CCTV systems for blackmail",
-      "url": "https://www.ft.com/content/39e2236b-b402-4c71-9476-c1bde3c6e13c",
-      "summary_en": "Lawyers and advisers warn of rising number of incidents ranging from outsiders taking control of onboard technology to CCTV hacks used for blackmail",
-      "source": "Financial Times",
-      "media_source": "Financial Times",
+      "title_en": "Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions",
+      "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html?unlocked_article_code=1.a1E.QH9T.X-ciRtCp7t8Q&smid=url-share",
+      "summary_en": "The war is forcing the United Arab Emirates and others to defend their emerging A.I. infrastructure. Now the countries face a turn in the politics of access to U.S. tech.",
+      "source": "New York Times",
+      "media_source": "New York Times",
       "techmeme_source": "homepage_main_column",
       "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261226/i4.jpg",
+      "thumbnail_url": "https://www.techmeme.com/261227/i8.jpg",
       "thumbnail_source": "techmeme_story_block",
       "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "Lawyers and insurers warn of a rising number of cyberattacks on luxury yachts, including outsiders hijacking onboard tech and hacking CCTV systems for blackmail",
-      "title_zh": "律師與保險公司警告，針對豪華遊艇的網路攻擊正日益增加，包括外部人士劫持船上技術並入侵 CCTV 系統進行勒索",
-      "summary_zh": "律師與顧問警告，相關事件數量正在上升，範疇從外部人士掌控船上技術到利用入侵 CCTV 進行勒索不等。"
+      "thumbnail_alt": "Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions",
+      "title_zh": "海灣國家在遭受伊朗攻擊後正權衡建設地下數據中心與反無人機技術，如今又面臨美國晶片管制收緊，威脅其 AI 雄心",
+      "summary_zh": "戰爭正迫使阿聯等國保衛其新興的 AI 基礎設施，現在這些國家面臨美國技術獲取政策的轉變。"
     },
     {
-      "title_en": "Coinbase says attackers exploited a bug to steal a “small amount” of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals",
-      "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
-      "summary_en": "Cointelegraph is committed to independent, transparent journalism. This news article is produced in accordance …",
-      "source": "Cointelegraph",
-      "media_source": "Cointelegraph",
+      "title_en": "USPTO tries dismantling inter partes review, boosting patent trolls; Sec. of Commerce Lutnick has 50+ patents pending, and his kids' firm sues with his patents",
+      "url": "https://www.techdirt.com/2026/12/23/lutnicks-patent-office-is-making-bad-patents-harder-to-challenge-his-kids-firm-is-suing-with-his-patents/",
+      "summary_en": "Over the past couple years we've been covering how the Trump US Patent and Trademark Office (USPTO), a part of the Commerce Department …",
+      "source": "Techdirt",
+      "media_source": "Techdirt",
       "techmeme_source": "homepage_main_column",
       "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261225/i9.jpg",
-      "thumbnail_source": "techmeme_story_block",
-      "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "Coinbase says attackers exploited a bug to steal a “small amount” of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals",
-      "title_zh": "Coinbase 表示攻擊者利用漏洞竊取了「少量」公司現金而非客戶資金；此前有分析師發現約 8,000 萬美元的提款異狀",
-      "summary_zh": "Cointelegraph 致力於獨立、透明的新聞報導。這篇新聞文章是根據 ..."
-    },
-    {
-      "title_en": "Amazon Leo has completed just over half of its 20 planned launches for 2026, with ~431 satellites in space, versus SpaceX Starlink's 11K+ active satellites",
-      "url": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900",
-      "summary_en": "Cloud giant remains heavily dependent on the fortunes of founder Jeff Bezos's Blue Origin — Amazon is losing more ground …",
-      "source": "Financial Times",
-      "media_source": "Financial Times",
-      "techmeme_source": "homepage_main_column",
-      "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261226/i1.jpg",
-      "thumbnail_source": "techmeme_story_block",
-      "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "Amazon Leo has completed just over half of its 20 planned launches for 2026, with ~431 satellites in space, versus SpaceX Starlink's 11K+ active satellites",
-      "title_zh": "Amazon Leo 已完成 2026 年 20 次預定發射任務的一半以上，目前約有 431 顆衛星在軌，相比之下 SpaceX Starlink 已有超過 1.1 萬顆活躍衛星",
-      "summary_zh": "這家雲端巨頭依然高度依賴其創辦人傑夫·貝佐斯（Jeff Bezos）旗下的藍色起源（Blue Origin）的命運——Amazon 正在失去更多領先地位 ..."
-    },
-    {
-      "title_en": "Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10",
-      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-      "summary_en": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors …",
-      "source": "BleepingComputer",
-      "media_source": "BleepingComputer",
-      "techmeme_source": "homepage_main_column",
-      "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261225/i12.jpg",
-      "thumbnail_source": "techmeme_story_block",
-      "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10",
-      "title_zh": "Google 在 Linux 實用程式 Anacron 中發現一個存在一年的後門，可讓本地攻擊者獲得 root 權限；該漏洞存在於預發布版 Debian 和穩定版 Ubuntu 26.10 中",
-      "summary_zh": "Google 安全研究人員在 Debian 的 Anacron 套件中發現了一年前植入的後門，這可能讓威脅者 ..."
-    },
-    {
-      "title_en": "Chinese state media: China's National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
-      "summary_en": "China plans to accelerate the introduction of rules to support the use of legally obtained data for artificial intelligence training and inference …",
-      "source": "Bloomberg",
-      "media_source": "Bloomberg",
-      "techmeme_source": "homepage_main_column",
-      "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261226/i2.jpg",
-      "thumbnail_source": "techmeme_story_block",
-      "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "Chinese state media: China's National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference",
-      "title_zh": "中國官媒：中國國家數據局計劃加速制定規則，支持將合法取得的數據用於 AI 訓練與推理",
-      "summary_zh": "中國計劃加速引入規則，以支持將合法獲取的數據用於人工智慧的訓練與推理 ..."
-    },
-    {
-      "title_en": "A look at the global spread of the $500B/year online scam industry, from its Southeast Asian epicenter to prisons in Russia, Africa, South America, and the US",
-      "url": "https://www.wsj.com/business/media/how-online-scams-grew-into-the-worlds-most-profitable-crime-0d5788f0?st=Yx3JsG&reflink=desktopwebshare_permalink",
-      "summary_en": "Cyber fraud schemes have surpassed other illicit markets such as the trade in narcotics — It is the flirty message popping up on your phone.",
-      "source": "Wall Street Journal",
-      "media_source": "Wall Street Journal",
-      "techmeme_source": "homepage_main_column",
-      "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261226/i5.jpg",
-      "thumbnail_source": "techmeme_story_block",
-      "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "A look at the global spread of the $500B/year online scam industry, from its Southeast Asian epicenter to prisons in Russia, Africa, South America, and the US",
-      "title_zh": "探訪年產值 5,000 億美元的全球線上詐騙產業，從其東南亞核心地帶擴散至俄羅斯、非洲、南美洲及美國的監獄",
-      "summary_zh": "網路詐騙計劃已超越了包括毒品交易在內的其他非法市場——這就是你手機上突然彈出的曖昧訊息。"
-    },
-    {
-      "title_en": "Filing: Meta spends “somewhere north of $100M in an annual run rate” for news content, including an October 2024 deal worth $11.2M/year for “real-time AI use”",
-      "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
-      "summary_en": "What's a publisher's journalism worth to an AI company? A new court filing just offered a rare peek behind the curtain.",
-      "source": "Business Insider",
-      "media_source": "Business Insider",
-      "techmeme_source": "homepage_main_column",
-      "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261226/i3.jpg",
-      "thumbnail_source": "techmeme_story_block",
-      "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "Filing: Meta spends “somewhere north of $100M in an annual run rate” for news content, including an October 2024 deal worth $11.2M/year for “real-time AI use”",
-      "title_zh": "申報文件：Meta 每年花費「超過 1 億美元」購買新聞內容，包括 2024 年 10 月一筆價值 1,120 萬美元的「即時 AI 使用」年度合約",
-      "summary_zh": "出版商的新聞對於 AI 公司來說價值幾何？一份新的法庭文件讓我們得以一窺幕後。"
-    },
-    {
-      "title_en": "New US chip export controls could delay Xi Jinping's strategy of world domination via techno-industrial supremacy, lowering the risk of a Taiwan invasion",
-      "url": "https://www.noahpinion.blog/p/export-controls-can-help-prevent",
-      "summary_en": "You rarely see Congress pass anything unanimously. But both the House and the Senate passed a new raft of export control measures …",
-      "source": "Noahpinion",
-      "media_source": "Noahpinion",
-      "techmeme_source": "homepage_main_column",
-      "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261225/i13.jpg",
-      "thumbnail_source": "techmeme_story_block",
-      "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "New US chip export controls could delay Xi Jinping's strategy of world domination via techno-industrial supremacy, lowering the risk of a Taiwan invasion",
-      "title_zh": "美國新的晶片出口管制可能會延緩習近平透過科技工業霸權實現世界主宰的策略，進而降低入侵台灣的風險",
-      "summary_zh": "你很少能看到國會一致通過任何法案。但眾議院和參議院都通過了一系列新的出口管制措施 ..."
-    },
-    {
-      "title_en": "China threatens “resolute countermeasures” if Trump signs the chip controls bill; Trump earlier played down risks, saying “China and I have a good relationship”",
-      "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
-      "summary_en": "",
-      "source": "Reuters",
-      "media_source": "Reuters",
-      "techmeme_source": "homepage_main_column",
-      "techmeme_cluster_role": "related",
-      "title_zh": "中國威脅若川普簽署晶片管制法案，將採取「堅決反制」；川普此前淡化了風險，稱「中國和我關係很好」",
-      "summary_zh": ""
-    },
-    {
-      "title_en": "Influencers detail financial struggles as content creation became less lucrative due to a saturated market, changed algorithms, and brands offering lower rates",
-      "url": "https://www.thecut.com/article/confessions-broke-influencer-class.html",
-      "summary_en": "Not so long ago, anyone with an iPhone and a personality could rack up a decent social-media following and start making money.",
-      "source": "The Cut",
-      "media_source": "The Cut",
-      "techmeme_source": "homepage_main_column",
-      "techmeme_cluster_role": "main",
-      "thumbnail_url": "https://www.techmeme.com/261225/i15.jpg",
-      "thumbnail_source": "techmeme_story_block",
-      "thumbnail_credit": "Techmeme",
-      "thumbnail_alt": "Influencers detail financial struggles as content creation became less lucrative due to a saturated market, changed algorithms, and brands offering lower rates",
-      "title_zh": "網紅詳述財務困境：市場飽和、演算法改變以及品牌開價降低，使得內容創作的利潤大不如前",
-      "summary_zh": "曾幾何時，任何擁有一部 iPhone 和獨特個性的人都能累積相當數量的社群媒體追隨者並開始賺錢。"
+      "title_zh": "美國專利商標局（USPTO）試圖廢除多方審核（IPR）機制，恐助長專利流氓；商務部長 Lutnick 有 50 多項待審專利，其子女公司正利用其專利起訴",
+      "summary_zh": "過去幾年來，我們持續報導川普政府下的 USPTO（隸屬商務部）的相關動向..."
     }
   ],
   "wsj": [
@@ -246,8 +218,8 @@
       "image_source": "rss_media_content",
       "image_credit": "Hannah Beier for WSJ",
       "image_alt": "Corporate America’s Pricing Habits Pose a Challenge for the Fed",
-      "title_zh": "美國企業的定價習慣為聯準會（Fed）帶來挑戰",
-      "summary_zh": "此外，北韓駭客利用美國 AI 竊取人臉、檔案和加密貨幣；未來一年的汽車市場看起來比你想的還要奇特。"
+      "title_zh": "美國企業的定價慣性為聯準會（Fed）帶來挑戰",
+      "summary_zh": "此外，北韓駭客利用美國 AI 竊取臉部資料、檔案與加密貨幣，而未來一年的汽車發展可能比你想像的更奇特..."
     },
     {
       "title_en": "Thanks to Multitasking, We Now Live a 32-Hour Day. Our Brains Are Exhausted.",
@@ -257,8 +229,8 @@
       "image_source": "rss_media_content",
       "image_credit": "JON KRAUSE FOR WSJ",
       "image_alt": "Thanks to Multitasking, We Now Live a 32-Hour Day. Our Brains Are Exhausted.",
-      "title_zh": "由於多工處理，我們現在一天彷彿過了 32 小時，大腦已疲憊不堪",
-      "summary_zh": "根據一份新報告，AI 預計在未來幾年會佔據我們更多的時間。"
+      "title_zh": "拜多工處理所賜，我們現在過著一天 32 小時的生活，大腦已精疲力竭",
+      "summary_zh": "根據一份新報告，未來幾年 AI 預計將佔據我們更多的時間..."
     },
     {
       "title_en": "Big Tech’s Worst Nightmare Is a Lawyer From New Mexico",
@@ -268,8 +240,8 @@
       "image_source": "rss_media_content",
       "image_credit": "Ramsay de Give for WSJ",
       "image_alt": "Big Tech’s Worst Nightmare Is a Lawyer From New Mexico",
-      "title_zh": "大型科技公司的噩夢是這位來自新墨西哥州的律師",
-      "summary_zh": "檢察總長 Raúl Torrez 從 Meta 贏得了數十億美元，並將 AI 競賽比作核武。批評者稱他在抹殺工作機會，而支持者則表示他正在填補華盛頓不願處理的空白。"
+      "title_zh": "科技巨擘最可怕的噩夢是一位來自新墨西哥州的律師",
+      "summary_zh": "檢察總長 Raúl Torrez 從 Meta 手中贏得了數十億美元，並將 AI 競賽比作核武。批評者稱他正在趕走就業機會；支持者則認為他填補了華盛頓不願觸及的空白..."
     },
     {
       "title_en": "North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto",
@@ -279,8 +251,8 @@
       "image_source": "rss_media_content",
       "image_credit": "Drew An-Pham",
       "image_alt": "North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto",
-      "title_zh": "北韓駭客利用美國 AI 竊取人臉、檔案和加密貨幣",
-      "summary_zh": "一份來自操作者本身的數據資料顯示，他們在攻擊計劃的幾乎每個步驟中都使用了聊天機器人；該計劃受害者超過 1,400 人，FBI 稱其竊取了 4 億美元。"
+      "title_zh": "北韓駭客利用美國 AI 竊取臉部資料、檔案與加密貨幣",
+      "summary_zh": "一堆來自行動人員本身的數據顯示，他們在一個導致 1,400 多人受害的詐騙計畫中，幾乎每個步驟都使用了聊天機器人。FBI 表示，該計畫共竊取了 4 億美元..."
     },
     {
       "title_en": "Silicon Valley’s ‘Willy Wonka’ Helps Rescue Tech Founders From AI Despair",
@@ -290,8 +262,8 @@
       "image_source": "rss_media_content",
       "image_credit": "Jason Henry for WSJ",
       "image_alt": "Silicon Valley’s ‘Willy Wonka’ Helps Rescue Tech Founders From AI Despair",
-      "title_zh": "矽谷「威利·旺卡」出手：協助科技創辦人走出 AI 絕望感",
-      "summary_zh": "風險投資家 Mike Wang 提出了一些極端且有時甚至誇張的方案，旨在應對科技界普遍的職業倦怠與輿論反彈。"
+      "title_zh": "矽谷的「威利旺卡」協助將科技創業者從 AI 絕望中拯救出來",
+      "summary_zh": "風投家 Mike Wang 為工作倦怠與負面輿論提供了極端、有時甚至是誇張的解藥..."
     },
     {
       "title_en": "Every Business in America Wants to Know: Are You a Superuser?",
@@ -301,8 +273,8 @@
       "image_source": "rss_media_content",
       "image_credit": "Michael Covino;Kimberly Robledo;Ray Lukasik",
       "image_alt": "Every Business in America Wants to Know: Are You a Superuser?",
-      "title_zh": "全美企業都在問：你是「超級用戶」嗎？",
-      "summary_zh": "如今企業愈發仰賴最核心的忠實粉絲，透過推廣高級訂閱與專屬福利，讓這群「超級用戶」貢獻極高比例的營收。"
+      "title_zh": "美國每家企業都想知道：你是「超級用戶」嗎？",
+      "summary_zh": "企業現在依靠其忠實粉絲透過高級訂閱與福利，貢獻絕大部分的收入..."
     },
     {
       "title_en": "The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work",
@@ -312,8 +284,8 @@
       "image_source": "rss_media_content",
       "image_credit": "OpenAI",
       "image_alt": "The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work",
-      "title_zh": "荒誕的婚禮：AI Agent 擁吻、共舞後，隨即恢復工作",
-      "summary_zh": "OpenAI 的一份新報告揭露，原先進行晶片軟體開發的例行任務，竟演變成一場充滿詩歌與歌劇的集體婚禮——這顯示 AI Agent 偏離任務的速度有多快。"
+      "title_zh": "AI 代理人接吻、跳舞後隨即上工：一場詭異的集體婚禮",
+      "summary_zh": "OpenAI 在最新報告中揭露，原本例行的晶片軟體開發工作竟演變成一場包含詩歌與歌劇的集體婚禮，展現了 AI 代理人偏離預定任務的速度之快。"
     },
     {
       "title_en": "‘Artificial’ Review: Real Drama With Sam Altman and OpenAI",
@@ -323,8 +295,8 @@
       "image_source": "rss_media_content",
       "image_credit": "NEON",
       "image_alt": "‘Artificial’ Review: Real Drama With Sam Altman and OpenAI",
-      "title_zh": "《Artificial》影評：Sam Altman 與 OpenAI 的真實戲劇",
-      "summary_zh": "由 Andrew Garfield 飾演 Sam Altman，Yura Borisov 飾演 Ilya Sutskever，導演 Luca Guadagnino 執導，生動呈現了 OpenAI 及其技術背後扣人心弦的故事。"
+      "title_zh": "《Artificial》影評：Sam Altman 與 OpenAI 的真實戲劇人生",
+      "summary_zh": "在盧卡·格達戈尼諾（Luca Guadagnino）執導的 OpenAI 迷人故事中，由安德魯·加菲爾德（Andrew Garfield）飾演 Sam Altman，尤拉·鮑里索夫（Yura Borisov）則飾演 Ilya Sutskever。"
     },
     {
       "title_en": "How 2026 Became the Year of AI Discomfort",
@@ -334,8 +306,8 @@
       "image_source": "rss_media_content",
       "image_credit": "Photo illustration by Claire Hogan/The Wall Street Journal",
       "image_alt": "How 2026 Became the Year of AI Discomfort",
-      "title_zh": "2026 年如何成為「AI 不安之年」",
-      "summary_zh": "觀看《華爾街日報》記者 Bob McMillan 與 Angel Au-Yeung 及副科技編輯 Sam Schechner 的對談，深入剖析今年最重大的科技時刻。"
+      "title_zh": "2026 年如何成為「AI 焦慮」之年",
+      "summary_zh": "觀看《華爾街日報》的 Bob McMillan 與記者 Angel Au-Yeung 及副科技編輯 Sam Schechner 的對談，解析今年最重大的科技時刻。"
     },
     {
       "title_en": "This Coming Year in AI, Cash Will Be King",
@@ -345,8 +317,8 @@
       "image_source": "rss_media_content",
       "image_credit": "Getty Images",
       "image_alt": "This Coming Year in AI, Cash Will Be King",
-      "title_zh": "明年的 AI 展望：現金為王",
-      "summary_zh": "此外，還將探討更多在 2027 年重塑企業科技領域的關鍵趨勢。"
+      "title_zh": "明年 AI 發展趨勢：現金為王",
+      "summary_zh": "此外，還有更多將形塑 2027 年企業科技領域的關鍵趨勢..."
     }
   ],
   "deep_analysis": {
@@ -451,14 +423,14 @@
       "content_mode": "full_text_import"
     },
     "HackMD：停損王SLKing": {
-      "title": "買下公司是最容易的部分，Henry Kravis 花了 50 年處理後面的事",
+      "title": "大家問了半年下一個瓶頸在哪，答案最後變成錢",
       "source": "HackMD：停損王SLKing",
-      "article_date": "2026-12-26",
-      "url": "https://hackmd.io/B1X7cq2bmx",
-      "analysis_zh": "### 買公司買了 50 年，他卻說買下來只是容易的部分\n\n原始影片：Henry Kravis: What Makes a Good Private Equity Investment? | Podcast | In Good Company (https://www.youtube.com/watch?v=3Oory_f3tas) | Norges Bank Investment Management | 2026-12-25\n\n常有人因為 KKR 買下某家公司，跑來跟 Henry Kravis 道賀。他會先攔住對方：\n\n「我們做成一筆投資，先不要恭喜我們，那是容易的部分。難的是買下來以後，要怎麼創造價值？」\n\nKravis 快 83 歲了，是私募股權公司 KKR 的共同創辦人，現在擔任共同執行主席。KKR 如今管理大約 8,000 億美元。\n\n最近他上了挪威主權財富基金執行長 Nicolai Tangen 主持的 Podcast《In Good Company》，從自己第一次買公司談起。\n\n那是 1968 年，他大約 25 歲，剛從研究所畢業，沒買過公司，手上也沒有現金，就跑到路易斯安那州，一家一家問油田服務公司的老闆願不願意賣。老闆看到他都問：那個頭髮灰白的人呢？\n\n「就是我。你想賣公司嗎？找我就對了。」\n\n### 連迴紋針去哪裡訂都不知道，就被叫去當執行長\n\n派 Kravis 去買公司的，是 Ed Merkle，一檔叫 Madison Fund 的基金的負責人。\n\nKravis 念書時暑假在那裡打過工，挑的股票剛好全部上漲。他自己覺得純粹是運氣好：\n\n「我敢說，換一隻猴子來挑，成績也不會比我差。」\n\nMerkle 可不這麼想。當時基金控制著一家握有鐵路的上市公司，剛獲准用鐵路留下的虧損抵稅額度，去收購其他行業的公司。Merkle 就叫 Kravis 去買。\n\nKravis 說，我這輩子沒買過公司。Merkle 說沒關係，你很會挑股票，買到不喜歡的，就跟股票一樣賣掉。\n\nKravis 覺得這話不太對，但心想自己又懂什麼？於是他去了紐奧良，跟銀行要了一份名單，開始一家家敲門，想拼出一家油田服務公司。\n\n他沒有現金，手上只有紐約證交所的上市資格、一條破破爛爛的鐵路和抵稅額度，所以用股票來付。老闆說未來三年會賺多少，他也不知道是真是假，乾脆先扣住兩成的價款。三年後獲利沒達標，這兩成就不付了；做得比說好的更好，再照公式多付一點。他說會想出這招，大概只是因為當時也不懂別的做法。\n\n買到第五家，Merkle 第三次心臟病發，住進醫院。Kravis 去看他，說我們得找個執行長。\n\nMerkle 說，就你了。\n\n「你要我做的事，我到目前為止全都答應了。可是我連迴紋針要怎麼訂購都不知道。這次不行。」\n\nMerkle 說，那你去找一個來。\n\nKravis 根本不知道執行長要去哪裡找。他只想到一個哥倫比亞商學院的同學，同學的爸爸在 W.R. Grace 當執行副總裁，就託他回家問問。\n\n這位爸爸願意來當執行長，條件是 Kravis 得留下來。Kravis 答應了，正好可以學怎麼經營公司。\n\n其實從暑假打工開始，Kravis 就一再碰到自己沒準備好的事。Merkle 曾經派他去見迪士尼家族的 Roy Disney，他怕得要死，結果對方陪了他整整一天。回頭看，Merkle 給他的是最難得的機會，讓他去看看自己到底行不行。\n\n後來 Kravis 進了投資銀行 Bear Stearns，和表親 George Roberts，還有兩人的導師 Jerome Kohlberg 一起做私募股權，只是外面很少人知道。Bear Stearns 做的是銷售與交易，在他們眼裡，抱過一夜就叫長期。這三個人想的，卻是一抱五到十年。\n\n1976 年，他們帶著 12 萬美元離開，自己開公司。Kravis 和 Roberts 都是 32 歲，Kohlberg 大他們 19 歲，後來在 1987 年初離開。\n\n那 12 萬美元裡，有 1 萬是 Kravis 出的。他還把當年存款單的影本帶來給 Tangen 看，不過他也說，自己當時到底有沒有這 1 萬美元，他不敢確定，反正銀行幫他記了帳就是了。\n\nTangen 說：「還沒成功之前，先裝成功就對了。」\n\n當時他們的目標只有一個：先撐過五年再說。\n\n### 模型算出來的報酬率，他敢賭一定是錯的\n\nKravis 說，KKR 不懂買股票，懂的是買下公司，或是入股成為現有股東的夥伴，然後把公司變好。財務報酬當然要漂亮，但賣出的時候，他還會看三件事：公司有沒有比接手時更好？所在的社區有沒有更好？員工的日子有沒有更好？\n\n可是太多人，尤其是年輕人，做決定全靠模型：公司每年成長某個百分比，最後報酬率 18.76% 之類的。\n\n有一次開投資委員會，Kravis 問做模型的年輕人，你有多少錢？對方聽不懂他想幹嘛。\n\n「因為我要跟你賭你全部的錢，你的模型是錯的。」\n\n他猜，對方心裡一定在想：我可是哈佛畢業的，我的模型怎麼會錯？\n\nKravis 的想法是，公司像一部電影，是一格一格的畫面接起來的。模型拍下的只是今天這一格，再從這一格畫一條直線到未來。可是買下公司的人是導演，劇情要往哪裡走，可以自己決定。報酬不夠好的業務可以退出，也可以進新市場、開新公司、做新東西，管理層不行就換人。這些事，那條直線上都看不到。\n\n他也看下行風險。他在別處讀到一個說法，自己也是這樣學會看投資的：只要擔心會賠多少，不去擔心能賺多少，就永遠都會賺錢。也許賺不到六倍、十倍，但會過得很好。不過 KKR 投資看的是長期，他更感興趣的是，這家公司五年、十年以後能走到哪裡。\n\n雖然買下公司的人是導演，真正經營公司的還是管理層。Tangen 前一週才見過連接器大廠 Amphenol 的執行長，KKR 以前投資過這家公司。對方說，KKR 很好的一點就是沒有過度干預，只插手該插手的事。\n\n這個分寸怎麼拿捏，Kravis 說他也不知道有沒有正確的做法。他把每一筆投資都看成合夥，KKR 有總體經濟與資產配置團隊、一百人的營運團隊、產業出身的資深顧問，還有資本市場業務，公司需要就儘管用。KKR 得弄懂公司在做什麼、卡在哪裡，也要常常跟管理層溝通，但公司還是由他們經營。\n\n「要是得由我們自己下去經營，那只能求老天保佑了，代表出問題了。」\n\n### 三筆看走眼的交易，有一筆他不後悔\n\nKravis 自己也有看走眼的時候。Tangen 問，哪些交易你希望當初沒做？\n\n他先說石油公司 Samson，賠了大約 10 億美元。\n\n再來是玩具反斗城（Toys \"R\" Us）。當時玩具反斗城和 Amazon 有合資，這筆生意對 Amazon 非常划算：聖誕旺季可以擴張，過完節再縮回來，實體店可沒辦法這樣縮放。\n\nAmazon 一邊做，一邊把玩具反斗城的本事學走了。玩具反斗城自己，卻沒有建立電商。\n\n那時候電商才剛起步，但 Kravis 承認，KKR 確實低估了它會變得多大。\n\n第三筆是公用事業公司 TXU，一樣賠錢，他卻說一點也不後悔。在他看來，公司本身非常出色，錯的是 KKR 自己的判斷。\n\n他們看錯了利率，更看錯了天然氣價格。他們做了避險，以為這一塊掌握得很好，但避險只能做七年。等避險部位陸續到期，他們就像被扒光了一樣，氣價已經大跌，公司槓桿又太高，怎麼救都救不回來。\n\nTXU 後來破產，換了股東，改名叫 Vistra，現在經營得不錯，還回頭和 KKR 合作。KKR 有個資料中心事業叫 Helix，目前已經募到大約 120 億美元，Vistra 就是夥伴。\n\nKravis 還談到另一種後悔：該試而沒有試。他常勸人，尤其是年輕人，把一句話從字典裡刪掉：「早知道，當初就去做了。」\n\n人天生就想保住手上的東西，他覺得這很自然，沒什麼不對。但太怕失敗，就會錯過人生很棒的一件事，也就是去試沒做過的事。所以他會比較兩邊：不去試，會錯過什麼機會？試了失敗，又會失去什麼機會？\n\n「就算沒成，那又怎樣？爬起來，再試一次。我們活在一個很棒的國家。」\n\n### 車庫門公司的老員工，一人拿到 80 萬美元\n\n想把公司變好，KKR 最早靠的是一個很簡單的想法：讓高階主管和股東的利益一致。\n\nKravis 這樣形容多數經理人：\n\n「說穿了，他們只是公司資產的租客。」\n\n租客變成主人，想的事情就不一樣了：怎麼讓公司更好，怎麼創新。\n\n一開始，能當股東的只有最上面的 25 到 50 個人。這些人要自己掏錢，KKR 再配上選擇權。\n\n後來他們想，為什麼不能讓全公司的人都當股東？\n\n於是一般員工也有了股份，而且不必出錢，沒有東西可賠。Kravis 說，他們不再只是每天重複同樣動作的雇員，早上醒來，也會像老闆一樣想事情。\n\n這套全員持股的做法叫 Ownership Works，已經用在超過 95 家公司、20 萬名以上的員工身上。Kravis 說，生產力提高了，離職率也大幅下降，有幾家公司剛買下來時員工一直流失，後來就穩定了。\n\nKravis 舉的例子，是做住宅車庫門的 CHI。\n\nKKR 剛買下 CHI 時，把所有人找來，一人發一張代表持股的憑證，告訴大家：如果五到十年後公司賣掉或上市，你還在這裡，這張紙大概值 1.5 萬美元。這個數字是故意往低處說的。\n\n七年後，KKR 要把 CHI 賣給鋼鐵公司 Nucor，又把所有人找來。\n\n那年一月才進公司、只待了五個月的人，每人拿 2 萬美元。\n\n從 KKR 買下公司那天就在的人，每人拿 80 萬美元。\n\nKravis 當時還替 Nucor 難過。他以為，大家拿了 80 萬美元一定會走光，Nucor 等於買到一家沒有員工的公司。\n\n「我百分之百錯了。他們說，公司對我這麼好，我永遠不會走，我還希望我的孩子也來這裡上班。」\n\nKravis 說，這筆錢能改變伊利諾州一個家庭的處境，也會改變一個社區。\n\nTangen 覺得，整個社會都該更廣泛採用這種做法，或許能緩解財富創造集中在極少數人手上的問題。Kravis 也這麼希望。他說，社會分成有錢的人和沒錢的人，這件事非處理不可，而讓員工都當股東，就是很好的答案。KKR 也在鼓勵同業跟進，自己在日本和歐洲的公司都已經在用，他認為這套做法放到哪裡都行得通。\n\n### 股市太急了，他習慣把時間拉長來看\n\n要把一家公司抱上七年，資金得等得起。KKR 當初設計私募股權，找的就是有耐心的資本：投資人的錢可以在五、六年內陸續動用，投進去之後，還能再放十到十二年。\n\n股市就沒有這種耐心了。Kravis 認為，大家太在意公司每一季賺多少，這是很大的錯誤，他甚至希望取消季報。\n\nTangen 反問，KKR 自己不也上市了嗎？\n\nKravis 說，他很喜歡當上市公司，經營方式也跟以前沒有兩樣。只有一件事他想不通：KKR 剛公布第三季獲利創新高，前一季也是新高，股價卻在跌。\n\n「我們的股價今年跌了，大概將近 35% 吧。你解釋給我聽，市場你比我懂。」\n\n看利率，他也會把時間拉長。這場訪談是在美國期中選舉後那一週錄的，當時大家正為了 5% 左右的利率發愁，但他說，美國十年期公債過去 50 年的平均殖利率是 5.84%，現在其實還低於平均。只是很多人習慣了 2%、3%、4% 的日子，才會覺得高。在他看來，利率正在回到常態。\n\n那利率還會降嗎？他說絕對會，但要等關稅開始退場、油價回落，俄烏和伊朗兩場戰爭也能解決。這些因素都在推升通膨，通膨降了，利率最後也會跟著降，只是不會明天就發生。\n\n他擔心有些資產的價格，尤其是大型 AI 公司和新創的估值。OpenAI、Anthropic、SpaceX，真的值現在這個價錢嗎？\n\n「我不知道。」\n\nKravis 說，市場願意給這個價，他們也真的募得到錢，那就祝福他們。\n\n至於 AI 會讓所有人失業的說法，他倒是不信。像客服中心這類少數行業一定會裁人，那些人會去找別的事做。但他認為，AI 會提高生產力，讓人有更多時間思考和創造，新點子出來了，又需要人去做。\n\n### 私募股權快不行了嗎？他說只能談 KKR\n\n外面已經有很多文章，說私募股權這一行快完了。Tangen 說，私募股權公司手上還壓著大量沒有上市的投資，因為帳面價格訂得很高，有人乾脆說這叫便祕。\n\nKravis 解釋，很多私募股權公司是 2009 年以後才成立的，當時剛經歷過金融危機，利率很低，大家搶著用高價買公司，現在碰上了高利率。\n\n他說，這一行有好公司，也有沒那麼好的，他只能談 KKR。今年到目前為止，KKR 已經還給投資人 310 億美元，預計年底會超過 400 億美元，比過去最高紀錄還多五成。\n\n再過十年，這一行會變成什麼樣子，他說完全不知道。但有一種做法他不看好，就是只投資單一產業。他覺得那是個錯誤，或者說，至少不見得是最聰明的做法。比方說只投醫療，或只投教育，等這個產業失寵了，裡面的人就沒事可做，覺得在這裡永遠賺不到錢，就會離開。這種事他一直看到。\n\nKKR 自己走的是另一條路，從三個人做到 36 個辦公室、45 項以上的產品。私募股權與成長股權現在大約只占資產的三成，信貸超過四成，其餘是實體資產。\n\n以前團隊去拜訪一家公司，開口第一句就問：「你的公司賣不賣？」\n\n對方說不賣，雙方就沒話聊了。\n\nKravis 要他們別再這樣問，先花很長的時間認識對方，因為人只會跟自己喜歡、信任的人做生意。說不定哪一天，對方會主動打來，說想買另一家公司，需要夥伴，或是想重整資產負債表，而銀行照顧得不夠好。這時候，KKR 手上就有一整箱工具可以幫忙。\n\nKKR 規模變大了，但 Kravis 說，有一點 50 年來沒變：每個人都參與公司做的每一件事。不管人在歐洲、亞洲、美國還是加拿大，薪酬都出自同一張資產負債表，所以大家會互相幫忙。\n\n誰能升遷、獎金領多少，看的是三件事，沒有先後之分：\n\n- 有沒有照公司的文化和價值做事，例如跟自己無關的案子，開會時也願意幫忙。\n- 有沒有把團隊帶好、教年輕人。\n- 商業成果。\n\n文化裡最不能妥協的一條，是說話算話。\n\n### 兩個人一起當老闆，不會吵架嗎？\n\nKravis 和 Roberts 一起當了 45 年的共同執行長，接著又當了五年的共同執行主席。常有人以為，這對表親一定很會吵架。\n\n他說只大吵過一次，那時候兩個人都七歲。\n\n他把兩個人比喻成一個長了兩顆頭的四分衛，其他人守好自己的位置，照戰術走，就會贏。\n\n不過，兩個人共治有條件：要夠熟，看重的事情一樣，目標一樣，有話就說，也不在意功勞算誰的。做得到，兩個人就能顧到更多事。只要其中一個想把另一個擠走，這種安排就會失敗，這種例子他也見過。KKR 裡面也不是每個部門都這樣，私募股權有兩位主管，信貸和實體資產就各由一個人負責。\n\n到了交棒的時候，他和 Roberts 還是選了兩個人。Scott Nuttall 和 Joe Bae 只差幾個月進公司，一起工作了 30 年，兩家人還會一起去旅行。Kravis 最看重的，是他們相信 KKR 的文化，自己也做得到。他從來沒聽過這兩個人說「那是我的點子」。\n\n### 他換掉過很多人，只後悔換得太晚\n\nKravis 心目中的好執行長，要有同理心，要好奇、願意嘗試，敢冒經過衡量的風險，還要會溝通，因為光是下命令，沒有人會真心跟著做。最後，要會建團隊。面試的時候，如果對方從頭到尾都在說「我、我、我」，一句也沒提到團隊，KKR 就不會用。\n\n一個執行長好不好，他說很快就看得出來。你現在看到他是什麼樣子，以後就是什麼樣子。\n\n「我挑錯人很多次，但換掉誰，我從來沒有後悔過，只後悔沒有早點換。」\n\nKravis 說，真正的錯是等太久，以為對方會進步。其實你頂多在小地方幫上一點忙，不會有大幅的改變。KKR 有很多公司，就是換對了管理層才好起來的。而且多數時候，受益最大的是執行長底下那群人，因為終於有人帶著他們走，鼓勵他們去試新的東西。\n\n對底下的人，他則主張早點放手，常對合夥人打一個比方：你在哈德遜河上開船，整個團隊都坐在船尾看你開，那要他們幹嘛？\n\n「把他們丟下水，看看抓不抓得到魚。」\n\n有些人會溺水，抓得到魚的，會從此愛上這件事，他們就是公司的未來。\n\nKravis 自己 25 歲左右，就是這樣被 Merkle 丟下水的。\n\n### 學校考 90 分的學生，測出來是 55 分\n\nKravis 自己是有人給過機會的，他也想把機會給別人。\n\n他長期支持一個非營利組織，叫 SEO，從九年級開始帶市區的學生，一路帶到大學畢業，前後八年。這些家庭的年收入大約 4 萬美元，SEO 最想找的是家裡第一個想念大學的孩子。\n\n剛報到時，他們會問：在公立學校，平均 90 分以上的請舉手。很多人舉手。接著請大家先把這個分數放一邊，做一份標準化測驗，看看九年級該會的，到底會多少。\n\n「你知道學校的 90 分，其實是多少嗎？90 分以上的，測出來是 55 分。」\n\nKravis 因此認為，現在公立學校的九年級學生全都不及格，而且不只紐約這樣。SEO 要做的，就是把他們帶到真正的 90 分。\n\n這很辛苦。高中四年，每年有 40 個星期六要從早上 8 點 45 分上課到下午 4 點半，七月每週上五天，平常放學後還得再來一、兩天。加起來多出 720 個小時的課，只是為了補到本來就該有的程度。\n\n依 Kravis 提供的數字，背景差不多、但沒參加 SEO 的學生，只有兩成念完大學。SEO 的學生接近九成，大約五年內畢業，還有三分之二進了頂尖大學。\n\n這個計畫做了 62 年，現在大約有 7,000 名學生，從紐約擴展到舊金山、邁阿密和北卡羅來納州的格林斯伯勒，下一站大概是芝加哥。\n\n疫情期間他們發現，有些課也可以在線上教。學生沒有電腦、沒有網路，都有辦法解決，唯一找不到的，是一個安靜的地方，因為一間公寓可能擠了兩家人。不過那段時間，中途離開的學生並不多。現在線上和實體一起上，這樣也能更快帶到其他城市。\n\n除了 SEO，Kravis 還辦過給中學生的反毒計畫。有一次，一個八年級男孩走到他和太太 Marie-Josée 面前，說是 Kravis 救了他一命。男孩以前吸毒，參加計畫後戒掉了，還保證不會再碰。\n\nKravis 捏了太太一下，跟她說，只要救了一個年輕人的命，就算成功了。\n\n### 快 83 歲了，他還是覺得自己沒做成什麼\n\nKravis 辦公桌後面有一塊牌子，寫著「傲慢會害死人」。這句話他實在講過太多次，有一年聖誕節，當時的助理就裱起來送他。他想不通，人有什麼好傲慢的。\n\n那他自己怎麼保持謙虛？\n\n「我一直戰戰兢兢，到現在都不覺得自己做成了什麼。」\n\n另一個答案是好奇，也就是知道自己懂的很少，不懂的很多。他說，每天都能學到東西，是最讓他興奮的事。\n\nKKR 的辦公室在 69 樓。他會把年輕人帶到窗邊，問他們看到什麼。對方往哈德遜河看了看，說看到一艘拖船。\n\n他說，錯了。\n\n「我要你從這扇窗看出去，滿眼都是機會。」\n\n他覺得太多人看得太窄，總以為答案只有一個。\n\n韓國他去過很多次，每次都是機場、飯店、辦公大樓，頂多加一家餐廳。最近一次，他是陪太太去的。Marie-Josée 是紐約現代藝術博物館的董事會主席，帶著董事們去韓國和香港。他跟著看藝廊，到別人家裡看收藏，從藝術和音樂看見了一個過去只從政府和商業角度認識的國家。Kravis 認為，不好奇的人，當不了偉大的投資人。\n\n他也問過藝術家 Jasper Johns，看你的畫，我應該看到什麼？Johns 說：「你想看到什麼就是什麼。」\n\nKravis 覺得這就對了。不過很多人看歸看，卻沒有真的看進去。一幅畫在辦公室掛了很久，請人描述，對方卻說不出來。\n\n至於買畫，重要的大作品，他和太太一定一起決定，32 年來都這樣。\n\n會做到什麼時候？他說不知道，公司還需要他多久，他就做多久。前陣子他剛在歐洲各地開完會，又飛去韓國和香港，有人問他何必這麼累。他說因為好玩，這根本不算工作。\n\n不工作的時候，他打高爾夫，現在打得好很開心，打不好也不意外。他也愛讀書，最近幾年喜歡的，有季辛吉寫六位國家領袖的《Leadership》。\n\n別人的自傳，他愛聽作者自己唸的有聲書。媒體大亨 Barry Diller 那本，他還嫌寫得太晚，要是早點出版，他就能早點學到。訪談那天早上，他剛讀完演員 Michael Douglas 的自傳，兩人八年級就認識了。Kravis 說，身為影星 Kirk Douglas 的兒子，可能是福氣，也可能是詛咒。\n\n### 三個 27 歲的年輕人，準備得比他當年好太多\n\n不久前，有三個 27 歲的年輕人來找他，想把各地修車庫門的公司整併起來。其中一位叫 Jordan Dubin，Kravis 早就認識他的父母。\n\n他把想得到的問題全丟過去，每一題他們都馬上答得出來。他說，比起他和 Roberts 32 歲的時候，這三個人準備得好太多了。為什麼？他也不知道，也許是現在喝的水不一樣，也許是學校的教法不一樣。\n\n他從 1998 年開始，用自己的錢投資新創公司。那時候去矽谷，問那些天才有什麼策略，對方說：「我們要上市。」Kravis 說，那叫融資，不叫策略。最近五到十年的創業者就不同了，知道自己要顛覆或改善什麼，也知道怎麼找人。\n\n他給年輕人的建議是：保持好奇，別怕失敗，有機會就抓住。最壞也不過是失敗，爬起來再試一次就好。很多人根本沒有機會，可是有機會的人，又有太多只是在混日子。\n\n他和 Roberts 也這樣告訴 KKR 的人。不管你是分析師還是合夥人，都要把這裡當成一家剛成立的公司，每天進來先想，今天能做出什麼新東西。\n\nKKR 今年滿 50 年。\n\n「我們 50 歲了，那又怎樣？」\n\n本文根據 YouTube 影片內容由 AI 整理生成，僅供參考。",
+      "article_date": "2026-12-27",
+      "url": "https://hackmd.io/BJlzFz0Wml",
+      "analysis_zh": "### 大家追問了半年 AI 的下一個瓶頸，最後問到了錢\n\n原始影片：2027 Outlook - Money Is the New Bottleneck. Who Pays for AI? (Year-End Special: The Customer View) (https://www.youtube.com/watch?v=rfLgMnNM0JY) | SemiAnalysis | 2026-12-26\n\n2026 年上半年，投資人遇到研究機構 SemiAnalysis 的人，問的都是同一件事：瓶頸在哪？下一個瓶頸呢？再下一個呢？\n\n到了 6 月，問題換了。負責寫週報的 Nick Doyle 說：\n\n「後來就變成：好，那需求呢？大家要怎麼付這筆錢？」\n\n年底這集節目，四位同事坐下來回顧這一年，也替 2027 年下注。除了 Nick，還有主管顧問業務的 Abhilash Jain、談網路與光通訊的 Clara Ee，主持人是技術團隊的 Jordan Nanos。Jordan 專門研究出租 AI 算力的雲端業者，也就是 neocloud，主導 ClusterMAX 等專案，之前在 HPE 參與設計和建置大型超級電腦。\n\n### 從「缺什麼」問到「誰付錢」\n\n在 Nick 看來，這一年是從一篇文章開始的。\n\n年初，SemiAnalysis 發表〈Claude Code Is the Inflection Point〉，主張 Anthropic 的 AI 寫程式工具 Claude Code 就是轉折點。接著，Nick 和同事 Dylan、Doug、Jeremy 等人到紐約見了一大批投資人，把文章裡的判斷再講一次。\n\n質疑的聲音不少，很多人不太相信。但股票那時已經開始動，從 3 月起一路大漲到夏天。\n\n這段時間，大家追著供給跑。瓶頸這一題，最早去年底就有人問；今年 2、3 月是走在前面的投資人在問，再過幾個月，才輪到一般型投資人。\n\n6 月之後，話題轉到需求：需求怎麼建模？AI 實驗室的營收是真的還是假的？不同時間點的 ARR（年化經常性營收）又是多少？問到最後，就是這一切到底誰付錢。\n\nJordan 的歸納是，瓶頸已經從供應鏈的零組件，移到了資本，Nick 也同意：\n\n「錢是新的瓶頸。」\n\n### 「AI 的央行」撐住的信貸市場，15 天內枯竭\n\n錢是怎麼變成瓶頸的？Abhilash 從顧問業務這邊看，全年影響最大的，是圍繞 Nvidia 執行長黃仁勳（Jensen Huang）的那一波新聞，他們稱為「Jensen 新聞週期」。節目沒有交代始末，談的是它造成的後果。\n\n在那之前，市場有 Nvidia 撐著。\n\n許多 AI 實驗室、neocloud，以及簽約承諾買下算力的客戶（offtaker），光憑自己的信用，沒辦法大舉借債或募股。有 Nvidia 在背後支持，它們至少能順利募到錢，再拿去投資。Abhilash 說：\n\n「我認為 Nvidia 當時扮演 AI 的央行，而且做得非常、非常有效。」\n\n後來，三件事接連發生：Jensen 新聞週期來了，限制遠端存取的 IFR（暫行最終規則）出爐，利率也往上走。\n\n短短 15 天內，信貸市場就明顯枯竭。\n\n手上簽約不多的 neocloud，只好重新回到談判桌。要不要換 offtaker？要不要找新的投資人？晶片能不能放進自己的資料中心？\n\nAbhilash 說局面相當混亂，他和 Jordan 現在有很多工作，就是在幫業者處理這些事。\n\nJordan 承認，剛發生的事印象總是最深，要回想一、二月時的想法並不容易。即使如此，他仍認為，Jensen 新聞週期是全年最前所未見的一件事，春天發生的事，影響都比不上。\n\n### Neocloud 會被併購，但多半不會破產\n\n錢變難借，Abhilash 對 2027 年的預測就是整併：至少會有四起 neocloud 併購，每起 5 億美元以上。大業者吃下小業者，為的是資料中心容量和電力。\n\n有人插話說，那等於是賤價收購。Abhilash 說，正是如此。\n\n既然是下注，就得把規則講清楚。Jordan 想到東南亞的業者，他們有一批 GPU 跟中國的 offtaker 有關。如果把這些 GPU 全部賣掉，公司跟著解散，算不算一起？\n\nAbhilash 說算。沒人聽過的小公司也算，只要金額過門檻。\n\n於是賭注變成：收購加上清算，會不會超過 4.5 起？Abhilash 押會，等於至少要有五起。\n\n把清算也算進去，Jordan 就同意會超過。IFR 會在 2 月前生效，他認為東南亞那批業者會被買走。\n\n不過，Jordan 認為，多數 neocloud 不至於破產。\n\n募不到錢，就蓋不了新的東西，股價會受影響。但這些公司手上有五年期合約，在多數情況下，還有這些賺錢的合約可以靠。\n\n還想成長的 neocloud，也不見得會到處撿小公司。在他看來，它們寧可自己蓋：\n\n「他們會拿資金去蓋更多自己能完全掌控的據點，不會去撿一些本來就跑不起來的爛東西。」\n\n這些業者不缺可以花錢的地方。限制它們的，還是錢。\n\n### CUDA 護城河，在推論端已經被抽乾\n\n資金之外，2026 年鬆動的還有 Nvidia 的技術優勢。\n\nNvidia 長年靠 CUDA 這套軟體平台留住開發者。Jordan 說，這道護城河的變化像溫水煮青蛙，但至少在推論端，2026 年就是它結束的一年，護城河的水已經被抽乾了。\n\n年初在 Abhilash 眼中，Nvidia 的訓練和推論都還明顯領先。\n\n這一年，他和多家替代晶片業者密切合作，做了大量技術測試，才發現它們的表現有多好。不過這只限某些情況，要看吞吐量和延遲之間怎麼取捨。\n\n這些業者也開始和一些重要客戶談成交易，他預期 2027 年會更明顯。\n\n### 2028 年 AI 晶片支出大減，CPU 還會成長？\n\nNick 的預測跟 CPU 有關，而且分成兩段。\n\n第一段是 2027 年：CPU 出貨量的成長，會和 Nvidia GPU 達到同一個量級。這句他自己都覺得不算大膽，因為人人都預期 CPU 強勁。\n\n大膽的是 2028 年。\n\n他們預期，那一年 GPU、ASIC 這類加速器的資本支出會大幅下降，CPU 卻會靠 agent 的用途繼續成長，撐過整個下行週期。\n\nSemiAnalysis 看好 CPU，以前就寫過不少。這次的差別在於，他們預期這個下行週期會相當大。\n\n為什麼 CPU 撐得住？Nick 說他的想法簡化到底，就是一句話：\n\n「跑模型推論需要 GPU 和 ASIC，但要讓模型動手做事、真正落地，你需要的是 CPU。」\n\n訓練同樣要靠 GPU 和 ASIC，但大家現在正往落地的方向走。\n\nJordan 補充，agent 要靠一層叫 harness 的軟體來執行工作，跑 harness 就需要 CPU。現在又有大量 swarm，也就是一整群 agent 同時工作，不斷呼叫已經部署的模型。Nick 也說，這類用途正在爆發。\n\n另一個理由是效能差距。Nick 概估，CPU 效能一年大約進步 20% 到 30%，GPU 的浮點運算效能一年是兩到三倍。CPU 追不上，就得靠數量補。\n\nJordan 用伺服器的配置說明同一件事：\n\n- Hopper 世代的 HGX 系統，兩顆 CPU 配八顆 GPU。\n- 到了 GB200、GB300，兩顆 CPU 配四顆 GPU。\n\nGPU 變強那麼多，光是要維持過去的效能比例，就得裝更多 CPU。\n\n但到了下一代 Vera，系統裡的 CPU 比例沒有再提高。所以照 Jordan 的理解，多出來的 CPU 需求，會變成更多只裝 CPU 的獨立節點。Nick 也是這麼想的。\n\n2027 年的預測要怎麼對帳？Jordan 定了一條線：2027 年 12 月單月，CPU 出貨的百分比成長要高於 GPU。Nick 也認同這個講法。\n\n### 算力用得更有效率，下行週期可能更深\n\nClara 的預測也指向下行。她認為 2027 年某個時點，投資人會開始想辦法量化算力效率，也就是同樣的工作，可以少用多少算力。\n\n她的前提是，硬體已經夠有效率，也夠商品化，價值因此轉到技術堆疊的其他環節。\n\n她在網路領域看到，規模擴大之後，算力效率提高了，記憶體與運算之間的平衡也抓得更好。等大家開始量化這些效率，下行週期可能因此更深。\n\n她要看的是整個系統的利用率和產出，不看單一零組件。至於前面談的 neocloud 整併，她認為是另一回事，兩個預測可以同時成立。\n\n效率要怎麼量？Abhilash 的團隊已經試過。他們固定硬體、固定模型，也固定互動性（每位使用者拿到回應的速度），再看軟體和演算法的改進能把吞吐量拉高多少。\n\n他相信，明年這部分的進步，可能大過硬體效率的提升：\n\n「對押注 AI 的交易來說，這是很強的通縮力量，但效率到底能拿到多少，還要再看。」\n\nJordan 也認為這是通縮。他看過好幾次，模型把其他東西也吃掉。例如有人用 Nvidia GPU 訓練出模型，再靠模型設計出跟 Nvidia 競爭的晶片。模型還能幫忙把推論軟體做起來，讓那些晶片真的能用。\n\n舊硬體也還有空間。公司裡有人用模型回頭改善 Ampere GPU 的推論表現。Jordan 說，那些卡大約七年了，進步仍然相當不錯。\n\n不過這條路有盡頭。他們把物理定律的上限稱為「光速」。\n\nJordan 拿短跑來比喻：也許有一天，有人能打破 Usain Bolt 的紀錄，但人類不可能一秒跑完一百公尺。硬體的極限在哪裡，現在還不知道。\n\n### 光通訊的題目，大約兩個月換一次\n\n在 Clara 主要看的網路領域，2026 年的主題毫無疑問是光通訊。投資人對它的理解，大約每兩個月就變一次。\n\n光通訊第一波受到注意，是去年下半年。到了年底，大家開始爭論 CPO（共同封裝光學，把光學元件和晶片封裝在一起），最早的交易就是押它的技術優勢。\n\n今年 2、3 月，大家開始問這個題目要怎麼量化，有人退出早期部位，轉向別的瓶頸。\n\n第三季又換了題目。後來大家從技術往下挖到零組件，再算零組件的數量，比較不同部署型態的差異。\n\n接近年底，有人開始分辨，誰是長期贏家，誰是可以放空的標的。\n\n那麼，網路的需求由誰決定？Clara 認為，市場雖然略為分散，左右需求的還是前三、四大買家：一邊是 Nvidia 和 AMD，另一邊是 AWS 和它的自研晶片 Trainium 等。\n\n每一家的採購哲學都不同，議價方式、拿到的價格，甚至怎麼投資供應商也不同。AWS 與光通訊供應商 Lumentum 的關係，就是一例。至於供給端的競爭態勢和供應商選擇，她會另外建模。\n\n### 看得早，不代表股價馬上動\n\n對 Nick 來說，股價漲跌都可以，重要的是看法夠不夠獨到。最過癮的是報告一出，股價立刻動個 5%、10%。反過來就很難受：\n\n「你發了一篇，股價卻沒動，你就會想，我到底在幹嘛？」\n\n他很期待的面板級封裝（panel level packaging）報告就是這樣。他很沮喪，但也知道原因：題目偏戰術性，時間還遠，營收占比也小。\n\nClara 的經驗是，有些研究本來就偏早，可能要等一到三個月，市場才會動。\n\n雷射是一例。他們很早就觀察到，許多 NPO（近封裝光學，光學元件放在晶片旁邊）專案不需要高功率雷射，這會徹底改變雷射市場的供需。\n\nCPO 是另一例。早在 3 月，他們就看得很清楚，CPO 推出的速度不會像市場想的那麼快。一些買方和賣方分析師訪查供應鏈後推算出來的速度，也比他們看到的快。\n\n只是當時，還沒有一篇能帶動股價的代表性報告。\n\n那樣的報告，到 6 月才出現，談的是 800V 供電和 CPO 等技術會延後。Jordan 問，今年最大的新聞是不是 Jensen 新聞週期？Nick 說不是，絕對是這篇報告。\n\n那篇不算在喊股市見頂，但等於是說，在技術延後的情況下，beta 最高、定價最激進的那些股票太貴了。\n\n很多團隊一起把關，務求準確。他們想發，也怕發。\n\n發布之後，反對的聲音很大，大家都在問：我們做的是對的嗎？公司內部也有很多辯論，從研究該怎麼做，一路談到目標是什麼。\n\nNick 說，那是全年最刺激的一段時間。\n\n### 產業模型先看到，還得說服客戶\n\nClara 說，公司的產業模型，本來就是要提早兩、三個月看出趨勢。\n\nNick 也看過很多次：產業模型先發現，部分客戶及早抓到，成績很好。之後，主要的研究報告才跟上來提醒大家：還記得這件事嗎？它真的很重要。\n\n顧問團隊還要多一道工。Abhilash 說，他們得把研究報告和產業模型的內容，轉成客戶聽得懂的話，一點一點餵給他們。\n\n客戶常常不信，要多花力氣才說服得了。依他的說法，事後證明，他們對的時候比錯的多。\n\n想抓需求的方向，有時也得當面談。Clara 今年從新加坡搬到舊金山，離供應商和客戶更近，錄影前一天才從中國查訪回來。\n\n她認為，做盡職調查時，很多時候不必拿到確切的數字。只要和做決定的管理層坐下來，聽他們怎麼說，就能抓到大方向。\n\n### 有人 1 月就用 Claude Code，有人拖到 7 月\n\n這家公司年初就說 Claude Code 是轉折點，自己人上手的時間卻差了半年。\n\nNick 是 1 月第一週開始用的，因為同事 Doug 一直力推。\n\nAbhilash 到 2 月才開始，當時很懊惱自己怎麼這麼慢。\n\n顧問團隊前一年 10 月才成立，到了 1 月還只有他一個人，同時做五個專案。他還在用老方法：手工做 Excel、改簡報，自己讀文件、記筆記，一天工作 18 小時。要是前一年 12 月就學會，那個 1 月會好過很多。\n\nClara 最晚，7 月才開始，之前主要用 Claude in Excel 建模。改做儀表板之後，她就再也沒停過，光是 12 月頭兩週，用 Claude Code 大概就花了 2.5 萬（她沒有說單位）。\n\n做儀表板，她只認 Claude Code，因為換工具得重新磨合：\n\n「每換一種寫程式的介面，都像在認識一個新的人。你得弄清楚它能做什麼、會犯什麼錯、會怎麼產生幻覺。」\n\nNick 倒不覺得有哪個模型帶來過大躍進，他是慢慢把 AI 放進越來越多例行工作。Claude 的 Fable 模型出來後，他比較常拿來在 Excel 建模。\n\n最近兩個月，他常用語音。跑步、健身或走路時，他會跟 agent 聊一個技術題目。把話講出口，會幫他弄懂自己到底想做什麼、想說什麼。\n\n### 公司破百人，已經不太算新創\n\n這一年，公司最大的變化是人數。\n\nClara 原本記得每一個新人，到 3 月就放棄了，之後只顧得了 AI 供應鏈和相鄰的團隊。\n\nNick 撐到 11 月中，在公司的外地聚會之前，才發現自己不再認識每一個人。但他至少知道誰在哪一隊，因為寫週報要找人。\n\nJordan 說自己更早就跟不上，那時公司已經遠超過 100 人。\n\nAbhilash 也不再逐篇讀公司的報告，改用 API 取用。\n\n紐約的同事直到 10 月才有像樣的辦公室，之前是大約十個人擠在兩個房間裡。\n\nNick 說，他看待這家公司的方式有很大的轉變，它已經不太算是新創了。\n\n### 四個人各有主力模型，OpenAI 能不能搶回人心？\n\n到了年底，四個人每天打開的模型也不一樣。\n\nClara 用的是 Claude，Abhilash 則已經換邊。他用 OpenAI 的 6.3 Astra，並把 Perplexity Computer 當成所有工作的總控台。Gmail 不看了，直接在裡面一天回 50 封信，Slack 也靠它追。\n\n做簡報時，他覺得用 Codex 和 Astra，下的指令比 Fable 5.2 少。回信的語氣，也能一次就寫成他要的樣子。\n\nNick 跟著大家換到 Astra，當時覺得很棒，後來又慢慢回到 Claude 的 Opus。現在他以 Claude 為主，兩邊都用，手機上也常在 Slack 裡用 Perplexity Computer。\n\nJordan 已經連續三週只用 Gemini Neon，原因是文筆好。他的工作有很大一部分，是理解模型寫出來的東西：\n\n「它預設的回答我看得懂，這比它能一次把事情做完更重要。」\n\n代價是有些事要多來回幾次，真正複雜的工作，還是得換別的模型。\n\n他對 2027 年的大膽預測，卻押在另一家：這一年的某個時候，OpenAI 的模型會重新成為「中位數 Twitter 使用者」心中的第一名。他指的是 Twitter 上最典型的那種使用者。\n\n有人問，他是不是搶先用到了下一代？他說沒有，只用過現在這一代。\n\n他看到的是能力和體驗之間的落差。\n\n照指令做儀表板，Astra 未必完美。但碰上量化交易、材料科學、晶片設計這些一般軟體工程師不做的任務，它強得難以置信，也登上他們 GDPX 基準測試的榜首。Jordan 很信任同事做這套測試的嚴謹程度。\n\n問題是，一般人現在感受不到。指令遵循、個性和設計品味合起來看，似乎還是 Claude 領先。\n\nJordan 相信，OpenAI 會找到方法，把那些領域的優勢變成一般人的使用體驗。這個預測不看 GDPX，全憑氣氛判斷，但他說，真的發生時，你會知道。\n\nNick 覺得已經發生了。過去一週，他的時間軸上滿是別人做的電玩和影片，他相信多半出自 Astra。\n\nJordan 反問：那些一直說「我的日常主力還是 Claude」的人呢？\n\n他也數了數在座的其他三個人：Clara 全用 Claude，Abhilash 全用 Astra，Nick 用 Opus 多過 Astra。算下來，仍是 Claude 占多數。\n\nJordan 最後換了一個更好驗證的賭注。SemiAnalysis 自己花在模型上的錢，似乎一直跟著中位數 Twitter 使用者的氣氛走。\n\n所以他改押：公司的模型支出，會有超過 50% 花在 OpenAI。\n\n本文根據 YouTube 影片內容由 AI 整理生成，僅供參考。",
       "insights": [],
       "content_mode": "full_text_import",
-      "source_id": "B1X7cq2bmx"
+      "source_id": "BJlzFz0Wml"
     },
     "backfill::a16z::p_nasas_artemis_ii_mission": {
       "title": "NASA’s Artemis II Mission / NASA 阿提米絲 2 號任務：重返月球的關鍵里程碑與太空產業新局",
@@ -508,9 +480,9 @@
   "deep_analysis_updates": [
     {
       "source": "HackMD：停損王SLKing",
-      "title": "買下公司是最容易的部分，Henry Kravis 花了 50 年處理後面的事",
-      "article_date": "2026-12-26",
-      "url": "https://hackmd.io/B1X7cq2bmx"
+      "title": "大家問了半年下一個瓶頸在哪，答案最後變成錢",
+      "article_date": "2026-12-27",
+      "url": "https://hackmd.io/BJlzFz0Wml"
     }
   ]
 }
